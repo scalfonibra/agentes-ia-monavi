@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T13:42:00+00:00",
+  "atualizado_em": "2026-11-28T14:42:00+00:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,7 +16,7 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Trabalho 4 (G01 - Triagem do OpenBot e Desligamento na VPS) concluido e aprovado por subagente independente, encerrando 100% da Fase 1 (Arrumar a casa: G02, G04, G03 e G01 fechados).",
+    "ultima_acao": "Fase 1 100% revisada, testada e salva no GitHub via chave SSH definitiva: workspace conectado em git@github.com:scalfonibra/agentes-ia-monavi.git e ERP migrado para git@github.com:scalfonibra/monavi-app-web.git (token ghu_ legado removido).",
     "proximo_passo": "Iniciar Fase 2 com o Trabalho 5 (G05 - Auditoria de batimento de canais iFood, CardapioWeb, 99Food e taxas Rede).",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
@@ -56,7 +56,6 @@
       "status": "vigente",
       "ultima_atualizacao": "2026-11-28",
       "pendencias": [
-        "Substituir token temporario ghu_ por chave SSH definitiva no GitHub e ligar remote do workspace DellOS",
         "Confirmar regras consolidadas em .claude/rules/regras-monavi.md com o Leonardo"
       ]
     },

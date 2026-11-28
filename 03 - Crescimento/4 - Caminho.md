@@ -73,6 +73,5 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## Pontos soltos
 
-- **Chave SSH definitiva no GitHub e remote privado do workspace DellOS:** substituir o token temporario `ghu_` herdado do OpenBot por chave SSH permanente no GitHub do Leonardo (`scalfonibra`) e ligar o workspace `E:\Agentes IA Monavi` ao GitHub privado.
 - **Confirmacao final das regras em `.claude/rules/regras-monavi.md`:** validar com o Leonardo que todas as regras herdadas da operacao seguem vigentes.
 - **Prazo-alvo da Fase 2 (`G05` e `G06`):** definir se necessario com o Leonardo.
