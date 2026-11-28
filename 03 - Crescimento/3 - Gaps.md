@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, gaps
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -18,7 +18,7 @@ SENAO:
 
 # 3 - Gaps
 
-Status: rascunho validado pelo humano na pesquisa inicial (aguardando fechamento dos cinco documentos). Validacao: `[usuario]` em 2026-11-27.
+Status: vigente (Fase 1 `G01`–`G04` fechada em `2026-11-28`; abertos `G05`, `G06` e `G07`). Validacao: `[usuario]`.
 
 Uma entrada por gap. Se o gap nao tem medida, ele ainda e uma tarefa disfarcada: reescrever.
 
@@ -36,7 +36,6 @@ Uma entrada por gap. Se o gap nao tem medida, ele ainda e uma tarefa disfarcada:
 
 Gaps confirmados que existem hoje, mas cujo ponto de partida numerico ainda precisa ser medido na execucao:
 
-- **G04 (Seguranca e backup do banco):** ainda nao foi medido se existe systemd timer ou `/etc/cron*` executando `backup_diario.sh`, qual o estado das permissoes/firewall da VPS e se ha criptografia em repouso para dados de clientes.
 - **G05 (Batimento de canais e taxas):** ainda nao foi medida a taxa atual de divergencia entre iFood, Cardapio Web, 99Food e maquininha Rede em um periodo fechado.
 - **G06 (Ajustes de layout):** ainda nao existe a lista fechada de campos/blocos que sobram em cada tela do ERP.
 - **G07 (Horas manuais e acervo da mentoria):** ainda nao foram medidas as horas semanais gastas nas tarefas manuais nem catalogados os arquivos/skills da mentoria do Dellamarque (explicitamente deixado pelo Leonardo para fase futura, apos arrumar a casa).

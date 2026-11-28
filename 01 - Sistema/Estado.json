@@ -54,23 +54,24 @@
     },
     "caminho": {
       "status": "vigente",
-      "ultima_atualizacao": "2026-11-27",
+      "ultima_atualizacao": "2026-11-28",
       "pendencias": [
-        "Definir link GitHub no Trabalho 3",
-        "Confirmar migracao de regras de backup-vps/openbot/AGENTS.md no Trabalho 4"
+        "Substituir token temporario ghu_ por chave SSH definitiva no GitHub e ligar remote do workspace DellOS",
+        "Confirmar regras consolidadas em .claude/rules/regras-monavi.md com o Leonardo"
       ]
     },
     "sequencia": {
       "status": "vigente",
-      "ultima_atualizacao": "2026-11-27",
+      "ultima_atualizacao": "2026-11-28",
       "pendencias": [
-        "Definir prazo-alvo do Primeiro Marco com o Leonardo"
+        "Confirmar primeiro disparo automatico do backup ampliado em 2026-11-29 as 06:15",
+        "Definir prazo da Fase 2 com o Leonardo (se necessario)"
       ]
     }
   },
   "marco": {
-    "descricao": "Fase 1 - Arrumar a casa e concluir soberania local (G02 fechado; restam G04, G03, G01).",
-    "criterio_binario": "[OK] Celular + 2 contas Google no T3; [Pendente] monavi_novo.db e master.db auditados com backup automatico e restauracao testada; repo GitHub privado + 1 deploy local->VPS sem queda as 18h; 12/12 pastas OpenBot triadas e OpenBot desligado na VPS.",
+    "descricao": "Fase 2 - Conferencia de canais/taxas (G05) e limpeza visual do ERP (G06) [Fase 1 concluida em 2026-11-28].",
+    "criterio_binario": "Relatorio de batimento iFood/CardapioWeb/99Food/Rede com 0 divergencias criticas sem solucao + 100% dos ajustes visuais priorizados publicados com deploy seguro.",
     "atingido": false
   },
   "projetos": {
@@ -78,14 +79,7 @@
     "em_andamento": []
   },
   "trabalhos": {
-    "em_andamento": [
-      {
-        "nome": "Auditoria de Seguranca e Backup do Banco",
-        "caminho": "05 - Trabalho/Auditoria de Seguranca e Backup do Banco",
-        "gap": "G04",
-        "status": "em_producao"
-      }
-    ]
+    "em_andamento": []
   },
   "compromissos_avulsos": []
 }

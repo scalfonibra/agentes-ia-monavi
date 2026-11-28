@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, situacao-atual
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '3 - Gaps', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -18,46 +18,35 @@ SENAO:
 
 # 2 - Situacao Atual
 
-Status: rascunho preenchido na pesquisa inicial (aguardando revisao final dos cinco documentos).
+Status: vigente (atualizado apos conclusao 100% da Fase 1 em `2026-11-28`).
 
 ## Resumo em uma tela
 
-O ERP Gestao Certa v2.35 esta rodando em producao na VPS da Hostinger (`app.gestaocerta.io`) e atende bem a operacao diaria (painel ERP, app de entrega e app do entregador funcionando, com consolidacao de canais ja ativa). A transicao de agentes do OpenBot (VPS) para o T3 Code local com DellOS v4 comecou hoje (27/11/2026): o backup de codigo e regras da VPS ja esta no PC, o acesso pelo celular ao T3 no PC de casa e as 2 contas Google dedicadas ja estao funcionando para esta fase, e a auditoria somente leitura dos bancos e seguranca (G04) foi executada com teste isolado de restauracao `ok`; porem o OpenBot ainda roda na VPS, o link e estado do repositorio no GitHub ainda nao foram verificados (sem remote local ou na VPS), ha 4 achados de seguranca/backup para decidir na VPS e o material/skills da mentoria ainda nao foram trazidos para o workspace.
+O ERP Gestao Certa **v2.36** (`0b191f0`) esta rodando estavel em producao na VPS Hostinger (`app.gestaocerta.io`) e tambem validado rodando localmente no PC. A **Fase 1 ("Arrumar a casa") foi 100% concluida em 28/11/2026**: o celular Android e as 2 contas Google dedicadas operam no T3 Code (`G02`); a VPS esta protegida com permissoes `750`/`640`, SSH apenas por chave privada, backup diario cobrindo todos os bancos com `cron 06:15` validado e copia off-site sincronizada no PC (`G04`); o codigo do ERP foi reconciliado no repositorio GitHub privado `scalfonibra/monavi-app-web` com fluxo seguro de deploy Local -> VPS (`G03`); e as 12 pastas do OpenBot foram triadas, tendo regras/skills/scripts migrados para o nucleo unico local e o servico OpenBot desligado da VPS (`G01`). Agora o sistema esta pronto para iniciar a **Fase 2** (auditoria de batimento de canais/taxas `G05` e limpeza visual do ERP `G06`).
 
 ## O retrato
 
-Todos os numeros abaixo foram medidos em `2026-11-27`, com fonte registrada:
+Todos os numeros abaixo foram medidos em `2026-11-28`, com fonte registrada:
 
-- **Versao do ERP em producao:** `2.35` — fonte: `/opt/gestaocerta/app/VERSION` (via backup SSH, 2026-11-27).
-- **Arquivos da aplicacao ERP:** `67` arquivos copiados de `/opt/gestaocerta/app`, incluindo `20` arquivos `.py` em `backend/` (caixa, canais financeiros, cardapio, clientes, Cardapio Web, banco, despacho, DRE, entregadores, entregas, equipe, extrato, fichas/CMV, Foody Delivery, inicio, importacao maquininha Rede, master, rastreio, autenticacao e servidor) e frontend web + KDS + PWA do entregador — fonte: inventario SSH/backup local `backup-vps/gestaocerta`, 2026-11-27.
-- **Servidor VPS:** Hostinger `srv2187616` (`189.24.7.6`), Ubuntu 26.04.1 LTS, Caddy HTTPS nas portas `80`/`443` fazendo proxy reverso para `127.0.0.1:8770` (`gestaocerta.service`) — fonte: inventario SSH VPS, 2026-11-27.
-- **Bancos de dados, seguranca e backups reais na VPS (auditados em 2026-11-27):** banco principal ativo via `DB_PATH` em `/etc/gestaocerta/app.env` (`640`) e `/var/lib/gestaocerta/db/monavi_novo.db` (`45.5 MB`, `640`, SQLite 3.x em WAL, `104` tabelas no teste de restauracao com `PRAGMA integrity_check = ok`), alem de `master.db` (`61 KB`, `644`) e `5` bancos em `empresas/empresa_2.db`..`empresa_6.db` (`942 KB` cada, `644`) dentro de `/var/lib/gestaocerta/db` (`755`). Agendamento `/etc/cron.d/gestaocerta-backup` (`06:15` diario) teve `5` falhas previas de `Permission denied` em `cron.log` e `1` sucesso hoje as `16:15` (`app_2026-11-27_161523.db.gz`, `6.3 MB`); `backup_diario.sh` atualmente esta `-rwxr-xr-x`, mas salva apenas `monavi_novo.db` sem copia off-site (`1.2 GB` acumulados localmente). UFW ativo (`22/80/443`), Fail2ban ativo (`sshd`, `17` falhas / `2` bans), senhas com `PBKDF2-HMAC-SHA256` (`260.000` iteracoes), SSH com `PermitRootLogin yes` e `PasswordAuthentication yes` — fonte: auditoria SSH G04 + `backup-vps/gestaocerta/backend/auth_service.py`, 2026-11-27.
-- **Versionamento Git:** `0` repositorios Git configurados em `/opt/gestaocerta/app` na VPS; repositorio local `E:\Agentes IA Monavi` tem `.git` com `0` remotes configurados — fonte: `git remote -v` na VPS e local, 2026-11-27.
-- **OpenBot na VPS:** `1` instancia ativa sob usuario `openbot` (`/opt/OpenBot`, dados em `/var/lib/openbot`) com `12` pastas de agentes em `/var/lib/openbot/OpenBot/Agents` — fonte: inventario SSH VPS e `backup-vps/openbot`, 2026-11-27.
-- **Provedores de IA no T3 Code local:** `2` contas Google dedicadas conectadas e suficientes para esta fase (`grupoalagoas` e `pizzariamonavi`); e-mail principal mantido desconectado de proposito por seguranca; `Grok` desativado e sem tokens no momento; `GPT` sem tokens e reservado para projeto separado do curso do Dellamarque (nao misturar agora) — fonte: `orchestrator_capabilities` T3 Code + `[usuario]`, 2026-11-27.
-- **Acesso remoto pelo celular:** **ativo e funcionando** — Leonardo ja conversa pelo aplicativo no celular conectado ao T3 rodando no PC de casa — fonte: `[usuario]`, 2026-11-27.
-- **Workspace DellOS v4 local:** instalado em `E:\Agentes IA Monavi` com `71` arquivos em `.claude/` (incluindo adaptacao `.claude/rules/ambiente-t3.md`), `CLAUDE.md`, `AGENTS.md`, `GEMINI.md` e `0` arquivos de mentoria importados em `02 - Recursos/` — fonte: inspecao local PC, 2026-11-27.
-- **Crontabs de usuario verificadas:** `0` tarefas em `crontab -l` de `root`, `openbot` e `gestaocerta` (o cron do backup vive em `/etc/cron.d/gestaocerta-backup`) — fonte: inventario SSH VPS, 2026-11-27.
+- **Versao do ERP em producao e Git:** `2.36` (commit `0b191f0`, tag `v2.36`) — sincronizado entre `E:\Banco de Dados Monavi\app`, `E:\Agentes IA Monavi\backup-vps\gestaocerta`, `/opt/gestaocerta/app` e `https://github.com/scalfonibra/monavi-app-web.git` (`0` segredos em `git ls-files`) — fonte: `git log` / auditoria `G03`, 2026-11-28.
+- **Servidor VPS:** Hostinger `srv2187616` (`189.24.7.6`), Ubuntu 26.04.1 LTS, Caddy HTTPS (`80`/`443`) com proxy para `127.0.0.1:8770` (`gestaocerta.service` `active`), UFW (`22/80/443`), Fail2ban ativo (`sshd`), SSH com `PermitRootLogin prohibit-password` e `PasswordAuthentication no`, uso de RAM em `914 MB` de `7.7 GB` e disco com `10%` de uso (`87 GB` livres) — fonte: auditoria SSH, 2026-11-28.
+- **Bancos de dados e backups na VPS e PC:** `/var/lib/gestaocerta/db` (`750`) contendo `monavi_novo.db` (`~50.4 MB`, `640`, `106` tabelas), `master.db` (`61 KB`, `640`, `6` tabelas) e `4` bancos em `empresas/empresa_2.db`..`empresa_5.db` (`942 KB` cada, `640`, `82` tabelas em `empresa_2.db`). Script `/opt/gestaocerta/app/deploy/backup_diario.sh` cobre todos os `6` bancos com `PRAGMA integrity_check`; `cron 06:15` rodou em `2026-11-28` sem erros; `18` backups sincronizados off-site em `E:\Agentes IA Monavi\backups-vps-offsite` via `02 - Recursos/scripts/sincronizar_backups.ps1` — fonte: auditorias `G04`, 2026-11-28.
+- **OpenBot na VPS:** **desativado** (`openbot.service`, `openbot-update.timer` e `openbot-update-request.path` `disabled` / `inactive`; `0` processos rodando). Todas as `12` pastas de agentes e o acervo `Shared/Monavi` foram triados no PC e compactados em `06 - Arquivados/openbot-legado-2026-11-28.tar.gz` (`17.4 MB`) — fonte: auditoria `G01`, 2026-11-28.
+- **Workspace DellOS v4 local (`E:\Agentes IA Monavi`):** Git local ativo (commit `1e4a292`, ainda pendente ligar remote GitHub privado deste workspace); `.claude/rules/regras-monavi.md` criada; skills `conciliacao-pedidos-monavi` e `fechamento-diario-monavi` migradas; `02 - Recursos/` populado com `scripts-reconciliacao-legado/`, `acervo-monavi-legado/`, `email_service_legado_v219.py` e `scripts/` operacionais (`0` arquivos de mentoria Dellamarque importados ainda) — fonte: inspecao local PC, 2026-11-28.
+- **Provedores de IA e acesso remoto no T3 Code:** `2` contas Google dedicadas conectadas (`grupoalagoas` e `pizzariamonavi`) operando sequencialmente; e-mail principal mantido desconectado por seguranca; `Grok` e `GPT` fora desta fase; celular Android ativo e conectado ao T3 no PC de casa — fonte: `[usuario]` + `orchestrator_capabilities`, 2026-11-27/28.
 
 ## O que ja existe
 
 | Peca | Estado hoje | Quem usa |
 |---|---|---|
-| Painel ERP Gestao Certa v2.35 (`app.gestaocerta.io`) | Funcionando bem em producao, sem estar quebrado; consolidacao de canais ativa com poucos erros encontrados; precisa de limpeza visual/layout (excesso de informacao em tela) `[usuario]` | Leonardo (gestao da Pizzaria Monavi) |
-| App de entrega e App do entregador (PWA/KDS do Gestao Certa) | Funcionando bem na operacao diaria `[usuario]` | Equipe de despacho e entregadores da Pizzaria Monavi |
-| Acesso pelo celular + 2 contas Google dedicadas no T3 (`grupoalagoas` e `pizzariamonavi`) | Ativo e funcionando no PC de casa e pelo celular `[usuario]` | Leonardo (operacao diaria com o operador T3) |
-| Backup inicial da VPS no PC (`backup-vps/`) | Salvo localmente (`gestaocerta` + `openbot/AGENTS.md` + `openbot/Agents`), protegido no `.gitignore` `[externo: backup local 2026-11-27]` | Leonardo e agente T3 (referencia local de migracao) |
-| Acesso SSH dedicado PC -> VPS (`monavi_vps_ed25519`) | Configurado e testado com sucesso como `root@189.24.7.6` `[externo: teste SSH 2026-11-27]` | Leonardo e agente T3 (manutencao e deploy futuro) |
-| Base operacional DellOS v4 no T3 Code (`E:\Agentes IA Monavi`) | Instalada e adaptada para T3 (`ambiente-t3.md`), `CLAUDE.md` personalizado e Trabalho 2 (`G04`) em `05 - Trabalho/` `[externo: instalacao local 2026-11-27]` | Leonardo e agente principal T3 |
-| OpenBot na VPS (`/opt/OpenBot`) | Ainda rodando na VPS, previsto para desligamento apos migracao segura `[usuario]` | Em transicao de saida (uso anterior do Leonardo) |
+| Painel ERP Gestao Certa `v2.36` (`app.gestaocerta.io` e `E:\Banco de Dados Monavi\app`) | Funcionando estavel em producao e testado localmente (`HTTP 200`); consolidacao ativa; pendente auditoria formal de batimento (`G05`) e limpeza visual (`G06`) | Leonardo, equipe de despacho e entregadores |
+| Fluxo seguro GitHub + Deploy (`02 - Recursos/scripts/deploy_gestaocerta_vps.ps1`) | Ativo e validado (`scalfonibra/monavi-app-web`, tag `v2.36`); pendente migrar autenticacao GitHub de token `ghu_` para chave SSH definitiva | Leonardo e operador T3 |
+| Seguranca da VPS + Backups off-site (`02 - Recursos/scripts/sincronizar_backups.ps1`) | Permissoes `750`/`640`, SSH apenas por chave, `18` arquivos `.db.gz` sincronizados no PC e integridade testada | Leonardo e operador T3 |
+| Nucleo unico DellOS v4 + Skills e Regras Monavi (`E:\Agentes IA Monavi`) | Base local ativa, `12/12` pastas OpenBot triadas e acervo legado salvo em `02 - Recursos/` e `06 - Arquivados/` | Leonardo e operador principal T3 |
 
 ## O que nao foi medido
 
-- **Execucao automatica futura do cron de backup (`06:15`):** a auditoria de `2026-11-27` concluiu o diagnostico inicial de seguranca e testou restauracao em copia isolada, mas ainda falta observar o proximo disparo automatico das `06:15` sem erro apos os ajustes aprovados pelo Leonardo. `[externo: auditoria G04 2026-11-27]`
-- **Batimento auditado de canais e taxas:** embora a consolidacao rode com poucos erros relatados, ainda nao ha auditoria datada confirmando se dados de iFood, Cardapio Web e 99Food, tempos e taxas de maquininha (Rede) batem 100%. `[usuario]`
-- **Horas semanais/diarias gastas em tarefas manuais:** nao medido numericamente; relatado qualitativamente como horas por dia e atrasos de 1 a 2 meses em alguns controles. `[usuario]`
-- **Repositorio GitHub do Gestao Certa:** link e estado real no GitHub ainda nao foram informados/verificados. `[externo: git local 2026-11-27]`
-- **Conteudo das 12 pastas de agentes do OpenBot:** ainda nao foi triado para identificar o que aproveitar (prompts, scripts de reconciliacao, regras) e o que descartar. `[externo: backup local 2026-11-27]`
-- **Consumo real de cota/creditos nas 2 contas Google conectadas:** nao medido. `[usuario]`
-- **Lista completa de ajustes finos de layout e informacoes desnecessarias no ERP:** ainda nao levantada tela por tela. `[usuario]`
-- **Inventario de skills e materiais da mentoria do Dellamarque:** citado que ha materiais e uma skill nova de analise semanal do iFood ainda nao trazidos para `02 - Recursos/`. `[usuario]`
+- **Primeiro disparo automatico do novo `backup_diario.sh` ampliado (`06:15` de `2026-11-29`):** o cron das `06:15` ja rodou sem erro hoje (`app_*.db.gz`), e o script ampliado (`6` bancos) passou no teste manual como `gestaocerta`; falta confirmar o primeiro disparo automatico noturno do novo script em `2026-11-29`. `[externo: cron VPS 2026-11-28]`
+- **Batimento auditado de canais e taxas (`G05`):** ainda nao ha auditoria datada comparando iFood, Cardapio Web, 99Food, tempos e taxas de maquininha (Rede) em periodo fechado. `[usuario]`
+- **Lista completa de ajustes finos de layout (`G06`):** ainda nao levantada tela por tela com o Leonardo. `[usuario]`
+- **Horas semanais gastas em tarefas manuais e acervo da mentoria (`G07`):** pendente para a Fase 3, apos liberacao do Leonardo. `[usuario]`

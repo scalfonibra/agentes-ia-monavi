@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, destino-desejado
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '01 - Sistema/Usuario.md', why: 'nao negociaveis pessoais e operacionais do usuario'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -19,7 +19,7 @@ SENAO:
 
 # 1 - Destino Desejado
 
-Status: rascunho preenchido na pesquisa inicial (aguardando revisao final dos cinco documentos).
+Status: vigente (validado pelo Leonardo na pesquisa inicial em `2026-11-27` e revisado em `2026-11-28`). `[usuario]`
 
 ## A vontade
 
@@ -80,5 +80,3 @@ O destino e considerado alcancado quando os Gaps ficarem vazios nos quatro pilar
 2. **Dados unificados e producao estavel:** ERP Gestao Certa rodando de forma estavel na VPS (com deploy controlado a partir do PC), consolidando os dados de iFood, 99Food, Cardapio Web e Foody Delivery sem quebrar a operacao diaria.
 3. **Controles operacionais em dia:** as tarefas manuais priorizadas (caixa, conferencia de pagamentos, CMV, cardapio, lancamentos e analises) operando pelo sistema/automacoes seguras, sem ficarem meses sem execucao.
 4. **Seguranca de dados e inteligencia proativa:** protecao e backup do banco de dados de clientes auditados, layout do ERP limpo do excesso de informacao, e primeiras analises proativas da mentoria (ex.: analise semanal do iFood, alertas de margem/cardapio/oportunidades 99Food) ativas apos a base local estar consolidada.
-
-Pendencia de refino: transformar os quatro pilares em medidas objetivas verificaveis ao fechar `03 - Crescimento/3 - Gaps.md`.

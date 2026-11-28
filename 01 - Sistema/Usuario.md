@@ -1,7 +1,7 @@
 ---
 tags: usuario, sistema
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
   - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
@@ -65,4 +65,4 @@ Origem dos nao negociaveis acima: `[usuario]`.
 ## Candidatos a memoria
 
 - Envia mensagens ditadas por voz e prefere passo a passo direto, sem assumir conhecimento previo de paineis ou terminais (inferido da conversa de 2026-11-27; nao confirmado explicitamente).
-- Regras herdadas de `backup-vps/openbot/AGENTS.md` (proibicao de alterar portais externos como iFood, 99Food, CardapioWeb, Rede ou executar Pix/pagamentos sem ordem direta; limite estrito de 1 agente Google por vez e parada imediata em erro 429/403): presentes no backup antigo, aguardando confirmacao do Leonardo para migracao definitiva.
+- Regras herdadas do OpenBot (portais externos em modo leitura, proibicao de Pix sem ordem direta, horarios 18h-06h, fiado da equipe, taxa 1,10% Pix Rede, faxina Janaine R$ 175/175, manter precos 99Food e descontos 30-50%, meta CMV 42-45%): migradas na triagem G01 para `.claude/rules/regras-monavi.md`, aguardando confirmacao final do Leonardo.

@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, sequencia
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -26,13 +26,14 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## O Marco
 
-- **Marco ativo (Fase 1 - CONCLUIDA em 2026-11-28):** Arrumar a casa e concluir a soberania local (`G02`, `G04`, `G03` e `G01` todos fechados). `[usuario]`
-- **Criterio de sim ou nao:** (1) `[CONCLUIDO 2026-11-27]` T3 acessivel pelo celular com as 2 contas Google dedicadas ativas; (2) `[CONCLUIDO 2026-11-28]` seguranca e permissoes dos bancos auditadas com backup automatico rodando e restauracao testada; (3) `[CONCLUIDO 2026-11-28]` codigo do Gestao Certa em repositorio GitHub privado com ciclo local -> VPS validado; (4) `[CONCLUIDO 2026-11-28]` `12/12` pastas do OpenBot triadas e OpenBot desativado na VPS.
-- **Prazo:** Pendente de definicao pelo Leonardo (`[usuario]`).
+- **Marco anterior (Fase 1 - CONCLUIDA em 2026-11-28):** Arrumar a casa e concluir a soberania local (`G02`, `G04`, `G03` e `G01` todos fechados). `[usuario]`
+- **Marco ativo agora (Fase 2 — Conferencia e Ajustes do ERP):** Garantir dados 100% confiaveis entre iFood, Cardapio Web, 99Food e maquininha Rede (`G05`) e limpar as telas do Gestao Certa (`G06`).
+- **Criterio de sim ou nao (Fase 2):** (1) Relatorio datado de batimento entre canais e taxas com `0` divergencias criticas sem explicacao ou correcao; (2) `100%` dos ajustes visuais priorizados pelo Leonardo aplicados localmente, publicados via `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1` e validados em producao.
+- **Prazo:** A combinar com o Leonardo conforme necessidade da operacao.
 
 ## A ordem
 
-Ordem aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` compoem o Marco ativo (Fase 1); `5` e `6` compoem a Fase 2; `7` fica reservado para a Fase 3 (futura, apos casa arrumada e liberacao de rotinas).
+Ordem aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` compuseram a Fase 1 (concluida em `2026-11-28`); `5` e `6` compoem o Marco ativo agora (Fase 2); `7` fica reservado para a Fase 3 (futura, apos liberacao de rotinas).
 
 | # | Trabalho | O que entrega | Gaps que fecha | Quem faz | Quem confere | Depende de | Pronto quando |
 |---|---|---|---|---|---|---|---|

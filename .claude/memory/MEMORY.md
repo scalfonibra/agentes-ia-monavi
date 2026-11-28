@@ -10,11 +10,14 @@ Mantenha curto. Se um assunto pedir detalhes, crie um topico em `.claude/memory/
 
 ## Fatos persistentes
 
-- A direcao final pertence ao humano dono do projeto.
+- A direcao final pertence ao Leonardo (dono da Pizzaria Monavi, abertura diaria 18h-00h, dia operacional 18h-06h).
 - O agente deve buscar contexto real antes de responder sobre arquivos, projeto ou estado.
-- Historico vai para diario. Estado vai para Estado.json. Preferencias do usuario vao para `01 - Sistema/Usuario.md`.
+- Historico vai para diario (`01 - Sistema/Diario/`). Estado vai para `01 - Sistema/Estado.json`. Preferencias do usuario vao para `01 - Sistema/Usuario.md`.
+- **VPS de producao (exclusiva do ERP Gestao Certa):** `root@189.24.7.6` (`srv2187616.hstgr.cloud`), acesso apenas por chave SSH (`C:\Users\Home\.ssh\monavi_vps_ed25519`), dominio `https://app.gestaocerta.io/` (`gestaocerta.service` em `127.0.0.1:8770`). OpenBot desabilitado (`0` processos).
+- **Bancos na VPS:** `/var/lib/gestaocerta/db/monavi_novo.db` (principal), `master.db` e `empresas/empresa_2..5.db`, todos com permissao `640` (`gestaocerta:gestaocerta`). Backup diario as `06:15` via `/opt/gestaocerta/app/deploy/backup_diario.sh`.
+- **Codigo e Git do ERP:** checkout oficial de trabalho no PC em `E:\Banco de Dados Monavi\app`, espelho em `E:\Agentes IA Monavi\backup-vps\gestaocerta`, producao em `/opt/gestaocerta/app`, repositorio GitHub privado `https://github.com/scalfonibra/monavi-app-web.git` (versao atual `v2.36`, commit `0b191f0`).
+- **Scripts operacionais no PC:** `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1` (deploy seguro Local -> VPS) e `02 - Recursos/scripts/sincronizar_backups.ps1` (copia off-site para `backups-vps-offsite/`).
 
 ## Topicos
 
 Nenhum topico criado ainda.
-

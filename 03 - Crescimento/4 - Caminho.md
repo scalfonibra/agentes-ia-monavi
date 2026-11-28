@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, caminho
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-27
+Ultima Atualizacao: 2026-11-28
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -29,16 +29,16 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 - **Pronto quando:** celular funcionando com o T3 no PC de casa (`sim`) e 2 contas Google dedicadas ativas no T3 (`sim`) — atingido em `2026-11-27`.
 - **Quem usa a peca e em que momento:** Leonardo, diariamente pelo PC de casa e pelo celular sempre que acionar o operador principal no T3.
 
-## Rota 2 - Seguranca do banco e fluxo GitHub/Deploy seguro do ERP (fecha G04 e G03)
+## Rota 2 [CONCLUIDA em 2026-11-28] - Seguranca do banco e fluxo GitHub/Deploy seguro do ERP (fechou G04 e G03)
 
 - **O que o destino pede:** manter dados sensiveis de clientes protegidos e com backup comprovado, e desenvolver/testar o ERP Gestao Certa localmente no PC antes de publicar na VPS sem interromper a operacao diaria (abertura as 18h).
-- **O que ja existe e se aproveita:** VPS Hostinger `189.24.7.6` com chave SSH dedicada (`monavi_vps_ed25519`), Gestao Certa v2.35 rodando estavel via `gestaocerta.service` e Caddy HTTPS, script `deploy/backup_diario.sh` ja pronto e copia local de referencia em `backup-vps/gestaocerta`.
-- **O que muda:** auditar permissoes, firewall, protecao/criptografia de `/var/lib/gestaocerta/db/app.db` e `/etc/gestaocerta/app.env`; confirmar ou configurar o agendamento efetivo do `backup_diario.sh` e testar restauracao em copia isolada; conectar repositorio GitHub privado ao PC e a VPS; validar o ERP rodando localmente e executar 1 deploy controlado fora do horario das 18h.
+- **O que ja existe e se aproveita:** VPS Hostinger `189.24.7.6` com chave SSH dedicada (`monavi_vps_ed25519`), Gestao Certa v2.36 (`0b191f0`) rodando estavel via `gestaocerta.service` e Caddy HTTPS, script `deploy/backup_diario.sh` ampliado e copia local em `E:\Banco de Dados Monavi\app` + `backup-vps/gestaocerta`.
+- **O que muda:** auditadas permissoes (`750`/`640`), firewall, protecao de `/var/lib/gestaocerta/db/monavi_novo.db` (`master.db` e `empresas/*.db`) e `/etc/gestaocerta/app.env`; confirmado cron `06:15` do `backup_diario.sh` com restauracao testada em copia isolada; conectado repositorio GitHub privado `scalfonibra/monavi-app-web` ao PC e a VPS; validado o ERP rodando localmente e executado deploy controlado via `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1`.
 - **Quem faz e quem confere:** operador principal T3 realiza a auditoria e prepara o fluxo Git/deploy (com confirmacao explicita do Leonardo antes de qualquer escrita ou restart na VPS); conferencia por subagente independente (que nao executou a alteracao) + validacao do Leonardo em `app.gestaocerta.io`.
 - **Pronto quando:** auditoria de seguranca concluida, backup automatico rodando com restauracao comprovada em copia isolada, repositorio GitHub privado conectado e 1 ciclo local -> VPS concluido com 0 queda na abertura das 18h.
 - **Quem usa a peca e em que momento:** Leonardo e operador principal T3 em toda manutencao, correcao ou evolucao do ERP Gestao Certa.
 
-## Rota 3 - Consolidacao no nucleo unico e desligamento do OpenBot (fecha G01)
+## Rota 3 [CONCLUIDA em 2026-11-28] - Consolidacao no nucleo unico e desligamento do OpenBot (fechou G01)
 
 - **O que o destino pede:** aposentar o OpenBot (licenca nao comercial), sair da proliferacao de agentes isolados, manter VPS exclusiva para a aplicacao web e consolidar todo conhecimento util localmente sob 1 operador principal portavel.
 - **O que ja existe e se aproveita:** backup completo de `/var/lib/openbot/AGENTS.md` e das 12 pastas de agentes salvo em `backup-vps/openbot/`, alem da estrutura local `.claude/rules/`, `.claude/skills/`, `02 - Recursos/` e `06 - Arquivados/`.
@@ -50,7 +50,7 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 ## Rota 4 - Conferencia de canais/taxas e limpeza visual do ERP (Fase 2 - fecha G05 e G06)
 
 - **O que o destino pede:** garantir confiabilidade dos numeros consolidados (iFood, Cardapio Web, 99Food, tempos e taxas da maquininha Rede) e remover excessos de informacao nas telas diarias do ERP.
-- **O que ja existe e se aproveita:** servicos ja prontos no Gestao Certa v2.35 (`cw_service.py`, `foody_service.py`, `maquininha_import_service.py`, `canal_financeiro_service.py`, `dre_service.py`, `caixa_service.py`), frontend atual e eventuais scripts de reconciliacao aproveitados do backup do OpenBot.
+- **O que ja existe e se aproveita:** servicos ja prontos no Gestao Certa v2.36 (`cw_service.py`, `foody_service.py`, `maquininha_import_service.py`, `canal_financeiro_service.py`, `dre_service.py`, `caixa_service.py`), frontend atual, skill `conciliacao-pedidos-monavi` e scripts de reconciliacao em `02 - Recursos/scripts-reconciliacao-legado/`.
 - **O que muda:** executar conferencia formal de um periodo fechado comparando os canais e taxas e gerar relatorio datado; levantar com Leonardo o que sai ou melhora em cada tela; aplicar ajustes localmente e subir via fluxo Git validado na Rota 2.
 - **Quem faz e quem confere:** operador principal T3 executa a auditoria de dados e os ajustes locais; subagente independente confere relatorio/codigo e Leonardo valida as telas antes do deploy.
 - **Pronto quando:** relatorio de batimento datado registra `0` divergencias criticas sem explicacao/correcao e `100%` dos ajustes de tela priorizados pelo Leonardo estao validados em producao.
@@ -73,6 +73,6 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## Pontos soltos
 
-- **Prazo-alvo do Primeiro Marco ("Arrumar a casa"):** definir data ou janela de semanas — responsavel: Leonardo.
-- **Link e acesso ao repositorio GitHub privado do Gestao Certa:** informar URL ou criar repositorio privado — responsavel: Leonardo (no Trabalho 3).
-- **Regras herdadas de `backup-vps/openbot/AGENTS.md`** (portais externos iFood/99Food/CardapioWeb/Rede e proibicao de Pix sem ordem direta): confirmar migracao definitiva para `.claude/rules/` — responsavel: Leonardo (no Trabalho 4).
+- **Chave SSH definitiva no GitHub e remote privado do workspace DellOS:** substituir o token temporario `ghu_` herdado do OpenBot por chave SSH permanente no GitHub do Leonardo (`scalfonibra`) e ligar o workspace `E:\Agentes IA Monavi` ao GitHub privado.
+- **Confirmacao final das regras em `.claude/rules/regras-monavi.md`:** validar com o Leonardo que todas as regras herdadas da operacao seguem vigentes.
+- **Prazo-alvo da Fase 2 (`G05` e `G06`):** definir se necessario com o Leonardo.

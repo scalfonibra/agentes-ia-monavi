@@ -1,0 +1,98 @@
+# -*- coding: utf-8 -*-
+# Script de deploy seguro Local (PC) -> VPS (Hostinger 189.24.7.6) para o ERP Gestao Certa
+param(
+    [string]$SourceDir = "E:\Banco de Dados Monavi\app",
+    [string]$MirrorDir = "E:\Agentes IA Monavi\backup-vps\gestaocerta",
+    [string]$SshKey = "C:\Users\Home\.ssh\monavi_vps_ed25519",
+    [string]$VpsHost = "root@189.24.7.6",
+    [switch]$SkipBackup,
+    [switch]$AllowDirty,
+    [switch]$ForceHorarioOperacional
+)
+
+$ErrorActionPreference = "Stop"
+
+Write-Host "=== 1. VERIFICANDO HORARIO OPERACIONAL, GIT E SINTAXE LOCAL ===" -ForegroundColor Cyan
+$hora = (Get-Date).Hour
+if (($hora -ge 18 -or $hora -lt 1) -and -not $ForceHorarioOperacional) {
+    throw "BLOQUEADO: Horario operacional da Pizzaria Monavi (18h as 01h). Para autorizar deploy em emergencia, passe -ForceHorarioOperacional."
+}
+
+if (!(Test-Path $SourceDir)) {
+    throw "Diretorio fonte nao encontrado: $SourceDir"
+}
+
+if (-not $AllowDirty) {
+    $gitStatus = & git -C $SourceDir status --short
+    if ($gitStatus) {
+        throw "BLOQUEADO: Existem alteracoes nao comitadas em $SourceDir. Faca commit antes do deploy (ou use -AllowDirty)."
+    }
+}
+
+python -c "
+import pathlib, py_compile
+root = pathlib.Path(r'$SourceDir')
+files = list(root.glob('*.py')) + list((root / 'backend').glob('*.py'))
+for f in sorted(files):
+    py_compile.compile(str(f), doraise=True)
+print(f'Sintaxe Python validada com sucesso ({len(files)} arquivos).')
+"
+if ($LASTEXITCODE -ne 0) { throw "Falha na compilacao Python local. Deploy abortado." }
+
+if (-not $SkipBackup) {
+    Write-Host "`n=== 2. DISPARANDO BACKUP DE SEGURANCA NA VPS ANTES DO DEPLOY ===" -ForegroundColor Cyan
+    & ssh -i $SshKey $VpsHost "su -s /bin/bash gestaocerta -c '/opt/gestaocerta/app/deploy/backup_diario.sh'"
+    if ($LASTEXITCODE -ne 0) { throw "Falha no backup previo na VPS. Deploy abortado." }
+}
+
+Write-Host "`n=== 3. EMPACOTANDO E ENVIANDO CODIGO VERSIONADO PARA A VPS ===" -ForegroundColor Cyan
+$tmpTar = Join-Path $env:TEMP "gestaocerta_deploy_$(Get-Date -Format 'yyyyMMdd_HHmmss').tar.gz"
+& tar --exclude='.secrets' --exclude='data' --exclude='__pycache__' --exclude='*.pyc' --exclude='*.bak*' --exclude='*.db*' -czf $tmpTar -C $SourceDir .
+if ($LASTEXITCODE -ne 0) { throw "Falha ao criar pacote tar.gz local." }
+
+& scp -i $SshKey $tmpTar "${VpsHost}:/tmp/gestaocerta_deploy.tar.gz"
+$scpExit = $LASTEXITCODE
+Remove-Item $tmpTar -Force -ErrorAction SilentlyContinue
+if ($scpExit -ne 0) { throw "Falha ao enviar pacote via SCP para a VPS." }
+
+Write-Host "`n=== 4. APLICANDO ATUALIZACAO E VALIDANDO HEALTHCHECK NA VPS ===" -ForegroundColor Cyan
+$remoteCmd = @'
+set -e
+tar --warning=no-unknown-keyword -xzf /tmp/gestaocerta_deploy.tar.gz -C /opt/gestaocerta/app
+rm -f /tmp/gestaocerta_deploy.tar.gz
+chown -R gestaocerta:gestaocerta /opt/gestaocerta/app
+chmod 755 /opt/gestaocerta/app/deploy/backup_diario.sh
+systemctl restart gestaocerta.service
+sleep 2
+STATUS=$(systemctl is-active gestaocerta.service)
+if [ "$STATUS" != "active" ]; then
+    echo "ERRO: gestaocerta.service esta $STATUS" >&2
+    exit 1
+fi
+HTTP_LOCAL=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8770/)
+if [ "$HTTP_LOCAL" != "200" ]; then
+    echo "ERRO: Healthcheck local retornou HTTP $HTTP_LOCAL" >&2
+    exit 1
+fi
+echo "Healthcheck VPS OK (service=$STATUS, http_local=$HTTP_LOCAL)"
+'@
+$remoteCmd | & ssh -i $SshKey $VpsHost "bash -s"
+if ($LASTEXITCODE -ne 0) { throw "Erro na aplicacao ou healthcheck interno na VPS!" }
+
+Write-Host "`n=== 5. VALIDANDO URL PUBLICA E SINCRONIZANDO ESPELHO LOCAL ===" -ForegroundColor Cyan
+$httpPublic = & curl.exe -s -o NUL -w "%{http_code}" --max-time 10 "https://app.gestaocerta.io/"
+if ($httpPublic -ne "200") {
+    throw "ALERTA: https://app.gestaocerta.io/ retornou HTTP $httpPublic!"
+}
+Write-Host "URL publica https://app.gestaocerta.io/ -> HTTP $httpPublic OK" -ForegroundColor Green
+
+if (Test-Path $MirrorDir) {
+    & git -C $MirrorDir fetch origin 2>$null
+    $headLocal = (& git -C $SourceDir rev-parse HEAD).Trim()
+    $headMirror = (& git -C $MirrorDir rev-parse HEAD).Trim()
+    if ($headLocal -ne $headMirror) {
+        & git -C $MirrorDir pull --ff-only origin main 2>$null
+    }
+}
+
+Write-Host "`n=== DEPLOY CONCLUIDO E VALIDADO COM HTTP 200 OK ===" -ForegroundColor Green

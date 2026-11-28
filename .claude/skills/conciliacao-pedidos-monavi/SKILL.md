@@ -18,10 +18,10 @@ description: Concilia pedidos do Monavi entre CardápioWeb, iFood e 99Food pelo
    - Regra: não use o resumo diário da loja como lista de pedidos, porque ele traz um total por dia e não o repasse por pedido.
 
 2. **Leia os arquivos sem alterar a produção.**
-   - Use Python com `pandas` e `openpyxl` para `.xlsx`; use `sqlite3` com URI `file:<caminho>?mode=ro` para abrir o banco em somente leitura.
-   - Registre o SHA-256 do `monavi.db` antes e depois.
-   - Regra: nunca rode `sincronizar` nem grave no `monavi.db` de produção, porque isso sobrescreve o CMV por ficha com percentual fixo e altera o objeto auditado.
-   - Regra: não apague arquivos do usuário; mantenha a lógica no script de consolidação e remova apenas artefatos temporários que você mesmo criou.
+   - Use Python com `pandas`/`openpyxl` (ou `xlrd`) para `.xlsx`/`.xls`; use `sqlite3` com URI `file:<caminho>?mode=ro` para abrir o banco em somente leitura (em testes, use sempre uma cópia isolada de `monavi_novo.db`).
+   - Registre o SHA-256 da cópia de `monavi_novo.db` antes e depois.
+   - Regra: nunca grave no `monavi_novo.db` de produção durante a auditoria e nunca sobrescreva CMV por ficha com percentual fixo.
+   - Regra: não apague arquivos do usuário; mantenha a lógica em script reproduzível em `02 - Recursos/` ou no próprio trabalho e remova apenas artefatos temporários que você mesmo criou.
 
 3. **Padronize as chaves e faça o casamento.**
    - No CardápioWeb, localize `Código externo do pedido`.
@@ -78,15 +78,15 @@ description: Concilia pedidos do Monavi entre CardápioWeb, iFood e 99Food pelo
 - Declare explicitamente o que o banco não guarda, como endereço, e o que não foi possível conferir.
 - Separe as seções Confirmado e Relato; não transforme explicação de terceiro em fato.
 - Se valores estiverem no escopo, coloque-os em seção separada, com a fórmula usada e o total; se o pedido for apenas identificação e campos, diga que valores ficaram fora.
-- Informe que a produção não foi alterada, o hash do banco e o caminho do script reproduzível.
+- Informe que a produção não foi alterada, o hash da cópia de `monavi_novo.db` e o caminho do script reproduzível.
 
 ## Como checar
 
 - Rode o script duas vezes nos mesmos arquivos e compare contagens e exceções.
-- Recalcule de forma independente com `pandas`: contagem por canal, soma dos valores pagos e soma dos líquidos quando houver valores.
+- Recalcule de forma independente com Python/`pandas`: contagem por canal, soma dos valores pagos e soma dos líquidos quando houver valores.
 - Verifique o casamento 1:1 dos códigos, a ausência de duplicados e a ausência de códigos vazios em iFood e 99Food.
 - Confira uma amostra campo a campo contra a API ou o arquivo, incluindo um pedido com combo e um de retirada sem endereço.
 - Confirme que casados + faltantes = origem e que extras são zero ou estão justificados.
-- Confirme o SHA-256 do `monavi.db` inalterado e a ausência de execução de `sincronizar`.
+- Confirme o SHA-256 de `monavi_novo.db` inalterado.
 - Verifique se cada número do relatório aponta para arquivo, aba, linha ou consulta; sem rastreabilidade, não entregue.
 - Classifique sobras como alerta, não como erro, até provar a causa.
