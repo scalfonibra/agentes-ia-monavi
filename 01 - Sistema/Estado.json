@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T15:23:00+00:00",
+  "atualizado_em": "2026-11-28T15:37:00+00:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Revisao da Etapa 4 (Fase 1) concluida e reconciliada com o codigo do Gestao Certa: separados Lanche da Equipe (cliente Pizzaria Monavi) vs. Pizza comprada no fiado por colaborador, e Horario de Funcionamento (18h-00h) vs. Dia Operacional do ERP (18h-06h).",
-    "proximo_passo": "Iniciar a Etapa 5 (G05 - Auditoria de batimento de canais e taxas: iFood, CardapioWeb, 99Food, tempos e taxas Rede); em paralelo, checar na abertura de 2026-11-29 o disparo automatico do backup ampliado as 06:15.",
+    "ultima_acao": "Etapa 5 (G05 - Auditoria de batimento de canais, tempos e taxas) concluida com 0 erros de calculo nos 8 dias fechados (17/11 a 25/11); relatorio salvo em 05 - Trabalho/Auditoria de Batimento de Canais e Taxas/C - Pronto/Relatorio - Auditoria G05 2026-11-28.md. Criada Etapa 8 (G08) para automacao futura de relatorios (iFood, 99Food, Rede, Pluxee) e tratamento de gorjeta na maquininha.",
+    "proximo_passo": "Iniciar Etapa 6 (G06 - Limpar e ajustar telas do Gestao Certa): receber do Leonardo a lista das telas/informacoes que incomodam no uso diario.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
