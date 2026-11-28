@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T15:37:00+00:00",
+  "atualizado_em": "2026-11-28T15:48:32-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Etapa 5 (G05 - Auditoria de batimento de canais, tempos e taxas) concluida com 0 erros de calculo nos 8 dias fechados (17/11 a 25/11); relatorio salvo em 05 - Trabalho/Auditoria de Batimento de Canais e Taxas/C - Pronto/Relatorio - Auditoria G05 2026-11-28.md. Criada Etapa 8 (G08) para automacao futura de relatorios (iFood, 99Food, Rede, Pluxee) e tratamento de gorjeta na maquininha.",
-    "proximo_passo": "Iniciar Etapa 6 (G06 - Limpar e ajustar telas do Gestao Certa): receber do Leonardo a lista das telas/informacoes que incomodam no uso diario.",
+    "ultima_acao": "Etapa 6 (G06) concluida: Inicio 80/20, Raio-X, KDS somente Cozinha, iFood Etapa 2, agrupamento direcional 30/500m, separacao Entregas x Equipe, isolamento Empresas validado e deploy v2.37 (ff62055) publicado na VPS (app.gestaocerta.io HTTP 200).",
+    "proximo_passo": "Iniciar Fase 3 - Etapa 7 (G07: Acervo da mentoria Dellamarque e automacoes inteligentes) mediante autorizacao do Leonardo.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -67,9 +67,9 @@
     }
   },
   "marco": {
-    "descricao": "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): iniciar Etapa 5 (G05 - Auditoria de batimento de canais e taxas).",
+    "descricao": "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): concluida e publicada em producao (v2.37).",
     "criterio_binario": "Relatorio datado de batimento (iFood, CardapioWeb, 99Food e Rede) com 0 divergencias criticas sem explicacao ou correcao + 100% dos ajustes de tela (G06) aplicados.",
-    "atingido": false
+    "atingido": true
   },
   "projetos": {
     "ativo_agora": null,
