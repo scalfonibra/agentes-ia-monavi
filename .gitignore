@@ -1,0 +1,19 @@
+# Backups da VPS (conteúdo bruto e possíveis dados locais)
+backup-vps/
+backups-vps-offsite/
+*.tar.gz
+*.db.gz
+*.db
+
+# Segredos e variáveis de ambiente
+.env
+.env.*
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/

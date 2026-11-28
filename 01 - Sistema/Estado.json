@@ -1,0 +1,90 @@
+{
+  "atualizado_em": "2026-11-28T13:31:00+00:00",
+  "estrutura": {
+    "versao": "4",
+    "pastas": {
+      "sistema": "01 - Sistema",
+      "recursos": "02 - Recursos",
+      "crescimento": "03 - Crescimento",
+      "projetos": "04 - Projetos",
+      "trabalho": "05 - Trabalho",
+      "arquivados": "06 - Arquivados"
+    }
+  },
+  "personalizacao": {
+    "status": "concluida",
+    "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
+  },
+  "sessao_corrente": {
+    "ultima_acao": "Trabalho 3 (G03 - GitHub Privado e Fluxo Seguro de Deploy) concluido e aprovado por subagente independente (scalfonibra/monavi-app-web reconciliado em v2.36 / 0b191f0 no PC, VPS e GitHub sem segredos; ERP validado rodando localmente e deploy_gestaocerta_vps.ps1 validado com HTTP 200).",
+    "proximo_passo": "Iniciar Trabalho 4 (G01 - Triagem das 12 pastas do OpenBot + Desligamento seguro do OpenBot na VPS).",
+    "decisoes_da_sessao": [
+      "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
+      "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
+      "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
+      "G02 fechado: celular ativo no PC de casa + 2 contas Google dedicadas (e-mail principal mantido desconectado por seguranca; Grok/GPT fora desta fase por falta de token e separacao de projetos)",
+      "G04 fechado: correcoes aplicadas na VPS em 2026-11-28 fora do horario das 18h com aprovacao do Leonardo e conferencia independente aprovada",
+      "Modelo do thread configurado para gemini-4-argon (thought_level: medium) na conta grupoalagoas",
+      "G03 fechado: repositorio GitHub privado scalfonibra/monavi-app-web sincronizado na v2.36 (0b191f0), ERP testado local e deploy seguro Local -> VPS validado e aprovado por auditor independente"
+    ],
+    "fontes_carregadas_em": "2026-11-28T13:31:00+00:00"
+  },
+  "fundacao": {
+    "destino_desejado": {
+      "status": "vigente",
+      "ultima_atualizacao": "2026-11-27",
+      "pendencias": []
+    },
+    "situacao_atual": {
+      "status": "vigente",
+      "ultima_atualizacao": "2026-11-28",
+      "pendencias": [
+        "Triar 12 pastas OpenBot e desligar servico na VPS (G01)",
+        "Auditar batimento de canais e taxas (G05)",
+        "Importar materiais/skills da mentoria (G07)"
+      ]
+    },
+    "gaps": {
+      "status": "vigente",
+      "ultima_atualizacao": "2026-11-28",
+      "pendencias": [
+        "G02, G04 e G03 concluidos; proximo: G01 (Triagem OpenBot e desligamento na VPS); medir retrato inicial de G05, G06 e G07 durante execucao"
+      ]
+    },
+    "caminho": {
+      "status": "vigente",
+      "ultima_atualizacao": "2026-11-27",
+      "pendencias": [
+        "Definir link GitHub no Trabalho 3",
+        "Confirmar migracao de regras de backup-vps/openbot/AGENTS.md no Trabalho 4"
+      ]
+    },
+    "sequencia": {
+      "status": "vigente",
+      "ultima_atualizacao": "2026-11-27",
+      "pendencias": [
+        "Definir prazo-alvo do Primeiro Marco com o Leonardo"
+      ]
+    }
+  },
+  "marco": {
+    "descricao": "Fase 1 - Arrumar a casa e concluir soberania local (G02 fechado; restam G04, G03, G01).",
+    "criterio_binario": "[OK] Celular + 2 contas Google no T3; [Pendente] monavi_novo.db e master.db auditados com backup automatico e restauracao testada; repo GitHub privado + 1 deploy local->VPS sem queda as 18h; 12/12 pastas OpenBot triadas e OpenBot desligado na VPS.",
+    "atingido": false
+  },
+  "projetos": {
+    "ativo_agora": null,
+    "em_andamento": []
+  },
+  "trabalhos": {
+    "em_andamento": [
+      {
+        "nome": "Auditoria de Seguranca e Backup do Banco",
+        "caminho": "05 - Trabalho/Auditoria de Seguranca e Backup do Banco",
+        "gap": "G04",
+        "status": "em_producao"
+      }
+    ]
+  },
+  "compromissos_avulsos": []
+}

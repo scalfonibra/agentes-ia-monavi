@@ -1,0 +1,68 @@
+---
+tags: usuario, sistema
+Data de Criacao: 2026-11-27
+Ultima Atualizacao: 2026-11-27
+connects_to:
+  - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
+  - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
+---
+
+SE precisando entender como trabalhar com o humano dono deste projeto:
+  ler este documento
+SENAO:
+  nenhuma acao necessaria
+
+> Escopo: preferencias persistentes do humano e relacao de trabalho com IA | nao e diario nem plano do negocio
+
+# Usuario
+
+## Identidade
+
+- Nome: Leonardo, 42 anos, dono da Pizzaria Monavi. `[usuario]`
+- Fase atual com IA: iniciou recentemente na jornada de agentes de IA (passou por ferramentas anteriores e pelo OpenBot na VPS; migrando agora para o T3 Code local no PC de casa, ja acessado pelo celular). Faz mentoria de IA com o Dellamarque; opera nesta fase com 2 contas Google dedicadas no T3 (`grupoalagoas` e `pizzariamonavi`), mantendo seu e-mail principal desconectado por seguranca. Grok esta sem tokens no momento; GPT esta sem tokens e reservado para um projeto separado do curso do Dellamarque (nao misturar agora). `[usuario]`
+
+## Como prefere conversar
+
+Pendente de confirmacao explicita (ver candidatos a memoria abaixo).
+
+## Como prefere decidir
+
+- Quer ter controle, dominio e organizacao mental sobre o proprio sistema de agentes de IA, em vez de depender de configuracoes espalhadas que a IA fez sozinha. `[usuario]`
+
+## Como quer que a IA execute
+
+- Basear agentes, arquivos e desenvolvimento localmente no PC, retirando operacoes de agentes da nuvem. `[usuario]`
+- Usar a VPS exclusivamente para manter a aplicacao web rodando, sem agentes operando na aplicacao web. `[usuario]`
+- Priorizar montagem, organizacao e seguranca antes de criar rotinas automatizadas. `[usuario]`
+- Nao criar rotinas automaticas nesta fase inicial. `[usuario]`
+
+## Nao negociaveis pessoais
+
+```
+SE executando ou delegando tarefas que usam provedores Google/Gmail (2 contas dedicadas conectadas no T3: `grupoalagoas` e `pizzariamonavi`):
+  operar sem disparos simultaneos de multiplos agentes Google e sem cargas que firam as diretrizes do Google/Gmail; nunca exigir a conexao do e-mail principal do Leonardo (mantido desconectado por seguranca)
+SENAO:
+  seguir normalmente
+
+SE propondo usar GPT ou misturar projetos do curso do Dellamarque neste workspace:
+  manter separado e nao misturar sem autorizacao explicita do Leonardo (GPT atualmente sem token e reservado para projeto proprio do curso)
+SENAO:
+  seguir normalmente
+
+SE definindo onde rodam agentes vs. aplicacao web:
+  manter agentes apenas no PC local e restringir a VPS a hospedar a aplicacao web
+SENAO:
+  seguir normalmente
+
+SE propondo automacoes ou rotinas recorrentes antes da base local estar segura e consolidada:
+  recusar a criacao de rotinas e aguardar liberacao explicita do Leonardo
+SENAO:
+  seguir normalmente
+```
+
+Origem dos nao negociaveis acima: `[usuario]`.
+
+## Candidatos a memoria
+
+- Envia mensagens ditadas por voz e prefere passo a passo direto, sem assumir conhecimento previo de paineis ou terminais (inferido da conversa de 2026-11-27; nao confirmado explicitamente).
+- Regras herdadas de `backup-vps/openbot/AGENTS.md` (proibicao de alterar portais externos como iFood, 99Food, CardapioWeb, Rede ou executar Pix/pagamentos sem ordem direta; limite estrito de 1 agente Google por vez e parada imediata em erro 429/403): presentes no backup antigo, aguardando confirmacao do Leonardo para migracao definitiva.

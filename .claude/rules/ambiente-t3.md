@@ -1,0 +1,41 @@
+SE operando dentro do T3 Code (via Antigravity ou outro provedor: Gemini, Grok, GPT):
+  tratar esta rule como a tradução das peças do plugin DellOS, que nasceram para o Claude Code
+SENAO:
+  nenhuma acao necessaria
+
+> Escopo: equivalencias entre o vocabulario do plugin (Claude Code) e as ferramentas reais do T3 Code | nao redefine nenhuma skill nem rule
+
+# Ambiente T3 Code
+
+## Equivalencias
+
+| No plugin (Claude Code) | No T3 Code / Antigravity |
+|---|---|
+| `CLAUDE.md` | Continua sendo o contrato. `AGENTS.md` e `GEMINI.md` na raiz apontam para ele e sao carregados automaticamente. |
+| `.claude/skills/<nome>/SKILL.md` | Nao sao carregadas sozinhas. Quando o humano pedir (ex.: "iniciar sessao"), ler o `SKILL.md` e executar. |
+| Output style `Operador de Sistema` | Nao existe. Ler `.claude/output-styles/operador-sistema.md` no inicio da sessao e seguir o tom. |
+| `.claude/settings.json` | Sem efeito aqui. Ignorar. |
+| Veiculos `agente-sonnet`, `agente-haiku`, `agente-opus` | Papeis, nao arquivos executaveis. Ver tabela de delegacao abaixo. |
+| Ferramenta `Agent` | `invoke_subagent` (mesmo provedor) ou `delegate_task` (outro provedor ou checkout separado). |
+| `WebFetch` / `WebSearch` | `search_web` e `read_file`/`run_command` para baixar paginas. |
+| Hooks, plugins, `/output-style` | Nao existem. Nao prometer comportamento automatico que dependa deles. |
+
+## Delegacao
+
+| Papel do plugin | Quando | Como no T3 |
+|---|---|---|
+| `agente-sonnet` (padrao) | pesquisa, analise, escrita, verificacao | `invoke_subagent` tipo `self` ou `research`, com briefing completo |
+| `agente-haiku` (trivial) | varredura e troca mecanica | `invoke_subagent` com modelo `flash` ou `flash_lite` |
+| `agente-opus` (profundo) | decisao estrutural, auditoria adversarial; so se o humano pedir | `invoke_subagent` com modelo `pro` |
+| Conferencia por outro provedor | "quem fez nao confere" | `delegate_task` com outro modelo (Gemini, Grok ou GPT), apos `orchestrator_capabilities` |
+
+SE o provedor ou o modelo pedido nao estiver disponivel:
+  dizer ao humano e nao trocar por conta propria
+SENAO:
+  seguir
+
+## Limites
+
+- Subagente nao cria subagente.
+- Segredos (API keys do Gemini, Grok, GPT, tokens, senhas) nunca vao para arquivo versionado nem para o chat: pedir por `request_secret`.
+- Acao irreversivel na VPS ou no GitHub segue a rule `seguranca.md`: mostrar e esperar confirmacao.
