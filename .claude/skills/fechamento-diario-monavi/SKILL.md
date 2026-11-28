@@ -13,13 +13,13 @@ Execute a apuração com os pedidos, o Foody, o banco `monavi_novo.db` (somente 
 
 1. Leia o manual local (`02 - Recursos/acervo-monavi-legado/Manual_Monavi_v6.0.md`) e a planilha **CMV e Margem** (quando aplicável), além dos dados consolidados no ERP **Gestão Certa** (`app.gestaocerta.io` / `monavi_novo.db`). O rastro dos entregadores está nas tabelas do Gestão Certa e/ou nas abas `Rastreio_GPS` e `dados_rastreio`.
 
-2. O dia da loja vai das 18h às 06h, de terça a domingo. Feche nessa janela, não no dia civil.
+2. A pizzaria funciona de terça a domingo, das 18h à meia-noite, abrindo também em todos os feriados (se algum pedido perto do fechamento cruzar a meia-noite, agrupe na mesma noite operacional).
 
-3. Reúna as fontes do dia, só para leitura nos portais: pedidos do CardápioWeb, entregas do Foody e relatórios de iFood, 99Food e Rede. Cruze venda pelo valor cheio, líquido pelo arquivo do portal e CMV pela ficha técnica mais a tabela de custo de cada sabor. Se a tabela de CMV por item não estiver no livro nem na planilha, não feche o custo desses dias pela receita: marque o líquido como estimativa e não publique.
+3. Reúna as fontes do dia, estritamente para leitura nos portais: pedidos do CardápioWeb, entregas do Foody e relatórios de iFood, 99Food e Rede (as taxas das maquininhas já ficam cadastradas e calculadas no próprio ERP Gestão Certa). Cruze venda pelo valor cheio, líquido pelo arquivo do portal e CMV pela ficha técnica mais a tabela de custo de cada sabor. Se a tabela de CMV por item não estiver no livro nem na planilha, não feche o custo desses dias pela receita: marque o líquido como estimativa e não publique.
 
-4. Separe o lanche da equipe (cliente Pizzaria Monavi): entra no estoque e na conta como custo de pessoal, não como venda.
+4. Trate o fiado da equipe conforme a regra oficial da Monavi: quando um funcionário pega pizza fiada (mesmo com desconto), o valor é descontado no pagamento dele e entra no caixa como venda/receita (nunca descartar como custo gratuito).
 
-5. Feche a folha: diária de R$ 70 mais a taxa de cada entrega. O primeiro do ranking do dia, se a ordem for válida, recebe R$ 80. O primeiro da semana recebe uma pizza.
+5. Feche a folha apenas para conferência (a IA nunca executa Pix ou pagamentos; só calcula os valores para o Leonardo pagar): diária de R$ 70 mais a taxa de cada entrega. O primeiro do ranking do dia, se a ordem for válida, recebe R$ 80. O primeiro da semana recebe uma pizza.
 
 6. Monte o ranking só depois de ler `Rastreio_GPS` e `dados_rastreio` do período. Nota do dia = desempenho × disciplina. Desempenho: rapidez (60), quantidade (15), rota limpa (25). Disciplina: GPS ligado, coleta marcada no aplicativo, finalização na porta. Prêmio do dia exige 5 ou mais entregas, GPS de pelo menos 70%, coleta em pelo menos 90%, porta em pelo menos 85% e nenhum alerta grave de parada ou desvio. Ocorrência no dia tira 10 pontos e o prêmio do dia. Falta na folha tira 8 na semana. Foody traz nome, horários de coleta e entrega e endereço; isso não substitui o rastro. Sem as abas de GPS do período, não monte a ordem do prêmio de R$ 80. Uma lista só por quantidade ou minutos na rua não é esse ranking.
 
@@ -35,4 +35,4 @@ Entregue em português, direto: o que foi lido, o que fechou, o que ficou de for
 - Cada arquivo novo tem origem registrada.
 - Ranking de R$ 80 só existe se os dados de GPS cobrem o período.
 - Dias sem tabela de CMV permanecem estimativa.
-- Lanche da equipe não entra como venda.
+- Fiado de funcionário é descontado no pagamento e entra no caixa como venda/receita (não descartar como custo gratuito).
