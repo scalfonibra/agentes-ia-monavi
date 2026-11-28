@@ -63,7 +63,7 @@ Auditar seguranca, permissoes, protecao/criptografia e rotina de backup/restaura
 
 | # | Peca | Tipo | Acao | Alvo (caminho) | Pronto quando | Quem usa e quando |
 |---|---|---|---|---|---|---|
-| 1 | Relatorio de auditoria e teste de restauracao | documento | cria | `B - Em Produção/Relatorio - Auditoria de Seguranca e Backup.md` | Cobre mapa real dos bancos, controles existentes, 4 achados e resultado do teste de restauracao em `/tmp` | Leonardo e Operador T3 para decidir correcoes |
+| 1 | Relatorio de auditoria e teste de restauracao | documento | cria | `C - Pronto/Relatorio - Auditoria de Seguranca e Backup.md` | Cobre mapa real dos bancos, controles existentes, 4 achados e resultado do teste de restauracao em `/tmp` | Leonardo e Operador T3 para decidir correcoes |
 | 2 | Correcoes aprovadas de backup, permissoes e SSH | configuracao | altera | VPS `189.24.7.6` (`/opt/gestaocerta/app/deploy/backup_diario.sh`, `/var/lib/gestaocerta/db`, `/etc/ssh/sshd_config`) | Alteracoes autorizadas aplicadas sem queda as 18h e proximo backup cron confirmado | Producao da Pizzaria Monavi diariamente |
 | 3 | Conferencia independente de fechamento | verificacao | cria | `C - Pronto/` | Subagente que nao executou as mudancas valida `cron.log`, permissoes, SSH e restauracao | Leonardo e Operador T3 para encerrar G04 |
 

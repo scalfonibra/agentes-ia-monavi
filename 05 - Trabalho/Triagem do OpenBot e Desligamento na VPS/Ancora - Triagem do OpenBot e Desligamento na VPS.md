@@ -55,7 +55,7 @@ Triar as 12 pastas de agentes e o acervo do OpenBot, consolidar o que for util n
 
 | # | Peca | Tipo | Acao | Alvo (caminho) | Pronto quando | Quem usa e quando |
 |---|---|---|---|---|---|---|
-| 1 | Mapa de triagem das 12 pastas e migracao local | documento/regras/skills | cria | `.claude/rules/regras-monavi.md`, `.claude/skills/`, `02 - Recursos/` e `B - Em Produção/Relatorio - Triagem OpenBot.md` | `12/12` pastas mapeadas e ativos uteis consolidados no nucleo unico | Operador T3 em todas as sessoes futuras |
+| 1 | Mapa de triagem das 12 pastas e migracao local | documento/regras/skills | cria | `.claude/rules/regras-monavi.md`, `.claude/skills/`, `02 - Recursos/` e `C - Pronto/Relatorio - Triagem OpenBot.md` | `12/12` pastas mapeadas e ativos uteis consolidados no nucleo unico | Operador T3 em todas as sessoes futuras |
 | 2 | Desligamento do OpenBot na VPS + conferencia | operacao/verificacao | altera/cria | VPS `189.24.7.6` e `C - Pronto/` | `0` processos OpenBot na VPS, `gestaocerta.service` `active` e parecer APROVADO | Leonardo para fechar a Fase 1 |
 
 ## Fora desta rodada

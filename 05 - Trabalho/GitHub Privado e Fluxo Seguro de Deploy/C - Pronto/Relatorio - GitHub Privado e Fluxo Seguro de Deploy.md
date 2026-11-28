@@ -53,7 +53,7 @@ Na inspecao completa entre o PC local e a VPS (`189.24.7.6`), identificamos e re
 
 ## 3. Fluxo Seguro de Deploy Local -> VPS Validado
 
-Criado o script oficial [deploy_gestaocerta_vps.ps1](file:///E:/Agentes%20IA%20Monavi/deploy_gestaocerta_vps.ps1) na raiz do workspace, que executa 4 travas em sequencia:
+Criado o script oficial [deploy_gestaocerta_vps.ps1](file:///E:/Agentes%20IA%20Monavi/02%20-%20Recursos/scripts/deploy_gestaocerta_vps.ps1) em `02 - Recursos/scripts/`, que executa 5 travas em sequencia:
 1. **Trava de horario e compilacao local:** alerta se estiver na janela das 18h-01h e compila todos os `23` arquivos Python (`py_compile`) antes de qualquer envio; se houver erro de sintaxe, aborta antes de tocar na VPS.
 2. **Backup previo na VPS:** dispara `/opt/gestaocerta/app/deploy/backup_diario.sh` como usuario `gestaocerta` antes de atualizar (pode usar `-SkipBackup` apenas se um backup acabou de rodar).
 3. **Empacotamento limpo:** empacota apenas o codigo versionado (excluindo `.secrets`, `data`, `__pycache__`, `*.bak*`, `*.db*`) e envia via SCP com a chave `monavi_vps_ed25519`.

@@ -6,14 +6,16 @@ param(
     [string]$SshKey = "C:\Users\Home\.ssh\monavi_vps_ed25519",
     [string]$VpsHost = "root@189.24.7.6",
     [switch]$SkipBackup,
+    [switch]$SkipGitPush,
     [switch]$AllowDirty,
-    [switch]$ForceHorarioOperacional
+    [switch]$ForceHorarioOperacional,
+    [int]$TestSimulatedHour = -1
 )
 
 $ErrorActionPreference = "Stop"
 
 Write-Host "=== 1. VERIFICANDO HORARIO OPERACIONAL, GIT E SINTAXE LOCAL ===" -ForegroundColor Cyan
-$hora = (Get-Date).Hour
+$hora = if ($TestSimulatedHour -ge 0) { $TestSimulatedHour } else { (Get-Date).Hour }
 if (($hora -ge 18 -or $hora -lt 1) -and -not $ForceHorarioOperacional) {
     throw "BLOQUEADO: Horario operacional da Pizzaria Monavi (18h as 01h). Para autorizar deploy em emergencia, passe -ForceHorarioOperacional."
 }
@@ -76,23 +78,28 @@ if [ "$HTTP_LOCAL" != "200" ]; then
 fi
 echo "Healthcheck VPS OK (service=$STATUS, http_local=$HTTP_LOCAL)"
 '@
-$remoteCmd | & ssh -i $SshKey $VpsHost "bash -s"
+$remoteCmdUnix = $remoteCmd.Replace("`r`n", "`n")
+$remoteCmdUnix | & ssh -i $SshKey -o BatchMode=yes -o ConnectTimeout=10 $VpsHost "bash -s"
 if ($LASTEXITCODE -ne 0) { throw "Erro na aplicacao ou healthcheck interno na VPS!" }
 
-Write-Host "`n=== 5. VALIDANDO URL PUBLICA E SINCRONIZANDO ESPELHO LOCAL ===" -ForegroundColor Cyan
+Write-Host "`n=== 5. VALIDANDO URL PUBLICA E SINCRONIZANDO GITHUB / ESPELHO ===" -ForegroundColor Cyan
 $httpPublic = & curl.exe -s -o NUL -w "%{http_code}" --max-time 10 "https://app.gestaocerta.io/"
 if ($httpPublic -ne "200") {
     throw "ALERTA: https://app.gestaocerta.io/ retornou HTTP $httpPublic!"
 }
 Write-Host "URL publica https://app.gestaocerta.io/ -> HTTP $httpPublic OK" -ForegroundColor Green
 
-if (Test-Path $MirrorDir) {
-    & git -C $MirrorDir fetch origin 2>$null
-    $headLocal = (& git -C $SourceDir rev-parse HEAD).Trim()
-    $headMirror = (& git -C $MirrorDir rev-parse HEAD).Trim()
-    if ($headLocal -ne $headMirror) {
-        & git -C $MirrorDir pull --ff-only origin main 2>$null
+if (-not $SkipGitPush -and -not $AllowDirty) {
+    Write-Host "Sincronizando commit com GitHub (origin/main)..." -ForegroundColor Cyan
+    & git -C $SourceDir push origin main --tags
+    if ($LASTEXITCODE -ne 0) {
+        Write-Warning "Aviso: falha no git push para origin (verifique chave SSH/credencial do GitHub). Deploy na VPS ja esta ativo."
     }
+}
+
+if (Test-Path $MirrorDir) {
+    & git -C $MirrorDir fetch $SourceDir main:refs/remotes/local_source/main 2>$null
+    & git -C $MirrorDir merge --ff-only refs/remotes/local_source/main 2>$null
 }
 
 Write-Host "`n=== DEPLOY CONCLUIDO E VALIDADO COM HTTP 200 OK ===" -ForegroundColor Green

@@ -69,7 +69,7 @@ Conectar e sincronizar os repositorios GitHub privados (ERP Gestao Certa e works
 | # | Peca | Tipo | Acao | Alvo (caminho) | Pronto quando | Quem usa e quando |
 |---|---|---|---|---|---|---|
 | 1 | Repositorio local do ERP reconciliado e testado no PC | codigo/git | atualiza | `E:\Banco de Dados Monavi\app` e `E:\Agentes IA Monavi\backup-vps\gestaocerta` | Historico Git ate `v2.35` + mudancas pos-`v2.35` comitadas, `0` segredos no Git e teste HTTP local `200 OK` | Leonardo e Operador T3 no desenvolvimento diario |
-| 2 | Script de deploy seguro Local -> VPS + 1 ciclo validado | script/operacao | cria | `E:\Agentes IA Monavi\deploy_gestaocerta_vps.ps1` e VPS `/opt/gestaocerta/app` | Script valida sintaxe Python, sincroniza com a VPS, garante permissoes `gestaocerta` e valida `HTTP 200` sem queda | Operador T3 e Leonardo a cada atualizacao do ERP fora do horario de pico |
+| 2 | Script de deploy seguro Local -> VPS + 1 ciclo validado | script/operacao | cria | `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1` e VPS `/opt/gestaocerta/app` | Script valida sintaxe Python, sincroniza com a VPS, garante permissoes `gestaocerta` e valida `HTTP 200` sem queda | Operador T3 e Leonardo a cada atualizacao do ERP fora do horario de pico |
 | 3 | Sincronizacao com GitHub privado e relatorio + conferencia | verificacao | cria | `B - Em Produção/` e `C - Pronto/` | Commits locais prontos e enviados ao GitHub privado + parecer aprovado por subagente independente | Leonardo e Operador T3 para fechar G03 |
 
 ## Fora desta rodada
@@ -106,5 +106,5 @@ SENAO:
 - **Provas de produção:**
   - Repositório GitHub privado `https://github.com/scalfonibra/monavi-app-web.git` sincronizado no commit `0b191f0` (tag `v2.36`) nos 3 ambientes (`E:\Banco de Dados Monavi\app`, `E:\Agentes IA Monavi\backup-vps\gestaocerta` e `/opt/gestaocerta/app` na VPS), com `0` segredos em `git ls-files`.
   - Teste local `A - Insumos/test_local_erp.py` aprovando `23/23` módulos Python e `HTTP 200` nas 7 rotas do ERP em banco isolado.
-  - Script `E:\Agentes IA Monavi\deploy_gestaocerta_vps.ps1` validado em produção com `gestaocerta.service` `active` e `HTTP 200` em `http://127.0.0.1:8770/` e `https://app.gestaocerta.io/`.
+  - Script `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1` validado em produção com `gestaocerta.service` `active` e `HTTP 200` em `http://127.0.0.1:8770/` e `https://app.gestaocerta.io/`.
 
