@@ -11,6 +11,7 @@ Mantenha curto. Se um assunto pedir detalhes, crie um topico em `.claude/memory/
 ## Fatos persistentes
 
 - A direcao final pertence ao Leonardo (dono da Pizzaria Monavi, abertura diaria 18h-00h, dia operacional 18h-06h).
+- **Formato obrigatorio de retorno apos concluir tarefa:** exibir sempre o quadro "Visao do Projeto Inteiro (Etapas 1 a 7)" marcando onde estamos, com sub-etapas de revisao aninhadas logo abaixo da etapa ativa.
 - O agente deve buscar contexto real antes de responder sobre arquivos, projeto ou estado.
 - Historico vai para diario (`01 - Sistema/Diario/`). Estado vai para `01 - Sistema/Estado.json`. Preferencias do usuario vao para `01 - Sistema/Usuario.md`.
 - **VPS de producao (exclusiva do ERP Gestao Certa):** `root@189.24.7.6` (`srv2187616.hstgr.cloud`), acesso apenas por chave SSH (`C:\Users\Home\.ssh\monavi_vps_ed25519`), dominio `https://app.gestaocerta.io/` (`gestaocerta.service` em `127.0.0.1:8770`). OpenBot desabilitado (`0` processos).

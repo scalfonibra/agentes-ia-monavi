@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Fase 1 100% revisada, testada e salva no GitHub via chave SSH definitiva: workspace conectado em git@github.com:scalfonibra/agentes-ia-monavi.git e ERP migrado para git@github.com:scalfonibra/monavi-app-web.git (token ghu_ legado removido).",
-    "proximo_passo": "Iniciar Fase 2 com o Trabalho 5 (G05 - Auditoria de batimento de canais iFood, CardapioWeb, 99Food e taxas Rede).",
+    "ultima_acao": "Revisao da Etapa 4 (Fase 1 - DellOS) executada e testada, incluindo conexao GitHub via SSH permanente; aguardando confirmacao final do Leonardo sobre as regras em .claude/rules/regras-monavi.md para dar a revisao por encerrada.",
+    "proximo_passo": "Leonardo confirmar as regras em .claude/rules/regras-monavi.md e encerrar a revisao da Etapa 4 (Fase 1) antes de iniciar a Etapa 5 (G05).",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -69,8 +69,8 @@
     }
   },
   "marco": {
-    "descricao": "Fase 2 - Conferencia de canais/taxas (G05) e limpeza visual do ERP (G06) [Fase 1 concluida em 2026-11-28].",
-    "criterio_binario": "Relatorio de batimento iFood/CardapioWeb/99Food/Rede com 0 divergencias criticas sem solucao + 100% dos ajustes visuais priorizados publicados com deploy seguro.",
+    "descricao": "Fase 1 (Etapas 1 a 4 - Arrumar a casa / DellOS) em revisao final na Etapa 4; Etapa 5 (Fase 2) ainda nao iniciada.",
+    "criterio_binario": "Revisao da Etapa 4 encerrada com confirmacao das regras de negocio pelo Leonardo + todos os testes e GitHub SSH validados.",
     "atingido": false
   },
   "projetos": {

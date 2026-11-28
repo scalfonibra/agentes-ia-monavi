@@ -23,7 +23,7 @@ SENAO:
 
 ## Como prefere conversar
 
-Pendente de confirmacao explicita (ver candidatos a memoria abaixo).
+- **Mapa visual obrigatorio ao concluir tarefas:** sempre que concluir uma tarefa ou etapa, exibir o quadro resumido "Visao do Projeto Inteiro (Etapas 1 a 7)" com o estado de cada etapa e, quando houver revisao em curso, detalhar as sub-etapas aninhadas diretamente abaixo da etapa correspondente (nunca em bloco separado no rodape). `[usuario]`
 
 ## Como prefere decidir
 
