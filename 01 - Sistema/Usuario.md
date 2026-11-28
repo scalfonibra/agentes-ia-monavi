@@ -65,4 +65,4 @@ Origem dos nao negociaveis acima: `[usuario]`.
 ## Candidatos a memoria
 
 - Envia mensagens ditadas por voz e prefere passo a passo direto, sem assumir conhecimento previo de paineis ou terminais (inferido da conversa de 2026-11-27; nao confirmado explicitamente).
-- Regras herdadas do OpenBot (portais externos em modo leitura, proibicao de Pix sem ordem direta, horarios 18h-06h, fiado da equipe, taxa 1,10% Pix Rede, faxina Janaine R$ 175/175, manter precos 99Food e descontos 30-50%, meta CMV 42-45%): migradas na triagem G01 para `.claude/rules/regras-monavi.md`, aguardando confirmacao final do Leonardo.
+- Regras da Pizzaria Monavi e do Gestao Certa validadas e enxugadas pelo Leonardo em `2026-11-28` em `.claude/rules/regras-monavi.md`: portais estritamente somente leitura; funcionamento terca a domingo 18h-00h + todos os feriados; IA nao faz Pix (so calcula folha/contas); fiado de funcionario e descontado no pagamento e entra no caixa como venda; nova empresa/usuario no Gestao Certa deve nascer 100% limpa sem conectores da Monavi. `[usuario]`

@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T14:42:00+00:00",
+  "atualizado_em": "2026-11-28T15:05:00+00:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Revisao da Etapa 4 (Fase 1 - DellOS) executada e testada, incluindo conexao GitHub via SSH permanente; aguardando confirmacao final do Leonardo sobre as regras em .claude/rules/regras-monavi.md para dar a revisao por encerrada.",
-    "proximo_passo": "Leonardo confirmar as regras em .claude/rules/regras-monavi.md e encerrar a revisao da Etapa 4 (Fase 1) antes de iniciar a Etapa 5 (G05).",
+    "ultima_acao": "Revisao de Erros Criticos e Erros Medios da Etapa 4 (Fase 1) concluida: regras em .claude/rules/regras-monavi.md validadas e corrigidas pelo Leonardo (removidas regras legadas erradas do OpenBot).",
+    "proximo_passo": "Concluir a Revisao de Erros Pequenos da Etapa 4 (confirmar proximo cron 06:15 do backup ampliado / fechar revisao) antes de iniciar a Etapa 5 (G05).",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -55,9 +55,7 @@
     "caminho": {
       "status": "vigente",
       "ultima_atualizacao": "2026-11-28",
-      "pendencias": [
-        "Confirmar regras consolidadas em .claude/rules/regras-monavi.md com o Leonardo"
-      ]
+      "pendencias": []
     },
     "sequencia": {
       "status": "vigente",

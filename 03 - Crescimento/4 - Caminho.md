@@ -73,5 +73,4 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## Pontos soltos
 
-- **Confirmacao final das regras em `.claude/rules/regras-monavi.md`:** validar com o Leonardo que todas as regras herdadas da operacao seguem vigentes.
 - **Prazo-alvo da Fase 2 (`G05` e `G06`):** definir se necessario com o Leonardo.

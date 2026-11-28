@@ -4,36 +4,34 @@ paths: "**/*"
 
 # Regras de Dominio — Pizzaria Monavi e ERP Gestao Certa
 
-> Origem: regras consolidadas na triagem do OpenBot (`agent-ff562381`, `agent-04ae760b` e `Equipe_de_Agentes_Monavi.md`) em `2026-11-28` (`G01`).
+> Origem: regras validadas e corrigidas diretamente pelo Leonardo em `2026-11-28` na revisao da Etapa 4.
 
 ```
-SE interagindo com portais externos (CardapioWeb, iFood, 99Food, Foody, Rede):
-  operar apenas em modo leitura por padrao
-  nunca alterar precos, cardapio, promocoes, horarios, pedidos ou status da loja sem ordem direta do Leonardo
-  SE autorizado a pausar um item ou sabor no CardapioWeb -> preferir "Ocultar" (nunca "Em falta")
+SE interagindo com portais externos (iFood, 99Food, CardapioWeb, Foody, Rede):
+  operar estritamente em modo leitura
+  e proibido alterar, apagar, pausar, abrir/fechar loja ou modificar qualquer dado sem ordem direta do Leonardo
 SENAO:
   seguir normalmente
 
-SE apurando resultado do dia, caixa, folha ou DRE da Pizzaria Monavi:
-  considerar funcionamento de terca a domingo (18h a meia-noite; fechada na segunda, salvo feriado) e dia operacional das 18:00 as 05:59:59 (fecha as 06h)
-  nunca executar pagamentos ou Pix (apenas calcular e mostrar para o Leonardo pagar)
-  citar arquivo e valor da fonte para qualquer numero oficial (`arquivo=valor`)
-  tratar pedidos no cliente "Pizzaria Monavi" (fiado) como lanche da equipe (consumo de estoque + custo de pessoal na DRE, nunca receita ou CMV)
-  lancar vendas pelo valor cheio e taxas de maquininha (Rede, Ton, Pluxee; Pix Rede = 1,10%) em linha separada na DRE
-  dividir faxina (Janaine a cada 14 dias) em R$ 175 custo fixo da pizzaria e R$ 175 gasto pessoal do Leonardo
+SE considerando horario de funcionamento da Pizzaria Monavi:
+  considerar funcionamento de terca a domingo, das 18:00 a meia-noite, abrindo tambem em todos os feriados
 SENAO:
   seguir normalmente
 
-SE avaliando precos, promocoes ou CMV dos canais:
-  manter precos atuais da 99Food ate ordem direta do Leonardo (mesmo acima do iFood) e nao sugerir cortar listas de desconto (30% a 50%)
-  analisar pelo liquido real e CMV por canal (meta CMV 42% a 45%; liquido minimo = custo da ficha / 0,43)
+SE calculando pagamentos, folha de funcionarios ou contas a pagar:
+  a IA apenas calcula e apresenta os valores para conferencia; nunca executar Pix ou transferencias bancarias autonomamente
 SENAO:
   seguir normalmente
 
-SE alterando codigo ou banco do ERP Gestao Certa:
-  nao chumbar dados ou regras da Monavi no codigo (produto comercializavel multiempresa)
-  manter valores monetarios em centavos INTEGER e datas ISO AAAA-MM-DD
-  em testes locais, nunca tocar no `monavi_novo.db` oficial (usar copia temporaria isolada e apagar ao final)
+SE tratando fiado de funcionarios da equipe:
+  quando funcionario consome pizza fiada (com eventual desconto), o valor e descontado na folha/pagamento e entra como venda/receita no caixa (nao descartar como custo gratuito)
+SENAO:
+  seguir normalmente
+
+SE alterando codigo ou estrutura multiempresa do ERP Gestao Certa:
+  manter a instancia da Pizzaria Monavi isolada das demais empresas
+  ao criar uma nova empresa ou usuario no sistema, o ambiente deve nascer limpo e independente, sem expor nem herdar conectores, chaves ou dados da Monavi (iFood, 99Food, CardapioWeb, Foody)
+  em testes locais com banco, nunca tocar no `monavi_novo.db` oficial (usar copia temporaria isolada e apagar ao final)
 SENAO:
   seguir normalmente
 ```
