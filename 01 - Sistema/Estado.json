@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T13:31:00+00:00",
+  "atualizado_em": "2026-11-28T13:42:00+00:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Trabalho 3 (G03 - GitHub Privado e Fluxo Seguro de Deploy) concluido e aprovado por subagente independente (scalfonibra/monavi-app-web reconciliado em v2.36 / 0b191f0 no PC, VPS e GitHub sem segredos; ERP validado rodando localmente e deploy_gestaocerta_vps.ps1 validado com HTTP 200).",
-    "proximo_passo": "Iniciar Trabalho 4 (G01 - Triagem das 12 pastas do OpenBot + Desligamento seguro do OpenBot na VPS).",
+    "ultima_acao": "Trabalho 4 (G01 - Triagem do OpenBot e Desligamento na VPS) concluido e aprovado por subagente independente, encerrando 100% da Fase 1 (Arrumar a casa: G02, G04, G03 e G01 fechados).",
+    "proximo_passo": "Iniciar Fase 2 com o Trabalho 5 (G05 - Auditoria de batimento de canais iFood, CardapioWeb, 99Food e taxas Rede).",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -25,9 +25,10 @@
       "G02 fechado: celular ativo no PC de casa + 2 contas Google dedicadas (e-mail principal mantido desconectado por seguranca; Grok/GPT fora desta fase por falta de token e separacao de projetos)",
       "G04 fechado: correcoes aplicadas na VPS em 2026-11-28 fora do horario das 18h com aprovacao do Leonardo e conferencia independente aprovada",
       "Modelo do thread configurado para gemini-4-argon (thought_level: medium) na conta grupoalagoas",
-      "G03 fechado: repositorio GitHub privado scalfonibra/monavi-app-web sincronizado na v2.36 (0b191f0), ERP testado local e deploy seguro Local -> VPS validado e aprovado por auditor independente"
+      "G03 fechado: repositorio GitHub privado scalfonibra/monavi-app-web sincronizado na v2.36 (0b191f0), ERP testado local e deploy seguro Local -> VPS validado e aprovado por auditor independente",
+      "G01 fechado: 12/12 pastas do OpenBot triadas, ativos uteis migrados, backup compacto salvo em 06 - Arquivados/openbot-legado-2026-11-28.tar.gz e openbot.service desabilitado na VPS com 0 processos"
     ],
-    "fontes_carregadas_em": "2026-11-28T13:31:00+00:00"
+    "fontes_carregadas_em": "2026-11-28T13:42:00+00:00"
   },
   "fundacao": {
     "destino_desejado": {
@@ -39,8 +40,8 @@
       "status": "vigente",
       "ultima_atualizacao": "2026-11-28",
       "pendencias": [
-        "Triar 12 pastas OpenBot e desligar servico na VPS (G01)",
         "Auditar batimento de canais e taxas (G05)",
+        "Limpeza visual do ERP (G06)",
         "Importar materiais/skills da mentoria (G07)"
       ]
     },
@@ -48,7 +49,7 @@
       "status": "vigente",
       "ultima_atualizacao": "2026-11-28",
       "pendencias": [
-        "G02, G04 e G03 concluidos; proximo: G01 (Triagem OpenBot e desligamento na VPS); medir retrato inicial de G05, G06 e G07 durante execucao"
+        "Fase 1 (G02, G04, G03, G01) 100% concluida; proximo: G05 (Auditoria de batimento de canais e taxas)"
       ]
     },
     "caminho": {
