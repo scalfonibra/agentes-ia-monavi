@@ -10,7 +10,7 @@ Mantenha curto. Se um assunto pedir detalhes, crie um topico em `.claude/memory/
 
 ## Fatos persistentes
 
-- A direcao final pertence ao Leonardo (dono da Pizzaria Monavi, funcionamento de terca a domingo das 18h a meia-noite, abrindo em todos os feriados).
+- A direcao final pertence ao Leonardo (dono da Pizzaria Monavi: funcionamento ao publico terca a domingo 18h-00h + todos os feriados; corte de `dia_operacional` no Gestao Certa as 06h da manha para entregas finalizadas na madrugada).
 - **Formato obrigatorio de retorno apos concluir tarefa:** exibir sempre o quadro "Visao do Projeto Inteiro (Etapas 1 a 7)" marcando onde estamos, com sub-etapas de revisao aninhadas logo abaixo da etapa ativa.
 - O agente deve buscar contexto real antes de responder sobre arquivos, projeto ou estado.
 - Historico vai para diario (`01 - Sistema/Diario/`). Estado vai para `01 - Sistema/Estado.json`. Preferencias do usuario vao para `01 - Sistema/Usuario.md`.

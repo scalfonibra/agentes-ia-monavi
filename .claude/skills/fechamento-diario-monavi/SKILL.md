@@ -13,11 +13,13 @@ Execute a apuração com os pedidos, o Foody, o banco `monavi_novo.db` (somente 
 
 1. Leia o manual local (`02 - Recursos/acervo-monavi-legado/Manual_Monavi_v6.0.md`) e a planilha **CMV e Margem** (quando aplicável), além dos dados consolidados no ERP **Gestão Certa** (`app.gestaocerta.io` / `monavi_novo.db`). O rastro dos entregadores está nas tabelas do Gestão Certa e/ou nas abas `Rastreio_GPS` e `dados_rastreio`.
 
-2. A pizzaria funciona de terça a domingo, das 18h à meia-noite, abrindo também em todos os feriados (se algum pedido perto do fechamento cruzar a meia-noite, agrupe na mesma noite operacional).
+2. Distinga horário de loja e corte do sistema: a pizzaria abre ao público de terça a domingo, das 18h à meia-noite (inclusive em todos os feriados), mas o `dia_operacional` do Gestão Certa fecha às **06h da manhã** (`18:00` às `05:59:59`) para incluir entregas, taxas e pagamentos finalizados na madrugada (ex.: 01h–02h). Sempre apure nessa janela `18h–06h`, não no dia civil.
 
 3. Reúna as fontes do dia, estritamente para leitura nos portais: pedidos do CardápioWeb, entregas do Foody e relatórios de iFood, 99Food e Rede (as taxas das maquininhas já ficam cadastradas e calculadas no próprio ERP Gestão Certa). Cruze venda pelo valor cheio, líquido pelo arquivo do portal e CMV pela ficha técnica mais a tabela de custo de cada sabor. Se a tabela de CMV por item não estiver no livro nem na planilha, não feche o custo desses dias pela receita: marque o líquido como estimativa e não publique.
 
-4. Trate o fiado da equipe conforme a regra oficial da Monavi: quando um funcionário pega pizza fiada (mesmo com desconto), o valor é descontado no pagamento dele e entra no caixa como venda/receita (nunca descartar como custo gratuito).
+4. Separe rigorosamente os dois casos da equipe:
+   - **Lanche da equipe (cliente `Pizzaria Monavi` / `eh_lanche_equipe = 1`):** pizza dada de lanche para os entregadores/equipe; baixa estoque/CMV como consumo interno, **não entra como venda no caixa** e não desconta de ninguém.
+   - **Pizza comprada por colaborador/entregador no fiado (`eh_lanche_equipe = 0`, em nome próprio):** venda normal em fiado (mesmo com desconto); **entra como venda/receita no caixa** e é descontada no pagamento/folha dele.
 
 5. Feche a folha apenas para conferência (a IA nunca executa Pix ou pagamentos; só calcula os valores para o Leonardo pagar): diária de R$ 70 mais a taxa de cada entrega. O primeiro do ranking do dia, se a ordem for válida, recebe R$ 80. O primeiro da semana recebe uma pizza.
 
@@ -35,4 +37,4 @@ Entregue em português, direto: o que foi lido, o que fechou, o que ficou de for
 - Cada arquivo novo tem origem registrada.
 - Ranking de R$ 80 só existe se os dados de GPS cobrem o período.
 - Dias sem tabela de CMV permanecem estimativa.
-- Fiado de funcionário é descontado no pagamento e entra no caixa como venda/receita (não descartar como custo gratuito).
+- Lanche gratuito da equipe (`Pizzaria Monavi` / `eh_lanche_equipe = 1`) não entra como venda; já a pizza comprada por funcionário no fiado (`eh_lanche_equipe = 0`) entra no caixa como venda e é descontada na folha.
