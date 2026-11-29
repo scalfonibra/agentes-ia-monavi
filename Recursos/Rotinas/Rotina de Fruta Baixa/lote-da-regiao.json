@@ -1,5 +1,5 @@
 {
- "codigo": "LOTE-20261129-100933",
+ "codigo": "LOTE-20261129-105528",
  "teto": 80,
  "parado": "verificacao contra robo",
  "original": null,
@@ -9,7 +9,7 @@
    "pasta": "Pizzaria Monavi - Maceio",
    "situacao": "interrompida",
    "motivo": "verificacao contra robo",
-   "leitura": "LOTE-20261129-100933-L1-1"
+   "leitura": "LOTE-20261129-105528-L1-1"
   }
  ],
  "leituras": 1

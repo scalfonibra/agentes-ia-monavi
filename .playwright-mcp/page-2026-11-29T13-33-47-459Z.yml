@@ -1,0 +1,95 @@
+- generic [active] [ref=f54e1]:
+  - generic [ref=f54e3]:
+    - banner [ref=f54e10]:
+      - link "Ir para Home" [ref=f54e12] [cursor=pointer]:
+        - /url: /inicio
+      - navigation [ref=f54e22]:
+        - list [ref=f54e90]:
+          - listitem [ref=f54e91]:
+            - link "Início" [ref=f54e92] [cursor=pointer]:
+              - /url: /inicio
+          - listitem [ref=f54e93]:
+            - link "Restaurantes" [ref=f54e94] [cursor=pointer]:
+              - /url: /restaurantes
+          - listitem [ref=f54e95]:
+            - link "Mercados" [ref=f54e96] [cursor=pointer]:
+              - /url: /mercados
+          - listitem [ref=f54e97]:
+            - link "Bebidas" [ref=f54e98] [cursor=pointer]:
+              - /url: /bebidas
+          - listitem [ref=f54e99]:
+            - link "Farmácias" [ref=f54e100] [cursor=pointer]:
+              - /url: /farmacia
+          - listitem [ref=f54e101]:
+            - link "Pets" [ref=f54e102] [cursor=pointer]:
+              - /url: /petshop
+          - listitem [ref=f54e103]:
+            - link "Shopping" [ref=f54e104] [cursor=pointer]:
+              - /url: /shopping
+      - generic [ref=f54e27]:
+        - search "Busque por item ou loja" [ref=f54e28]: Pizzaria Monavi
+        - button "Limpar Campo" [ref=f54e29] [cursor=pointer]
+        - button "Buscar" [ref=f54e37]
+      - button "R. São João, 004a" [ref=f54e38] [cursor=pointer]:
+        - generic [ref=f54e40]:
+          - generic [ref=f54e41]: R. São João,
+          - generic [ref=f54e42]: 004a
+      - generic [ref=f54e51]:
+        - button "Perfil" [ref=f54e53] [cursor=pointer]
+        - button "Sacola, R$ 0,00, 0 itens" [ref=f54e60] [cursor=pointer]:
+          - paragraph [ref=f54e65]:
+            - generic [ref=f54e66]: R$ 0,00
+            - generic [ref=f54e67]: 0 itens
+    - main [ref=f54e68]:
+      - generic [ref=f54e70]:
+        - heading "Buscando porPizzaria Monavi" [level=1] [ref=f54e72]
+        - generic [ref=f54e73]:
+          - tablist "Buscando porPizzaria Monavi" [ref=f54e75]:
+            - tab "Opção lojas, clique para ver resultados de lojas" [selected] [ref=f54e76] [cursor=pointer]: Lojas
+            - tab "Opção itens, clique para ver resultados de itens" [ref=f54e77] [cursor=pointer]: Itens
+          - tabpanel "Opção lojas, clique para ver resultados de lojas" [ref=f54e79]:
+            - generic [ref=f54e105]:
+              - group "Filtros da busca" [ref=f54e106]:
+                - list [ref=f54e107]:
+                  - listitem [ref=f54e108]:
+                    - button "Ordenar. Abrir modal de ordenação" [ref=f54e110] [cursor=pointer]: Ordenar
+                  - listitem [ref=f54e117]:
+                    - button "Entrega Grátis" [ref=f54e118] [cursor=pointer]
+                  - listitem [ref=f54e119]:
+                    - button "Vale-refeição/alimentação. Abrir modal de opções" [ref=f54e121] [cursor=pointer]: Vale-refeição
+                  - listitem [ref=f54e128]:
+                    - button "Distância. Abrir modal de distância" [ref=f54e130] [cursor=pointer]: Distância
+                  - listitem [ref=f54e137]:
+                    - button "Entrega Parceira" [ref=f54e138] [cursor=pointer]
+                  - listitem [ref=f54e139]:
+                    - button "Super Restaurantes" [ref=f54e140] [cursor=pointer]
+                  - listitem [ref=f54e141]:
+                    - button [aria-hidden] [ref=f54e142] [cursor=pointer]: Filtros
+                    - list
+                  - listitem [ref=f54e147]:
+                    - button "Limpar. Remover todos os filtros aplicados" [ref=f54e148] [cursor=pointer]: Limpar
+              - article [ref=f54e149]:
+                - list [ref=f54e152]:
+                  - listitem [ref=f54e153]:
+                    - link [ref=f54e154] [cursor=pointer]:
+                      - /url: /delivery/maceio-al/pizzaria-monavi-cha-da-jaqueira/2d0271a9-39f0-49c0-bf21-726b2ec5784d
+                      - group [ref=f54e155]:
+                        - generic [ref=f54e160]:
+                          - heading "Pizzaria Monavi Esta loja é uma das campeãs do iFood em qualidade de serviço. Avaliação 5.0 de 5 estrelas Categoria Pizza Distância 0.2 quilômetros" [level=3] [ref=f54e161]:
+                            - generic [ref=f54e162]:
+                              - generic [ref=f54e163]: Pizzaria Monavi
+                              - img "Esta loja é uma das campeãs do iFood em qualidade de serviço." [ref=f54e164]
+                            - generic [ref=f54e171]:
+                              - generic "Avaliação 5.0 de 5 estrelas" [ref=f54e172]: "5.0"
+                              - generic [aria-hidden] [ref=f54e176]: •
+                              - generic "Categoria Pizza" [ref=f54e177]: Pizza
+                              - generic [aria-hidden] [ref=f54e178]: •
+                              - generic "Distância 0.2 quilômetros" [ref=f54e179]: 0.2 km
+                          - generic [ref=f54e180]:
+                            - generic [ref=f54e181]: Fechado
+                            - generic [aria-hidden] [ref=f54e182]: •
+                            - generic "Entrega grátis" [ref=f54e183]: Grátis
+                          - generic [ref=f54e185]:
+                            - img "Presente até R$ 15" [ref=f54e186]
+                            - generic [ref=f54e187]: Presente até R$ 15
+  - alert [ref=f54e89]

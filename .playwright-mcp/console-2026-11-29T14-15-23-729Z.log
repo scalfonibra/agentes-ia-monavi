@@ -1,0 +1,56 @@
+[ -275698ms] [WARNING] A parser-blocking, cross site (i.e. different eTLD+1) script, https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details. @ https://www.googletagservices.com/tag/js/gpt.js:11
+[ -275697ms] [WARNING] A parser-blocking, cross site (i.e. different eTLD+1) script, https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js, is invoked via document.write. The network request for this script MAY be blocked by the browser in this or a future page load due to poor network connectivity. If blocked in this page load, it will be confirmed in a subsequent console message. See https://www.chromestatus.com/feature/5718547946799104 for more details. @ https://www.googletagservices.com/tag/js/gpt.js:11
+[ -272590ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://meu.userede.com.br/api/lm1/v2/users/management/administration/my-user:1
+[ -267287ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -255283ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -239303ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -224300ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -212214ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -179287ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[ -108679ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://meu.userede.com.br/:1
+[ -105424ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ https://meu.userede.com.br/api/lm1/v1/security/authentication:1
+[ -100606ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[  -92275ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/:1
+[  -82848ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ https://meu.userede.com.br/api/ke3/prd/v1/usuarios/estabelecimentos/favorito:1
+[  -79474ms] [ERROR] Failed to load resource: the server responded with a status of 422 () @ https://apicd.cloud.itau.com.br/charon/8mstldme/ddaf7936ffbfd385:1
+[  -71308ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1
+[  -68285ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1
+[  -44283ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1
+[  -41258ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1
+[   -3275ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1
+[ -275967ms] [LOG] FrameworkDA - v.2.1.13 @ https://www.itau.com.br/_arquivosestaticos/Itau/defaultTheme/js/da/framework/frameworkDA.js?WQBSJ24:188
+[ -272372ms] [LOG] MFE carregado com sucesso! @ https://meu.userede.com.br/7430.e8c7e63cd6588ee1.js:1
+[ -272097ms] [ERROR] por favor, é obrigatório informar: context.token ou context.inputdata.hash @ https://www.datadoghq-browser-agent.com/us1/v5/datadog-logs.js:1
+[  -81423ms] [LOG] [SDK Engagement]
+>>> SDK Engagement 2.0.71 @ https://bucketfileshiio-prd.cloud.itau.com.br/itau-sdk-interaction-studio/assets/sdk-interaction-studio-web-universal.min.js:2
+[  -81422ms] [LOG] >>>>>> chamando get Segments na inicialização do PJ @ https://bucketfileshiio-prd.cloud.itau.com.br/itau-sdk-interaction-studio/assets/sdk-interaction-studio-web-universal.min.js:2
+[  -80858ms] [WARNING] [GPT] Div ID passed to googletag.display() does not match any defined slots: div-gpt-ad-1628100794536-0.
+https://goo.gle/gpt-message#26 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js:23
+[  -80857ms] [WARNING] [GPT] PubAdsService.set is deprecated, use googletag.setConfig({adsenseAttributes: ...}) instead.
+https://goo.gle/gpt-message#170 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js:23
+[  -77855ms] [ERROR] [PIX] Falha na requisição. Código: 9735 @ https://www.datadoghq-browser-agent.com/us1/v5/datadog-logs.js:1
+[  -77769ms] [ERROR] ERROR Error: [PixCaronteService] CharonService não está disponível. Certifique-se de que CharonModule foi importado corretamente.
+    at https://meu.userede.com.br/mfe-monolito/7522.5f06957820643b90.js:1:7226
+    at O.d [as _subscribe] (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:14122)
+    at O._trySubscribe (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:2620)
+    at https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:2565
+    at r (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:50022)
+    at O.subscribe (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:2481)
+    at https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:26045
+    at r.<anonymous> (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:51630)
+    at https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:2529
+    at r (https://meu.userede.com.br/7530.0bb706d79daef6e4.js:1:50022) @ https://www.datadoghq-browser-agent.com/us1/v5/datadog-logs.js:1
+[  -77529ms] [WARNING] [GPT] Div ID passed to googletag.display() does not match any defined slots: div-gpt-ad-1651080567605-0.
+https://goo.gle/gpt-message#26 @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js:23
+[  -76419ms] [ERROR] TypeError: Cannot read properties of null (reading 'style')
+    at https://dev.visualwebsiteoptimizer.com/dcdn/settings.js?a=740933&settings_type=4&ts=1795810413&dt=desktop&cc=BR:330:128
+    at fn (https://dev.visualwebsiteoptimizer.com/dcdn/settings.js?a=740933&settings_type=4&ts=1795810413&dt=desktop&cc=BR:331:87)
+    at n (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:237952)
+    at Ql.applyChanges (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:238327)
+    at Ql.performChangeApplication (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:234494)
+    at Ql.tryApplyingChanges (https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:233886)
+    at https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:206339
+    at next (<anonymous>)
+    at https://dev.visualwebsiteoptimizer.com/cdn/edrv/va_gq-b5b2d7f0aff677656e0c86e5dca282c5.br.js:2:427
+    at new t (https://meu.userede.com.br/polyfills.e83f966d922159bd.js:1:18418) @ https://www.datadoghq-browser-agent.com/us1/v5/datadog-logs.js:1
+[  256888ms] [WARNING] The resource https://meu.userede.com.br/styles.css was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://meu.userede.com.br/home:1

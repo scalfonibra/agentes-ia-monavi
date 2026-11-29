@@ -122,8 +122,10 @@ SE em qualquer passo a resposta do leitor comecar com "VERIFICACAO", OU a tela p
   fechar a aba
   SE ha rodada aberta: RODADA fechar --historico 'HISTORICO_DO_ESTUDO' --rodada ID --busca-refeita nao --motivo 'verificacao contra robo'
   SE ha fila aberta: LOTE parar --motivo 'verificacao contra robo' e depois LOTE resumo
-  avisar o dono na hora, dizer qual endereco ele precisa voltar no iFood (o programa diz) e encerrar
-  nao tentar a proxima loja e nao devolver o endereco pelo site
+  avisar o dono na hora, dizer qual endereco ele precisa voltar no iFood (o programa diz)
+  PERGUNTAR ao dono: continuar agora ou esperar 1 hora (o programa mostra ate que horas); nao decidir sozinho
+  SE o dono mandar CONTINUAR: LOTE liberar e seguir com LOTE proxima (se aparecer outra verificacao, parar e perguntar de novo)
+  SE o dono mandar ESPERAR, ou nao responder: encerrar, nao tentar a proxima loja e nao devolver o endereco pelo site
 SENAO:
   seguir o passo
 ```

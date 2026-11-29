@@ -1,0 +1,56 @@
+[ -163998ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://estabelecimentos.pluxee.com.br/api/v1/indexo?referenceMonth=2026-10&productCode=2:1
+[  -41032ms] [ERROR] Creating a worker from 'blob:https://www.ifood.com.br/57b46045-797d-46fb-afb8-1e43f79f59fc' violates the following Content Security Policy directive: "script-src 'self' 
+              'unsafe-eval'
+              'nonce-static12345'
+              https://client.px-cloud.net 
+              http://client.px-cloud.net 
+              https://www.googletagmanager.com 
+              http://captcha.px-cdn.net 
+              https://www.google-analytics.com
+              'sha256-6Y3BWCmu5UkWbZSnp0Gw77+qEVX0LHiVxcWU38Xssko=' 
+              'sha256-CN/ADnIp5tfG8VrtOf8QQQWYz+RtJKsxglWizFQ9xak=' 
+              'sha256-wjKIJ+FAtdkIsk2O1HIXTkIsDVCkoXZo0NWUwu6irUM=' 
+              'sha256-x4Qdhzxgfd96pB77qI3pNsfCI+ThPSMbR5UweCFOgTY=' 
+              'sha256-YATHk2WG5d/lY4uQFcr8KNDZzvPXMCb4HtxHjlWOUPU=' 
+              'sha256-3Kbq0HPkSliInv1tsWr27jEHafcqRF6H9trr9C44p70=' 
+              'sha256-xvqtnks2S6U9Pfaf8vwatet+dC3LH11KRSmzXieuIYw=' 
+              'sha256-XBhYmqxdvXa+zOlOFomuYIucgol+4QN5EOzVeUW+cVo=' 
+              'sha256-gbl2KmZzGTyKYkAPoSFTg5SIUJYFaGqMI8gnNtth0oA='
+              'blob:'
+              https:". Note that 'worker-src' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked. @ https://repo.incognia.com/web/latest/incognia-web-sdk.js:1
+[ -179327ms] [WARNING] Datadog Browser SDK: trackResourceHeaders should be true or an array of MatchHeader @ https://www.datadoghq-browser-agent.com/eu1/v6/datadog-rum-slim.js:1
+[  -41025ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[ -179290ms] [LOG] Got object store box in database dio_cache. @ https://estabelecimentos.pluxee.com.br/merchant/frontend-portal-merchant/main.dart.js:50825
+[  -40973ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -40802ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/sticky:1
+[  -40671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/sticky:1
+[  -40671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -40671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -40671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -40671ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -40671ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://www.ifood.com.br/eng5outu/JAtdqSvnXgtFS5-pSOgQa12jgZsWUwbjOc9hWkqEorrY4pTY:468
+[  -40670ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://www.ifood.com.br/eng5outu/JAtdqSvnXgtFS5-pSOgQa12jgZsWUwbjOc9hWkqEorrY4pTY:468
+[  -40669ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://www.ifood.com.br/eng5outu/JAtdqSvnXgtFS5-pSOgQa12jgZsWUwbjOc9hWkqEorrY4pTY:1192
+[  -40566ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ifood.com.br/eng5outu/JAtdqSvnXgtDIPS_Te5-flOrgZsWUwbjOc9hWkqEorrY4pTY:1
+[  -40480ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ifood.com.br/eng5outu/_/service_worker/6b40/sw_iframe.html?origin=https%3A%2F%2Fwww.ifood.com.br&1p=1&path=%2Feng5outu:1
+[  -40276ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://.icg-in.com/favicon.ico:1
+[  -40235ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://rc.fstr.rocks/v2/remote-config/key:1
+[  -39825ms] [ERROR] Failed to load resource: the server responded with a status of 400 () @ https://wa.appsflyersdk.com/events:1
+[  -39658ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://script.hotjar.com/modules.6632067c213632187291.js:2
+[  -39657ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://script.hotjar.com/modules.6632067c213632187291.js:2
+[  -39532ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://connect.facebook.net/en_US/fbevents.js:308
+[  -39532ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://connect.facebook.net/en_US/fbevents.js:308
+[  -39351ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ifood.com.br/eng5outu/?id=G-23RPNJ8YWK&cx=c&gtm=4e6bh1&f=1:1
+[  -31229ms] [WARNING] The resource https://www.ifood.com.br/static/fonts/iFoodRCTitulos-Light.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ifood.com.br/busca?q=Pizzaria%20Monavi:1
+[  -41024ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40972ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40801ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40569ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40569ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40568ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40567ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40567ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[  -40234ms] [WARNING] Invalid event dimension type. Only boolean, number and string are allowed. @ https://www.ifood.com.br/_next/static/chunks/pages/_app-95b7a4bde80d0187.js:116
+[   17468ms] [ERROR] The source list for the Content Security Policy directive 'script-src' contains an invalid source: ''blob:''. It will be ignored. @ https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js:23
+[   20747ms] [WARNING] The resource https://www.ifood.com.br/static/fonts/iFoodRCTitulos-Light.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ifood.com.br/busca?q=Pizzaria%20Monavi:1
+[  218863ms] [WARNING] The resource https://www.ifood.com.br/static/fonts/iFoodRCTitulos-Light.woff2 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.ifood.com.br/busca?q=Pizzaria%20Monavi:1

@@ -12,6 +12,7 @@
   lote.py devolver --caminho M [arquivos]
   lote.py loja --caminho M --pasta P (--historico H | --problema "...")
   lote.py parar --caminho M --motivo "..."
+  lote.py liberar --caminho M                      SO depois que o DONO disser que quer continuar apos verificacao contra robo
   lote.py resumo --caminho M
 
 M = o mesmo --caminho do loja.py. As paginas abertas ficam em <pasta da rotina>/paginas-do-ifood.json, valem por
@@ -122,6 +123,17 @@ def robo_em(raiz):
     return (ficha_da.json_ou_nada(os.path.join(raiz, "paginas-do-ifood.json")) or {}).get("robo_em", 0)
 
 
+def perguntar_ao_dono(raiz):
+    """Depois de verificacao contra robo, quem decide se espera uma hora ou continua e o dono."""
+    r = robo_em(raiz)
+    volta = time.strftime("%H:%M", time.localtime((r or agora_s()) + JANELA))
+    minutos = int((agora_s() - r) / 60) if r else 0
+    rodada.parar("houve verificacao contra robo ha %d minuto(s). Nao abrir nem clicar em nada AGORA. PERGUNTAR AO DONO: "
+                 "'O iFood pediu verificacao contra robo. Quer continuar agora ou esperar ate %s?' "
+                 "Se ele disser CONTINUAR: rodar lote.py liberar --caminho M e seguir com lote.py proxima. "
+                 "Se ele disser ESPERAR: parar aqui e so voltar depois de %s. Nao decidir sozinho." % (minutos, volta, volta))
+
+
 def gravar_paginas(raiz, lista, robo):
     ficha_da.salvar(os.path.join(raiz, "paginas-do-ifood.json"), {"aberturas": lista, "robo_em": robo})
 
@@ -194,9 +206,9 @@ def cmd_pagina(raiz, o):
     lista = aberturas(raiz)
     usadas = na_janela(lista)
     if e["parado"] and re.match(r"verificacao contra robo", ficha_da.norm(e["parado"])):
-        rodada.parar("houve verificacao contra robo. Nao abrir nem clicar em nada.")
+        perguntar_ao_dono(raiz)
     if agora_s() - robo_em(raiz) < JANELA:
-        rodada.parar("houve verificacao contra robo ha menos de uma hora. Nao abrir nem clicar em nada; voltar mais tarde.")
+        perguntar_ao_dono(raiz)
     if usadas >= e["teto"] and not o.devolver:
         print("TETO: %d paginas na ultima hora (teto %d). NAO abrir. Com rodada aberta, fechar com --motivo 'teto de paginas'; "
               "depois lote.py loja, lote.py parar --motivo 'teto de paginas' e devolver o endereco." % (usadas, e["teto"]))
@@ -560,10 +572,29 @@ def cmd_parar(raiz, o):
     p = devolucao_pendente(e)
     if ficha_da.norm(e["parado"]).startswith("verificacao contra robo"):  # so este motivo proibe tocar no site
         gravar_paginas(raiz, aberturas(raiz), agora_s())
-        print("NAO TOCAR NO SITE." + (" Dizer ao dono: volte no iFood o endereco de numero %s." % p.get("numero_texto") if p else ""))
+        print("NAO TOCAR NO SITE AGORA." + (" Dizer ao dono: volte no iFood o endereco de numero %s." % p.get("numero_texto") if p else ""))
+        print("PERGUNTAR AO DONO: continuar agora (lote.py liberar --caminho M) ou esperar ate %s." %
+              time.strftime("%H:%M", time.localtime(agora_s() + JANELA)))
+
     elif p:
         print("DEVOLVER O ENDERECO antes de fechar a aba (lote.py devolver).")
 
+
+def cmd_liberar(raiz, o):
+    """O dono mandou continuar depois da verificacao contra robo: zera a espera de uma hora e reabre a fila."""
+    gravar_paginas(raiz, aberturas(raiz), 0)
+    e = ficha_da.json_ou_nada(arquivo(raiz))
+    if e and ficha_da.norm(e.get("parado")).startswith("verificacao contra robo"):
+        motivo = e["parado"]
+        e["parado"] = ""
+        for x in e["fila"]:
+            if x["situacao"] in ("nao rodada", "interrompida") and x.get("motivo") == motivo:
+                x.update(situacao=NA_FILA, motivo="")
+        e.setdefault("liberacoes", []).append(time.strftime("%Y-%m-%d %H:%M:%S"))
+        ficha_da.salvar(arquivo(raiz), e)
+    print("LIBERADO PELO DONO: a espera de uma hora foi cancelada. Se aparecer outra verificacao contra robo, "
+          "parar de novo (lote.py parar --motivo 'verificacao contra robo') e perguntar ao dono outra vez. "
+          "Seguir com lote.py proxima.")
 
 def cmd_resumo(raiz, o):
     e = abrir(raiz)
@@ -584,7 +615,7 @@ def main(argv):
     a = argparse.ArgumentParser(prog="lote.py")
     a.add_argument("--caminho", dest="caminho_antes")  # aceito antes ou depois da acao
     sub = a.add_subparsers(dest="acao", required=True)
-    for nome in ("plano", "proxima", "pagina", "topo", "salvos", "endereco", "devolver", "loja", "parar", "resumo"):
+    for nome in ("plano", "proxima", "pagina", "topo", "salvos", "endereco", "devolver", "loja", "parar", "liberar", "resumo"):
         p = sub.add_parser(nome)
         p.add_argument("--caminho")
         if nome == "plano":

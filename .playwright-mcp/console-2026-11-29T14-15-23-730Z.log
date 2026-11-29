@@ -1,0 +1,31 @@
+[ -114458ms] [ERROR]  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback. @ https://www.googletagmanager.com/gtm.js?id=GTM-KZM7BX6:5
+[ -109132ms] [LOG] DatePicker Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:214
+[ -114458ms] [ERROR]  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback. @ https://www.googletagmanager.com/gtm.js?id=GTM-KZM7BX6:5
+[ -109109ms] [LOG] ProUpload Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:214
+[ -114458ms] [ERROR]  Note that 'script-src' was not explicitly set, so 'default-src' is used as a fallback. @ https://www.googletagmanager.com/gtm.js?id=GTM-KZM7BX6:5
+[ -109109ms] [LOG] ProInput Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:214
+[ -108997ms] [INFO] 🚀Prisma Info: version "2.0.0" not allowed to init prisma in current environment @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:214
+[ -108994ms] [LOG] app.config.globalProperties Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:214
+[ -108955ms] [LOG] getTripcountryGrayConfig result Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -108924ms] [LOG] IM清理一周以外的数据 @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:37
+[ -108810ms] [LOG] query.mShopId>>> undefined @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -108527ms] [LOG] ✅ SW 注册成功: @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -108433ms] [LOG] sailing_b_m_home_page_en 管理端首页进入触发 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -108330ms] [LOG] tech_sw_init_event 管理端service worker初始化事件 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107328ms] [LOG] sailing_manager_static_timing_en 管理端静态资源加载时长 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107269ms] [LOG] Nav props: Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107240ms] [LOG] PJ===commonStore-businessInfo Proxy(Object) @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107238ms] [LOG] [log] => route overview Proxy(Object) @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107238ms] [LOG]  newVal @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107227ms] [LOG] [TR2.0换签] getPopupChangeContract 未发起，当前主体 country = BR @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107149ms] [LOG] imConfig Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -107005ms] [LOG] sailing_b_x_health_portal_growth_center_sw 健康度入口-成长中心按钮-曝光 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106977ms] [LOG] sailing_b_m_overview_rtbo_card_sw overview页-RTBO提示卡片曝光 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106973ms] [LOG] sailing_b_m_overview_sw Overview页面展现 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106962ms] [LOG] sailing_b_m_signing_sw 管理端直签合同确认弹窗展现 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106709ms] [LOG] Proxy(Array) @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106384ms] [LOG] 5764608545174323700 newVal @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106325ms] [LOG] sailing_web_manager_store_user_en 管理端用户选择主体和角色进入 Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -106091ms] [LOG] inviteConfig res>>> Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -105813ms] [LOG] inviteConfig res>>> Object @ https://img0.didiglobal.com/static/soda_static/b/manager/js/app.5a52e6fb.js:1
+[ -103539ms] [WARNING] single-spa minified message #1: See https://single-spa.js.org/error/?code=1 @ https://img0.didiglobal.com/static/soda_static/b/manager/js/chunk-vendors.53cce940.js:157

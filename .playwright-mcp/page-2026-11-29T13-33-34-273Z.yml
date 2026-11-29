@@ -1,0 +1,30 @@
+- generic [active] [ref=f54e1]:
+  - generic [ref=f54e3]:
+    - banner [ref=f54e10]:
+      - link "Ir para Home" [ref=f54e12] [cursor=pointer]:
+        - /url: /inicio
+      - navigation [ref=f54e22]
+      - generic [ref=f54e27]:
+        - search "Busque por item ou loja" [ref=f54e28]: Pizzaria Monavi
+        - button "Limpar Campo" [ref=f54e29] [cursor=pointer]
+        - button "Buscar" [ref=f54e37]
+      - button "R. São João, 004a" [ref=f54e38] [cursor=pointer]:
+        - generic [ref=f54e40]:
+          - generic [ref=f54e41]: R. São João,
+          - generic [ref=f54e42]: 004a
+      - generic [ref=f54e51]:
+        - button "Perfil" [ref=f54e53] [cursor=pointer]
+        - button "Sacola, R$ 0,00, 0 itens" [ref=f54e60] [cursor=pointer]:
+          - paragraph [ref=f54e65]:
+            - generic [ref=f54e66]: R$ 0,00
+            - generic [ref=f54e67]: 0 itens
+    - main [ref=f54e68]:
+      - generic [ref=f54e70]:
+        - heading "Buscando porPizzaria Monavi" [level=1] [ref=f54e72]
+        - generic [ref=f54e73]:
+          - tablist "Buscando porPizzaria Monavi" [ref=f54e75]:
+            - tab "Opção lojas, clique para ver resultados de lojas" [selected] [ref=f54e76] [cursor=pointer]: Lojas
+            - tab "Opção itens, clique para ver resultados de itens" [ref=f54e77] [cursor=pointer]: Itens
+          - tabpanel "Opção lojas, clique para ver resultados de lojas" [ref=f54e79]:
+            - img "three-dots-loading" [ref=f54e84]
+  - alert [ref=f54e89]

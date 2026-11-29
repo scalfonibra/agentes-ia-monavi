@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29T10:28:06-03:00",
+  "atualizado_em": "2026-11-29T11:18:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Sessao iniciada em 2026-11-29. Fases 1 e 2 concluidas (ERP v2.41 em producao). Etapa 7 em andamento: 7.1, 7.2, 7.3 (58/60) e 7.5 (9 acoes) concluidas; 7.4 interrompida novamente por verificacao anti-robo em LOTE-20261129-100933 as 10:09 (trava 1h ate ~11:10); 7.6 pendente. Etapa 8 marcada para refazer depois.",
-    "proximo_passo": "Fechar Etapa 7.6 (acompanhamento das 9 acoes da analise iFood), confirmar o disparo automatico do backup das 06:15 de hoje na VPS e definir estrategia da Etapa 7.4 apos a trava (~11:10).",
+    "ultima_acao": "Trabalho pontual 'Correcao Isolamento Cadastro Entregadores' concluido localmente e aprovado por auditoria independente (VEREDITO: APROVADO): diagnostico Tales x Igor fechado, commit 625ee89 (v2.42, ja incorporado em origin/main via 45143b1) + commit b7e4a25 (v2.42.1, local), suite 11/11 cenarios + copia isolada do backup real 2026-11-29_061501 aprovadas. Etapa 7 (7.1, 7.2, 7.3 e 7.5 concluidas; 7.4 aguardando pos-trava e 7.6 pendente) e Etapa 8 preservadas.",
+    "proximo_passo": "Aguardar confirmacao explicita do Leonardo para publicar b7e4a25 (v2.42.1) na VPS via deploy_gestaocerta_vps.ps1 e rodar reparar_dados_tales_igor.py --aplicar; depois retomar Etapa 7 (7.4/7.6) e Etapa 8.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -76,7 +76,13 @@
     "em_andamento": []
   },
   "trabalhos": {
-    "em_andamento": []
+    "em_andamento": [
+      {
+        "nome": "Correcao Isolamento Cadastro Entregadores",
+        "ancora": "05 - Trabalho/Correcao Isolamento Cadastro Entregadores/Ancora - Correcao Isolamento Cadastro Entregadores.md",
+        "status": "aguardando_aval_deploy"
+      }
+    ]
   },
   "compromissos_avulsos": []
 }
