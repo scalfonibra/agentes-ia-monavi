@@ -1,0 +1,1585 @@
+{
+  "versao_do_formato": 1,
+  "loja": "Pizzaria Monavi",
+  "segmento": "pizzaria",
+  "coleta_id": "c1795901710537",
+  "coletado_em": "2026-11-28T18:36-03:00",
+  "rodada_da_regiao": null,
+  "regiao_coletada_em": null,
+  "sem_regiao_porque": "a pasta nao tem estudo da regiao",
+  "avisos": [
+    {
+      "tipo": "coleta usada incompleta",
+      "coleta_id": "c1795901710537",
+      "coletado_em": "2026-11-28T18:36-03:00",
+      "faltam": [
+        "anúncio"
+      ],
+      "fechada": true
+    }
+  ],
+  "faltas_da_coleta": [
+    "Faltou ou veio incompleto: um quadro do portal marcado na conferência da coleta.",
+    "Faltou ou veio incompleto: parte da taxa de entrega (a leitura da entrega não é de total confiança)."
+  ],
+  "o_que_esta_saudavel": {
+    "titulo": "O que está saudável",
+    "colunas": [
+      "Item",
+      "Número",
+      "Período"
+    ],
+    "linhas": [
+      [
+        "Programa Super",
+        "a loja está no nível Super",
+        "dia da coleta"
+      ],
+      [
+        "Nota da loja (o iFood pede 4,7 ou mais)",
+        "5,0",
+        "90 dias (29/08 a 26/11)"
+      ]
+    ],
+    "nota": ""
+  },
+  "o_que_mudou": null,
+  "perguntas": [
+    {
+      "pergunta": 1,
+      "texto": "O que está acontecendo no iFood que poderia estar melhor?",
+      "situacao": "respondida",
+      "achados": [
+        "Vendas contra o período anterior: 7 dias 58 (-12,1%); 30 dias 273 (-21,8%); 90 dias 969 (-14,3%); mês 2026-08 382 (6,70%); mês 2026-09 353 (-7,59%); mês 2026-10 343 (-2,83%).",
+        "Os períodos discordam: um sobe e outro cai. Não dá para afirmar tendência de vendas.",
+        "Selo Super na tela: nota 5,0, cancelamento 0,73%, chamados 1,45%. Limites oficiais: 4,7 ou mais, até 1% e até 2,5%. Os três estão dentro.",
+        "30 dias: cancelamento 2,16% (-3,57% contra o anterior); chamados 3,24% (285,7%)."
+      ],
+      "falta": [
+        "aceite do pedido em menos de 1 minuto e avaliações sem resposta não são coletados"
+      ],
+      "pecas": [
+        "Processo - Rotina Semanal e Assistentes do iFood",
+        "Processo - Ranking e Selo Super",
+        "Template - Metrica - Benchmarks - Cancelamento e Super",
+        "Processo - Referencia de Comparacao",
+        "Motor Neural - Leitura de Numeros"
+      ]
+    },
+    {
+      "pergunta": 2,
+      "texto": "Existe ação ou promoção rodando no iFood em que eu não participo?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Minhas promoções: 24 linhas; 8 com pedido: Hits (132), Campanha inteligente (109), Entrega Grátis até R$7,99 (90), Taxa de Entrega Reduzida em -R$4 (até 5km) (59), Cupom Clube 25% off - Limitado a R$ 15 (22), Campanha Sazonal (16), Cupom Clube 25% off - Limitado a R$ 10 (1), [Share Online] Desconto no Checkout - Meio de Pagamento (1).",
+        "Campanha sazonal “Black Friday — Entrega Grátis até 3km”: a loja não pode participar (o motivo não foi gravado).",
+        "Campanha sazonal “Black Friday — Tudo até 80% OFF”: a loja participa (o motivo não foi gravado).",
+        "iFood Turbo: a loja entrega por conta própria. A regra oficial pede logística do iFood.",
+        "Campanha Inteligente: 748 entradas na lista, 210 como 'Não participando'. Nomes sem nenhuma participação: Campanha Inteligente: 45% de desconto para clientes que voltaram a pedir; Campanha Inteligente: 35% de desconto (sempre ativa); Campanha Inteligente: 25% de desconto; Campanha Inteligente: itens a R$ 79,90; Campanha Inteligente: itens a R$ 59,90; Campanha Inteligente: itens a R$ 49,90; Ci Tudo por R$29,99 reativar usuário; Campanha Inteligente: itens a R$ 29,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 10 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 12,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 19,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 0,90 para clientes novos; Campanha Inteligente: itens a R$ 0,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 29,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 4,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 0,90; Campanha Inteligente: itens a R$ 10 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 7,90; Campanha Inteligente: itens a R$ 12,90 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 7,90 para clientes novos; Campanha Inteligente: itens a R$ 4,90 para clientes novos; Campanha Inteligente: itens a R$ 15 para clientes novos; Campanha Inteligente: itens a R$ 29,99 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 0,90 para clientes que voltaram a pedir; Ci Tudo por R$29,90 reativar usuário; Campanha Inteligente: itens a R$ 19,99 para clientes que voltaram a pedir; Campanha Inteligente: itens a R$ 9,99 para clientes novos; Campanha Inteligente: itens a R$ 0,90. Nomes com participação parcial: Campanha Inteligente: 35% de desconto (3 fora de 70); Campanha Inteligente: 25% de desconto (5 fora de 78); Campanha Inteligente: 35% de desconto (1 fora de 3); Campanha Inteligente: 25% de desconto para clientes que voltaram a pedir (1 fora de 28); Campanha Inteligente: 10% de desconto para clientes que voltaram a pedir (1 fora de 18); Campanha Inteligente: 35% de desconto para clientes que voltaram a pedir (2 fora de 25); Campanha Inteligente: 35% de desconto (9 fora de 32); Campanha Inteligente: 27% de desconto (1 fora de 2); Campanha Inteligente: 25% de desconto (7 fora de 25); Campanha Inteligente: 25% de desconto para clientes novos (3 fora de 42); Campanha Inteligente: 35% de desconto para clientes novos (4 fora de 46); Campanha Inteligente: 10% de desconto para clientes novos (1 fora de 27); Campanha Inteligente: 50% de desconto para clientes novos (9 fora de 23); Campanha Inteligente: 25% de desconto (2 fora de 8); Campanha Inteligente: 35% de desconto (5 fora de 8); Campanha Inteligente: 25% de desconto (sempre ativa) (1 fora de 2); Campanha Inteligente: 35% de desconto (sempre ativa) (3 fora de 4); Campanha Inteligente: 25% de desconto (sempre ativa) (1 fora de 3)."
+      ],
+      "falta": [
+        "o portal não mostra qual promoção do iFood a loja está perdendo; o catálogo traz só tipos"
+      ],
+      "pecas": [
+        "Processo - Promocoes e Cupons Entrar Medir e Sair",
+        "Processo - Campanha Inteligente",
+        "Processo - Hits e Turbo",
+        "Processo - Ler a Tela de Desempenho do Portal",
+        "Motor Neural - Discordancias entre Especialistas"
+      ]
+    },
+    {
+      "pergunta": 3,
+      "texto": "Alguma ação em que eu parei de participar piorou o meu resultado?",
+      "situacao": "sem dado",
+      "achados": [
+        "Última mudança de limite do anúncio registrada no portal: 20/10/2026 às 19:00: Alteração do limite diário de R$150 para R$115. A coleta não traz o anúncio antes e depois; não dá para dizer se piorou."
+      ],
+      "falta": [
+        "e preciso uma coleta feita 6 dias ou mais antes desta; este histórico ainda não tem",
+        "o portal não tem relatório que aponte perda por ter saido de uma ação"
+      ],
+      "pecas": [
+        "Processo - Promocoes e Cupons Entrar Medir e Sair",
+        "Processo - Referencia de Comparacao",
+        "Processo - Ler a Tela de Desempenho do Portal",
+        "Processo - Rotina Semanal e Assistentes do iFood"
+      ]
+    },
+    {
+      "pergunta": 4,
+      "texto": "O que fazer para conseguir cliente novo?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Clientes novos (aba Vendas): 7 dias 19 (18,8%); 30 dias 89 (-18,4%); 90 dias 315 (-21,6%); mês 2026-08 133 (5,56%); mês 2026-09 117 (-12,0%); mês 2026-10 109 (-6,84%).",
+        "Os períodos discordam. Não dá para afirmar que cliente novo está caindo ou subindo.",
+        "Perfil de clientes: novos de 118 (27/10/2026) para 83 (27/11/2026). As duas abas contam de jeitos diferentes.",
+        "Campanha Inteligente, ofertas com 'Novos' no nome: 122 entradas participando e 39 fora (agrupado pelo nome, escolha desta análise).",
+        "Cupons da própria loja lidos no painel: 2. Conferir o público de cada um."
+      ],
+      "falta": [
+        "a coleta não traz o anúncio",
+        "clientes novos por promoção só aparecem no destaque da melhor promoção"
+      ],
+      "pecas": [
+        "Processo - Cliente Novo Recorrente e Recuperado",
+        "Processo - Promocoes e Cupons Entrar Medir e Sair",
+        "Processo - iFood Ads",
+        "Motor Neural - Discordancias entre Especialistas",
+        "Motor Neural - Leitura de Numeros"
+      ]
+    },
+    {
+      "pergunta": 5,
+      "texto": "O que fazer para recuperar cliente perdido?",
+      "situacao": "com ressalva",
+      "achados": [
+        "De 27/10/2026 para 27/11/2026 (a tela compara um mês antes) - em alerta (30 dias ou mais sem pedir): 373 para 405; sumidos (90 dias ou mais): 489 para 531; recuperados: 137 para 107.",
+        "Recuperados com promoção, soma dos dias do período: 97. A mesma pessoa pode contar mais de uma vez."
+      ],
+      "falta": [
+        "a base não tem taxa publica de recompra; a loja se compara com ela mesma",
+        "nomes de clientes não saem, e contato com cliente final está fora do escopo"
+      ],
+      "pecas": [
+        "Processo - Cliente Novo Recorrente e Recuperado",
+        "Processo - Promocoes e Cupons Entrar Medir e Sair",
+        "Processo - Referencia de Comparacao",
+        "Motor Neural - Discordancias entre Especialistas"
+      ]
+    },
+    {
+      "pergunta": 6,
+      "texto": "Onde está a melhor oportunidade: onde tem mais gente nova para me conhecer?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Visitas da loja contra a concorrência do painel - 7 dias: 424 contra 530; 30 dias: 1.758 contra 2.280; 90 dias: 7.482 contra 7.089; mês 2026-08: 3.335 contra 2.352; mês 2026-09: 3.147 contra 2.414; mês 2026-10: 2.587 contra 2.448.",
+        "Faixas de distância com mais clientes em 30 dias: 1 km (47, -13,0%); 2 km (42, -20,8%); 2,50 km (29, -27,5%). São todos os clientes, não só os novos.",
+        "Vendas por dia da semana, 30 dias: segunda 16, terça 24, quarta 26, quinta 25, sexta 61, sábado 32, domingo 89.",
+        "Faixas de horário com venda em 30 dias: 18:00 - 20:00, 20:00 - 22:00, 22:00 - 00:00."
+      ],
+      "falta": [
+        "o portal não tem mapa de demanda por área"
+      ],
+      "pecas": [
+        "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+        "Processo - Horarios Fracos",
+        "Template - Metrica - Benchmarks - Sazonalidade e Horarios",
+        "Processo - Rotina Semanal e Assistentes do iFood",
+        "Processo - Estudo da Regiao",
+        "Processo - Referencia de Comparacao",
+        "Processo - Promocoes e Cupons Entrar Medir e Sair"
+      ]
+    },
+    {
+      "pergunta": 7,
+      "texto": "Preciso ajustar o cardápio, o funil ou a estrutura do cardápio?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Complementos em 30 dias: 38 na lista, 10 com total R$ 0. Total zero pode ser escolha já incluída no preço; não prova venda baixa.",
+        "Marcações de melhoria nas avaliações do pedido (90 dias): Ingredientes 3, Aparência 2, Temperatura 1, Sabor 1, Quantidade 1, Embalagem 1. Números pequenos."
+      ],
+      "falta": [
+        "sem o cardápio do app: rodar o estudo da região para ler fotos, descrições, ordem e pedido mínimo"
+      ],
+      "pecas": [
+        "Processo - Cardapio Topo, Isca e Ancora",
+        "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+        "Processo - Ajustes por Segmento"
+      ]
+    },
+    {
+      "pergunta": 8,
+      "texto": "Qual produto converte bem e está mal posicionado?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Item mais visto em 30 dias: 1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão (324 visitas, 17,6% pediram)."
+      ],
+      "falta": [
+        "o portal não mostra a posição do item; ela só vem do estudo da região"
+      ],
+      "pecas": [
+        "Processo - Cardapio Topo, Isca e Ancora",
+        "Processo - Rotina Semanal e Assistentes do iFood",
+        "Processo - Diagnosticar o Funil e Escolher a Alavanca"
+      ]
+    },
+    {
+      "pergunta": 9,
+      "texto": "Qual oferta ou combo eu não estou vendo e poderia existir?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Mais vendidos em 30 dias: Pizza Grande (8 Fatias) - 2 Sabores (73), 1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão (57), 1x Pizza Grande (8 Fatias) + Coca - Cola 1l (51), 1x Pizza Grande (8 Fatias) + Refrigerante 1l (42), 1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa (36)."
+      ],
+      "falta": [
+        "sem o cardápio do app não dá para dizer o que não existe"
+      ],
+      "pecas": [
+        "Processo - Cardapio Topo, Isca e Ancora",
+        "Processo - Ajustes por Segmento",
+        "Processo - Estudo da Regiao"
+      ]
+    },
+    {
+      "pergunta": 10,
+      "texto": "Como está o crescimento ou a queda do mercado do meu nicho?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Número nacional da base, não é da sua região: pizza: 92 milhões de pedidos no iFood em 2025; sem percentual de crescimento publicado."
+      ],
+      "falta": [],
+      "pecas": [
+        "Template - Metrica - Benchmarks - Pedidos por Categoria",
+        "Processo - Ajustes por Segmento",
+        "Template - Metrica - Benchmarks - Sazonalidade e Horarios",
+        "Processo - Estudo da Regiao",
+        "Motor Neural - Leitura de Numeros"
+      ]
+    },
+    {
+      "pergunta": 11,
+      "texto": "Quais campanhas, inclusive a inteligente e o iFood Ads, existem e eu poderia usar?",
+      "situacao": "com ressalva",
+      "achados": [
+        "Campanha Inteligente (período não escrito na tela): 100 pedidos, R$ 544,47 da loja, retorno de venda R$ 10,55 por real.",
+        "Grupo 'Hits e entrega grátis', 30 dias: 126 pedidos, investimento da loja R$ 1.423,90, retorno de venda R$ 4,74 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + Campanha inteligente', 30 dias: 62 pedidos, investimento da loja R$ 762,96, retorno de venda R$ 4,24 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km) + Campanha inteligente', 30 dias: 32 pedidos, investimento da loja R$ 310,57, retorno de venda R$ 5,26 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km) + Cupom Clube 25% off - Limitado a R$ 15', 30 dias: 13 pedidos, investimento da loja R$ 242,97, retorno de venda R$ 2,48 por real.",
+        "Grupo 'Entrega Grátis até R$7,99', 30 dias: 11 pedidos, investimento da loja R$ 77,89, retorno de venda R$ 11,27 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km)', 30 dias: 5 pedidos, investimento da loja R$ 19,95, retorno de venda R$ 14,51 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + Cupom Clube 25% off - Limitado a R$ 15', 30 dias: 5 pedidos, investimento da loja R$ 110,33, retorno de venda R$ 2,10 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km) + Cupom Clube 25% off - Limitado a R$ 15 + Campanha inteligente', 30 dias: 4 pedidos, investimento da loja R$ 78,43, retorno de venda R$ 1,75 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + CS - Black Friday - PBB - Almoço (25%)', 30 dias: 4 pedidos, investimento da loja R$ 67,92, retorno de venda R$ 2,50 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + CS - Black Friday - PBB - Snack e Ceia (25%)', 30 dias: 3 pedidos, investimento da loja R$ 50,94, retorno de venda R$ 2,68 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km) + CS - Black Friday - PBB - Almoço (25%)', 30 dias: 3 pedidos, investimento da loja R$ 39,94, retorno de venda R$ 3,60 por real.",
+        "Grupo 'Hits e entrega grátis', 30 dias: 2 pedidos, investimento da loja R$ 35,80, retorno de venda R$ 2,74 por real.",
+        "Grupo 'Taxa de Entrega Reduzida em -R$4 (até 5km) + CS - Black Friday - PBB - Almoço (20%)', 30 dias: 2 pedidos, investimento da loja R$ 25,98, retorno de venda R$ 4,88 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + Cupom Clube 25% off - Limitado a R$ 10', 30 dias: 1 pedidos, investimento da loja R$ 16,99, retorno de venda R$ 2,41 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + CS - Black Friday - PBB - Snack e Ceia (35%)', 30 dias: 1 pedidos, investimento da loja R$ 16,99, retorno de venda R$ 2,17 por real.",
+        "Grupo 'Hits e entrega grátis', 30 dias: 1 pedidos, investimento da loja R$ 10,00, retorno de venda R$ 4,69 por real.",
+        "Grupo 'Entrega Grátis até R$7,99 + CS - Black Friday - PBB - Almoço (20%)', 30 dias: 1 pedidos, investimento da loja R$ 16,99, retorno de venda R$ 3,47 por real.",
+        "Destaque do portal: Promoção com maior retorno: [Share Online] Desconto no Checkout - Meio de Pagamento (+R$4,69 por real investido).",
+        "Destaque do portal: Promoção que mais trouxe novos clientes: Hits (129 novos clientes).",
+        "Destaque do portal: Promoção com mais pedidos: Hits (132 pedidos)."
+      ],
+      "falta": [
+        "custo do prato: todo retorno aqui e em venda, não em lucro"
+      ],
+      "pecas": [
+        "Processo - Campanha Inteligente",
+        "Processo - iFood Ads",
+        "Processo - Hits e Turbo",
+        "Processo - Promocoes e Cupons Entrar Medir e Sair",
+        "Motor Neural - Discordancias entre Especialistas"
+      ]
+    },
+    {
+      "pergunta": 12,
+      "texto": "Como está cada etapa do funil comparada ao padrao do iFood?",
+      "situacao": "respondida",
+      "achados": [
+        "Percentual sobre as visitas, loja x concorrência. 7 dias: visualização de item 61,1% x 55,3%, sacola 36,6% x 24,1%, revisao 36,1% x 23,8%, pedido concluído 13,4% x 12,4% | 30 dias: visualização de item 62,5% x 56,0%, sacola 37,4% x 25,2%, revisao 36,8% x 24,4%, pedido concluído 15,2% x 13,5% | 90 dias: visualização de item 57,3% x 53,8%, sacola 32,9% x 24,9%, revisao 32,0% x 24,1%, pedido concluído 12,8% x 13,5% | mês 2026-08: visualização de item 66,4% x 55,2%, sacola 33,0% x 24,8%, revisao 32,0% x 23,9%, pedido concluído 11,3% x 13,1% | mês 2026-09: visualização de item 55,5% x 54,4%, sacola 29,8% x 24,8%, revisao 29,0% x 23,9%, pedido concluído 11,2% x 13,3% | mês 2026-10: visualização de item 56,4% x 51,0%, sacola 33,7% x 24,9%, revisao 32,7% x 24,4%, pedido concluído 13,0% x 13,8%.",
+        "Pedido concluído: a loja ganha em uns períodos e perde em outros (abaixo em 4 de 6). Não concluir por um só.",
+        "Opiniões de especialista, só informativas: Eduardo Nanni cita visualização 55%, sacola 35% e revisão 35%; conclusão de 8% a 12% (Nanni) ou 12% a 15% (Bia Fraga). Não são meta."
+      ],
+      "falta": [],
+      "pecas": [
+        "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+        "Processo - Referencia de Comparacao",
+        "Template - Metrica - Portal e Alavancas - Funil e Diagnostico por Etapa",
+        "Motor Neural - Leitura de Numeros"
+      ]
+    }
+  ],
+  "perguntas_ao_dono": [
+    "A loja é nova? Nossa pesquisa não diz o que conta como loja nova, e o caminho muda.",
+    "Em que horários a loja abre e a cozinha fica parada? A coleta não traz a grade; faixa sem venda pode ser loja fechada."
+  ],
+  "acoes": [
+    {
+      "id": "c1795901710537:subir-item:1x pizza pequena (4 fatias): frango c/ requeijao & calabresa",
+      "chave": "subir-item:1x pizza pequena (4 fatias): frango c/ requeijao & calabresa",
+      "pergunta": 8,
+      "frente": "outra",
+      "area": "cardapio",
+      "nivel": 1,
+      "forma_de_fruta_baixa": "produto bom mal posicionado",
+      "fruta_baixa": true,
+      "acao": "Dar mais visibilidade ao prato '1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa': posição, foto e descrição, medidas juntas.",
+      "motivo": "Converte mais que o item mais visto em 7 e em 30 dias e aparece menos. A posição no app não foi confirmada: abrir o aplicativo como cliente.",
+      "dado_e_valor": [
+        {
+          "rotulo": "visitas / % que pediu / vendas",
+          "valor": "162 / 22,2% / 36",
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.cardapio.itens"
+        },
+        {
+          "rotulo": "visitas / % que pediu / vendas",
+          "valor": "25 / 32% / 8",
+          "periodo": "7 dias (21/11/2026 a 27/11/2026)",
+          "campo": "periodos.7d.cardapio.itens"
+        },
+        {
+          "rotulo": "% que pediu do item mais visto (30 e 7 dias)",
+          "valor": "17,6% e 27,4%",
+          "periodo": "30 e 7 dias",
+          "campo": "periodos.{30d,7d}.cardapio.itens"
+        }
+      ],
+      "periodo": "7 e 30 dias",
+      "peca": "Processo - Cardapio Topo, Isca e Ancora",
+      "classe_da_fonte": "caderno (base fraca)",
+      "o_que_a_fonte_diz": "mover o item para o topo ou logo abaixo do prato mais caro de referência",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Cardapio Topo, Isca e Ancora",
+          "classe_da_fonte": "opinião de Felipe Russo",
+          "o_que_a_fonte_diz": "mudar a estrutura só após 20 a 30 dias de números"
+        },
+        {
+          "peca": "Processo - Cardapio Topo, Isca e Ancora",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "revisar nome e descrição dos 5 mais vendidos e fotografar os 3 mais pedidos; foto real, luz natural de lado, fundo limpo"
+        },
+        {
+          "peca": "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "poucas visualizações de item ou poucos itens na sacola: foto e descrição"
+        },
+        {
+          "peca": "Processo - Cardapio Topo, Isca e Ancora",
+          "classe_da_fonte": "opinião de Raphael Silva",
+          "o_que_a_fonte_diz": "descrição com gramatura e número de pessoas"
+        }
+      ],
+      "indicador": "vendas de '1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa' em 7 dias",
+      "como_calcular": "periodos.7d.cardapio.itens, soma de vendas do item",
+      "calculo": {
+        "funcao": "item",
+        "parametros": {
+          "periodo": "7d",
+          "nome": "1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa",
+          "medida": "vendas"
+        }
+      },
+      "unidade": "vendas",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 8,
+      "indicadores_de_apoio": [
+        {
+          "nome": "visitas de '1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa' em 7 dias",
+          "como_calcular": "periodos.7d.cardapio.itens, visitas do item",
+          "calculo": {
+            "funcao": "item",
+            "parametros": {
+              "periodo": "7d",
+              "nome": "1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa",
+              "medida": "visitas"
+            }
+          },
+          "unidade": "visitas",
+          "dias_para_medir": 8,
+          "valor_de_partida": 25,
+          "fonte": "coleta"
+        },
+        {
+          "nome": "% que pediu '1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa' em 7 dias",
+          "como_calcular": "vendas / visitas do item",
+          "calculo": {
+            "funcao": "item",
+            "parametros": {
+              "periodo": "7d",
+              "nome": "1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa",
+              "medida": "pct_pediram"
+            }
+          },
+          "unidade": "%",
+          "dias_para_medir": 8,
+          "valor_de_partida": 32.0,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Posição, foto e descrição são uma ação só e são medidas juntas: não dá para saber qual delas fez efeito.",
+        "Em 7 dias foram só 25 visitas neste item; base pequena oscila.",
+        "O '% que pediu' é conta de vendas sobre visitas, feita por nós.",
+        "O item mais visto (1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão) pode converter menos porque recebe mais curiosos.",
+        "Venda nem sempre vem de quem abriu o item, por isso o '% que pediu' pode até passar de 100%."
+      ],
+      "custo_ou_limite": "Mudar posição, foto e texto não pede gasto no iFood. Pagar fotógrafo é gasto novo.",
+      "falta": [
+        "qualidade da foto: a coleta só diz se há foto",
+        "regra de quantas visitas bastam: só entraram pratos com pelo menos 162 visitas em 30 dias (o valor do meio dos pratos), escolha desta análise, sem referência na base"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Dar mais visibilidade ao prato “1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa”: posição, foto e descrição.",
+        "porque": "Em 30 dias, foram 22 vendas para cada 100 visitas; no prato mais visto, 18. Foram 162 visitas e 36 vendas.",
+        "cuidado": "Posição, foto e descrição são uma ação só e são medidas juntas: não dá para saber qual delas fez efeito. Em 7 dias foram só 25 visitas: pouco para ter certeza.",
+        "medir": "vendas desse prato em 7 dias"
+      },
+      "tabelas": [
+        {
+          "titulo": "O que conferir em cada prato",
+          "colunas": [
+            "Parte",
+            "O que conferir",
+            "Fonte"
+          ],
+          "linhas": [
+            [
+              "Posição",
+              "Levar o prato para o topo, os destaques ou logo abaixo do prato mais caro de referência",
+              "pesquisa (fonte fraca)"
+            ],
+            [
+              "Foto",
+              "Foto real, celular com a câmera de trás, luz natural de lado, fundo limpo; hambúrguer e prato alto a 45 graus",
+              "o iFood diz"
+            ],
+            [
+              "Foto",
+              "A foto mostra exatamente o que será entregue",
+              "opinião de Felipe Russo"
+            ],
+            [
+              "Foto e descrição",
+              "Revisar nome e descrição dos 5 pratos que mais vendem e fotografar os 3 mais pedidos",
+              "o iFood diz"
+            ],
+            [
+              "Descrição",
+              "Usar no nome e na descrição as palavras que o cliente buscaria",
+              "o iFood diz"
+            ],
+            [
+              "Descrição",
+              "Dizer o peso e quantas pessoas serve",
+              "opinião de Raphael Silva"
+            ]
+          ],
+          "nota": "Guias “Cardápio Topo, Isca e Âncora” e “Diagnosticar o Funil”. O iFood diz que a imagem pesa no clique e no pedido; nenhum número daqui promete ganho."
+        },
+        {
+          "titulo": "“1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa”: o que existe hoje",
+          "colunas": [
+            "Parte",
+            "Hoje"
+          ],
+          "linhas": [
+            [
+              "Posição, foto e descrição",
+              "não lidas: abrir o aplicativo como cliente"
+            ]
+          ],
+          "nota": ""
+        },
+        {
+          "titulo": "Seus pratos: quem olha e quem pede",
+          "colunas": [
+            "Prato",
+            "Visitas, 30 dias",
+            "Vendas por 100 visitas, 30 dias",
+            "Vendas, 30 dias",
+            "Visitas, 7 dias",
+            "Vendas por 100 visitas, 7 dias",
+            "Vendas, 7 dias"
+          ],
+          "linhas": [
+            [
+              "1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão",
+              "324",
+              "18",
+              "57",
+              "57",
+              "32",
+              "18"
+            ],
+            [
+              "1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa",
+              "162",
+              "22",
+              "36",
+              "25",
+              "32",
+              "8"
+            ]
+          ],
+          "nota": "“Vendas por 100 visitas” é conta nossa e pode passar de 100: há venda sem abrir o prato."
+        }
+      ],
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 1
+    },
+    {
+      "id": "c1795901710537:atrasos-e-chamados",
+      "chave": "atrasos-e-chamados",
+      "pergunta": 1,
+      "frente": "outra",
+      "area": "ranking e Super",
+      "nivel": 2,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Olhar os pedidos com atraso e chamado antes de gastar para trazer mais gente. Atraso foi 8 de 9 chamados em 30 dias.",
+      "motivo": "Chamado e cancelamento pesam no selo Super e no ranking. Há indicador acima do limite oficial.",
+      "dado_e_valor": [
+        {
+          "rotulo": "chamados",
+          "valor": 3.24,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.operacao.chamados_pct"
+        },
+        {
+          "rotulo": "cancelamento",
+          "valor": 2.16,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.operacao.cancelamentos_pct"
+        }
+      ],
+      "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+      "peca": "Processo - Ranking e Selo Super",
+      "classe_da_fonte": "oficial do iFood",
+      "o_que_a_fonte_diz": "chamados e cancelamento entram nos critérios do selo Super",
+      "outras_fontes": [
+        {
+          "peca": "Template - Metrica - Benchmarks - Cancelamento e Super",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "cancelamento até 1%; chamados até 2,5%"
+        }
+      ],
+      "indicador": "% de pedidos com chamado, 30 dias",
+      "como_calcular": "campo periodos.30d.operacao.chamados_pct (a tela calcula)",
+      "calculo": {
+        "funcao": "campo",
+        "parametros": {
+          "caminho": "periodos.30d.operacao.chamados_pct"
+        }
+      },
+      "unidade": "%",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 3.24,
+      "indicadores_de_apoio": [],
+      "dias_para_medir": 31,
+      "regra_de_leitura": {
+        "tipo": "limite oficial",
+        "texto": "Limite oficial do selo: chamados até 2,5% e cancelamento até 1%, em 3 meses. Quanto de queda conta como melhora: sem regra na base.",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Chamados em outros períodos (variação contra o anterior): 90 dias: 1,83% (-41,9%); 7 dias: 0% (-100%).",
+        "Corrigir a operação antes de gastar em anúncio é a ordem que esta análise sugere, não regra do iFood."
+      ],
+      "custo_ou_limite": "Não pede gasto no iFood. Mexer em prazo, raio ou equipe é decisão do dono.",
+      "falta": [],
+      "texto_para_o_dono": {
+        "fazer": "Olhar os pedidos que atrasaram ou geraram reclamação antes de gastar para trazer mais gente.",
+        "porque": "Em 30 dias, 3,24% dos pedidos tiveram chamado (8 de 9 por atraso).",
+        "cuidado": "Há número acima do limite do iFood. Contra o período anterior, nos últimos 7 dias caiu 100%.",
+        "medir": "pedidos com chamado, em 30 dias"
+      },
+      "data_de_medir": "2026-12-29",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 2
+    },
+    {
+      "id": "c1795901710537:campanhas-ci-sem-participar",
+      "chave": "campanhas-ci-sem-participar",
+      "pergunta": 2,
+      "frente": "promocao",
+      "area": "Campanha Inteligente",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Conferir na Campanha Inteligente a oferta que no portal se chama “CI - Tudo com 45% OFF - Reativados - Teste Red.Motes”; “CI - Tudo com 35% OFF - Sempre ativa - M+1”; “CI - Tudo com 25% OFF - M+1”; “CI - Tudo por R$79,90 - Anyuser”; “CI - Tudo por R$59,90 - Anyuser”; “CI - Tudo por R$49,90 - Anyuser”; “Ci Tudo por R$29,99 reativar usuário”; “CI - Tudo por R$29,90 - Sempre ativa - Reativ”; “CI - Tudo por R$10 - Sempre ativa - Reativados”; “CI - Tudo por R$12,90 - Sempre ativa - Reativ”; “CI - Tudo por R$19,90 - Sempre ativa - Reativ”; “CI - Tudo por R$0,90 - Sempre ativa - Novos”; “CI - Tudo por R$0,90 - Sempre ativa - Reativa”; “CI - Tudo por R$29,90 - Reativar usuários”; “CI - Tudo por R$4,90 - Sempre ativa - Reativa”; “CI - Tudo por R$0,90 - Ativos M+1”; “CI - Tudo por R$10 - Sempre ativa - Reativados - Teste CPO”; “CI - Tudo por R$7,90 - Ativos M+1”; “CI - Tudo por R$12,90 - Sempre ativa - Reativados”; “CI - Tudo por R$7,90 - Sempre ativa - Novos”; “CI - Tudo por R$4,90 - Sempre ativa - Novos”; “CI - Tudo por R$15 - Sempre ativa - Novos”; “CI - Tudo por R$29,99 - Reativar usuários”; “CI - Tudo por R$0,90 - Sempre ativa - Reativados ”; “Ci Tudo por R$29,90 reativar usuário”; “CI - Tudo por R$19,99 - Sempre ativa - Reativados”; “CI - Tudo por R$9,99 - Sempre ativa - Novos”; “CI - Tudo por R$0,90 - M+1”, em que a loja estava fora em 28/11/2026, e decidir se entra.",
+      "motivo": "A oferta citada soma 151 de 748 entradas da lista; no total a loja está fora de 210. O peso é pequeno. O portal não diz se a loja perde venda por isso, e ficar fora pode ter sido escolha.",
+      "dado_e_valor": [
+        {
+          "rotulo": "entradas sem participar na oferta citada",
+          "valor": 151,
+          "periodo": "retrato do dia da coleta",
+          "campo": "janela_fixa.campanha_inteligente.promocoes.linhas"
+        },
+        {
+          "rotulo": "entradas na lista",
+          "valor": 748,
+          "periodo": "retrato do dia da coleta",
+          "campo": "janela_fixa.campanha_inteligente.promocoes.total"
+        }
+      ],
+      "periodo": "retrato do dia da coleta",
+      "peca": "Processo - Promocoes e Cupons Entrar Medir e Sair",
+      "classe_da_fonte": "caderno (base fraca)",
+      "o_que_a_fonte_diz": "conferir toda semana em quais promoções a loja está inscrita",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Campanha Inteligente",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "o iFood escolhe o cliente; a loja paga só quando a campanha gera pedido"
+        },
+        {
+          "peca": "Motor Neural - Discordancias entre Especialistas",
+          "classe_da_fonte": "opinião de Raphael Silva e de Eduardo Nanni, em sentidos diferentes",
+          "o_que_a_fonte_diz": "ligar o Clube junto com a Campanha: sem desempate"
+        }
+      ],
+      "indicador": "entradas sem participar na oferta citada",
+      "como_calcular": "soma da coluna nao_participando só dos nomes citados",
+      "calculo": {
+        "funcao": "inscricoes_ci_fora",
+        "parametros": {
+          "nomes": [
+            "CI - Tudo com 45% OFF - Reativados - Teste Red.Motes",
+            "CI - Tudo com 35% OFF - Sempre ativa - M+1",
+            "CI - Tudo com 25% OFF - M+1",
+            "CI - Tudo por R$79,90 - Anyuser",
+            "CI - Tudo por R$59,90 - Anyuser",
+            "CI - Tudo por R$49,90 - Anyuser",
+            "Ci Tudo por R$29,99 reativar usuário",
+            "CI - Tudo por R$29,90 - Sempre ativa - Reativ",
+            "CI - Tudo por R$10 - Sempre ativa - Reativados",
+            "CI - Tudo por R$12,90 - Sempre ativa - Reativ",
+            "CI - Tudo por R$19,90 - Sempre ativa - Reativ",
+            "CI - Tudo por R$0,90 - Sempre ativa - Novos",
+            "CI - Tudo por R$0,90 - Sempre ativa - Reativa",
+            "CI - Tudo por R$29,90 - Reativar usuários",
+            "CI - Tudo por R$4,90 - Sempre ativa - Reativa",
+            "CI - Tudo por R$0,90 - Ativos M+1",
+            "CI - Tudo por R$10 - Sempre ativa - Reativados - Teste CPO",
+            "CI - Tudo por R$7,90 - Ativos M+1",
+            "CI - Tudo por R$12,90 - Sempre ativa - Reativados",
+            "CI - Tudo por R$7,90 - Sempre ativa - Novos",
+            "CI - Tudo por R$4,90 - Sempre ativa - Novos",
+            "CI - Tudo por R$15 - Sempre ativa - Novos",
+            "CI - Tudo por R$29,99 - Reativar usuários",
+            "CI - Tudo por R$0,90 - Sempre ativa - Reativados ",
+            "Ci Tudo por R$29,90 reativar usuário",
+            "CI - Tudo por R$19,99 - Sempre ativa - Reativados",
+            "CI - Tudo por R$9,99 - Sempre ativa - Novos",
+            "CI - Tudo por R$0,90 - M+1"
+          ]
+        }
+      },
+      "unidade": "entradas",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 151,
+      "indicadores_de_apoio": [
+        {
+          "nome": "pedidos da Campanha Inteligente em 7 dias",
+          "como_calcular": "soma de pedidos do grupo 'Campanha inteligente' em periodos.7d.marketing.por_promocao",
+          "calculo": {
+            "funcao": "pedidos_de_grupo",
+            "parametros": {
+              "periodo": "7d",
+              "prefixo": "campanha inteligente"
+            }
+          },
+          "unidade": "pedidos",
+          "dias_para_medir": 9,
+          "valor_de_partida": null,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "A coleta não diz o que separa uma entrada de outra com o mesmo nome (item ou período).",
+        "O número de pedidos da campanha inteira não mede o efeito desta oferta sozinha."
+      ],
+      "custo_ou_limite": "Cada pedido da campanha custa dinheiro a loja (até R$ 5 por pedido na tela). Conferir se o preço cobre antes de entrar.",
+      "falta": [
+        "motivo de a loja estar fora",
+        "custo do prato"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Olhar no portal a oferta “Campanha Inteligente: 45% de desconto para clientes que voltaram a pedir”; “Campanha Inteligente: 35% de desconto (sempre ativa)”; “Campanha Inteligente: 25% de desconto”; “Campanha Inteligente: itens a R$ 79,90”; “Campanha Inteligente: itens a R$ 59,90”; “Campanha Inteligente: itens a R$ 49,90”; “Ci Tudo por R$29,99 reativar usuário”; “Campanha Inteligente: itens a R$ 29,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 10 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 12,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 19,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 0,90 para clientes novos”; “Campanha Inteligente: itens a R$ 0,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 29,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 4,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 0,90”; “Campanha Inteligente: itens a R$ 10 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 7,90”; “Campanha Inteligente: itens a R$ 12,90 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 7,90 para clientes novos”; “Campanha Inteligente: itens a R$ 4,90 para clientes novos”; “Campanha Inteligente: itens a R$ 15 para clientes novos”; “Campanha Inteligente: itens a R$ 29,99 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 0,90 para clientes que voltaram a pedir”; “Ci Tudo por R$29,90 reativar usuário”; “Campanha Inteligente: itens a R$ 19,99 para clientes que voltaram a pedir”; “Campanha Inteligente: itens a R$ 9,99 para clientes novos”; “Campanha Inteligente: itens a R$ 0,90” e decidir se entra.",
+        "porque": "Em 28/11/2026, a loja estava fora: 151 de 748 entradas da lista.",
+        "cuidado": "É o retrato de um dia e o peso é pequeno. Ficar de fora pode ter sido escolha sua. Há outras ofertas de 25% e 35% em que a loja participa; esta é outra.",
+        "medir": "quantas entradas dessa oferta continuam de fora"
+      },
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 3
+    },
+    {
+      "id": "c1795901710537:recuperar-clientes-perdidos",
+      "chave": "recuperar-clientes-perdidos",
+      "pergunta": 5,
+      "frente": "promocao",
+      "area": "recuperar cliente",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Primeiro corrigir o que gera atraso e chamado. Depois conferir se já existe cupom da loja para 'Clientes perdidos' e decidir entre cupom flexível ou taxa de entrega 'Recuperar clientes', em janela curta.",
+      "motivo": "Clientes em alerta foram de 373 para 405 e recuperados de 137 para 107.",
+      "dado_e_valor": [
+        {
+          "rotulo": "em alerta [anterior, atual]",
+          "valor": [
+            373,
+            405
+          ],
+          "periodo": "27/10/2026 contra 27/11/2026",
+          "campo": "periodos.30d.clientes.perfil.em_alerta"
+        },
+        {
+          "rotulo": "recuperados [anterior, atual]",
+          "valor": [
+            137,
+            107
+          ],
+          "periodo": "27/10/2026 contra 27/11/2026",
+          "campo": "periodos.30d.clientes.perfil.recuperados"
+        },
+        {
+          "rotulo": "chamados %",
+          "valor": 3.24,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.operacao.chamados_pct"
+        }
+      ],
+      "periodo": "27/10/2026 contra 27/11/2026",
+      "peca": "Processo - Cliente Novo Recorrente e Recuperado",
+      "classe_da_fonte": "oficial do iFood",
+      "o_que_a_fonte_diz": "perdido é quem não pede há mais de 30 dias; há o público 'Clientes perdidos'",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Cliente Novo Recorrente e Recuperado",
+          "classe_da_fonte": "opinião de Raphael Silva",
+          "o_que_a_fonte_diz": "só investir em recuperar depois de corrigir os erros da operação"
+        },
+        {
+          "peca": "Motor Neural - Discordancias entre Especialistas",
+          "classe_da_fonte": "opinião de João Pedro Gonçalves, Fernando Mello e Raphael Silva",
+          "o_que_a_fonte_diz": "cupom contínuo contra reter por serviço: sem desempate"
+        }
+      ],
+      "indicador": "clientes recuperados no perfil",
+      "como_calcular": "segundo número de periodos.30d.clientes.perfil.recuperados",
+      "calculo": {
+        "funcao": "perfil_atual",
+        "parametros": {
+          "periodo": "30d",
+          "grupo": "recuperados"
+        }
+      },
+      "unidade": "clientes",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 107,
+      "indicadores_de_apoio": [
+        {
+          "nome": "clientes em alerta no perfil",
+          "como_calcular": "segundo número de periodos.30d.clientes.perfil.em_alerta",
+          "calculo": {
+            "funcao": "perfil_atual",
+            "parametros": {
+              "periodo": "30d",
+              "grupo": "em_alerta"
+            }
+          },
+          "unidade": "clientes",
+          "dias_para_medir": 31,
+          "valor_de_partida": 405,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 31,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "A Campanha Inteligente já tem 0 inscrições com objetivo 'recuperar' e 5 fora."
+      ],
+      "custo_ou_limite": "Cupom e frete custam dinheiro a loja.",
+      "falta": [],
+      "texto_para_o_dono": {
+        "fazer": "Corrigir primeiro o que atrasa os pedidos. Depois decidir uma oferta curta para quem parou de pedir.",
+        "porque": "Clientes há 30 dias ou mais sem pedir: de 373 para 405. Clientes que voltaram: de 137 para 107.",
+        "cuidado": "A tela compara com um mês antes. A Campanha Inteligente já tem ofertas para trazer cliente de volta.",
+        "medir": "clientes recuperados no mês"
+      },
+      "tabelas": [
+        {
+          "titulo": "Seus clientes: antes e agora",
+          "colunas": [
+            "Clientes",
+            "Antes (27/10/2026)",
+            "Agora (27/11/2026)"
+          ],
+          "linhas": [
+            [
+              "Novos",
+              "118",
+              "83"
+            ],
+            [
+              "Frequentes",
+              "45",
+              "26"
+            ],
+            [
+              "30 dias ou mais sem pedir",
+              "373",
+              "405"
+            ],
+            [
+              "90 dias ou mais sem pedir",
+              "489",
+              "531"
+            ],
+            [
+              "Voltaram a pedir",
+              "137",
+              "107"
+            ]
+          ],
+          "nota": "A tela compara com um mês antes."
+        }
+      ],
+      "data_de_medir": "2026-12-29",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 4
+    },
+    {
+      "id": "c1795901710537:visitas-abaixo-da-concorrencia",
+      "chave": "visitas-abaixo-da-concorrencia",
+      "pergunta": 6,
+      "frente": "comparacao com benchmark",
+      "area": "funil",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Revisar nome da loja, categorias e foto de capa no aplicativo. Cupom ou frete grátis só depois, se o dono aceitar o custo.",
+      "motivo": "A loja tem menos visitas que a concorrência do painel em 7 e em 30 dias. Contradiz: em 90 dias a loja teve 7.482 e as parecidas 7.089; em agosto de 2026 a loja teve 3.335 e as parecidas 2.352; em setembro de 2026 a loja teve 3.147 e as parecidas 2.414; em outubro de 2026 a loja teve 2.587 e as parecidas 2.448.",
+      "dado_e_valor": [
+        {
+          "rotulo": "visitas da loja",
+          "valor": 424,
+          "periodo": "7 dias (21/11/2026 a 27/11/2026)",
+          "campo": "periodos.7d.cardapio.funil.sua_loja.visitas.qtd"
+        },
+        {
+          "rotulo": "visitas da loja",
+          "valor": 1758,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.cardapio.funil.sua_loja.visitas.qtd"
+        },
+        {
+          "rotulo": "visitas da concorrência",
+          "valor": 530,
+          "periodo": "7 dias (21/11/2026 a 27/11/2026)",
+          "campo": "periodos.7d.cardapio.funil.concorrencia.visitas.qtd"
+        },
+        {
+          "rotulo": "visitas da concorrência",
+          "valor": 2280,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.cardapio.funil.concorrencia.visitas.qtd"
+        }
+      ],
+      "periodo": "7 e 30 dias",
+      "peca": "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+      "classe_da_fonte": "caderno (base fraca)",
+      "o_que_a_fonte_diz": "poucas visitas: revisar nome da loja, categorias e foto de capa",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "cupom e frete grátis ajudam a trazer visita; sem número"
+        },
+        {
+          "peca": "Processo - Referencia de Comparacao",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "a concorrência do painel são lojas da mesma região, segmento e média de pedidos parecida"
+        }
+      ],
+      "indicador": "diferença de visitas contra a concorrência, 7 dias",
+      "como_calcular": "campo periodos.7d.cardapio.funil.concorrencia.visitas.diferenca_da_loja_pct",
+      "calculo": {
+        "funcao": "campo",
+        "parametros": {
+          "caminho": "periodos.7d.cardapio.funil.concorrencia.visitas.diferenca_da_loja_pct"
+        }
+      },
+      "unidade": "%",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": -20,
+      "indicadores_de_apoio": [
+        {
+          "nome": "visitas da loja em 7 dias",
+          "como_calcular": "campo periodos.7d.cardapio.funil.sua_loja.visitas.qtd",
+          "calculo": {
+            "funcao": "campo",
+            "parametros": {
+              "caminho": "periodos.7d.cardapio.funil.sua_loja.visitas.qtd"
+            }
+          },
+          "unidade": "visitas",
+          "dias_para_medir": 8,
+          "valor_de_partida": 424,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Contradiz: em 90 dias a loja teve 7.482 e as parecidas 7.089; em agosto de 2026 a loja teve 3.335 e as parecidas 2.352; em setembro de 2026 a loja teve 3.147 e as parecidas 2.414; em outubro de 2026 a loja teve 2.587 e as parecidas 2.448.",
+        "Os períodos se sobrepõem: não são provas separadas.",
+        "Visitas contra o período anterior em 30 dias: loja -32,3%, concorrência sem dado.",
+        "A concorrência do painel também muda de semana para semana."
+      ],
+      "custo_ou_limite": "Nome, categoria e capa não pedem gasto no iFood.",
+      "falta": [
+        "foto de capa e categorias da loja não são coletadas"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Revisar o nome da loja, as categorias e a foto de capa no aplicativo.",
+        "porque": "Em 30 dias a loja teve 1.758 visitas; as parecidas, 2.280. Em 7 dias, foram 424 contra 530.",
+        "cuidado": "Contradiz: em 90 dias a loja teve 7.482 e as parecidas 7.089; em agosto de 2026 a loja teve 3.335 e as parecidas 2.352; em setembro de 2026 a loja teve 3.147 e as parecidas 2.414; em outubro de 2026 a loja teve 2.587 e as parecidas 2.448. Não há prova de que nome ou foto sejam a causa.",
+        "medir": "diferença de visitas para a concorrência em 7 dias"
+      },
+      "tabelas": [
+        {
+          "titulo": "Do primeiro olhar ao pedido: sua loja e lojas parecidas",
+          "colunas": [
+            "Etapa",
+            "Sua loja, 30 dias",
+            "Parecidas, 30 dias",
+            "Sua loja, 7 dias",
+            "Parecidas, 7 dias"
+          ],
+          "linhas": [
+            [
+              "Visitaram a loja",
+              "1.758",
+              "2.280",
+              "424",
+              "530"
+            ],
+            [
+              "Abriram um prato",
+              "1.098",
+              "1.278",
+              "259",
+              "293"
+            ],
+            [
+              "Puseram na sacola",
+              "657",
+              "574",
+              "155",
+              "128"
+            ],
+            [
+              "Chegaram à última tela",
+              "646",
+              "556",
+              "153",
+              "126"
+            ],
+            [
+              "Fizeram o pedido",
+              "268",
+              "307",
+              "57",
+              "66"
+            ],
+            [
+              "De cada 100 na última tela, fecharam",
+              "41,5",
+              "55,2",
+              "37,3",
+              "52,4"
+            ]
+          ],
+          "nota": "“Parecidas” é a concorrência que o painel do iFood mostra. A última linha é conta desta análise."
+        }
+      ],
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 5
+    },
+    {
+      "id": "c1795901710537:dia-fraco-monday",
+      "chave": "dia-fraco-monday",
+      "pergunta": 6,
+      "frente": "promocao",
+      "area": "horarios",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Testar uma oferta só de segunda, em janela curta, e comparar com as outras segundas.",
+      "motivo": "Segunda é o dia com menos vendas em 30 e em 90 dias.",
+      "dado_e_valor": [
+        {
+          "rotulo": "vendas de segunda",
+          "valor": 16,
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.vendas.dias"
+        },
+        {
+          "rotulo": "vendas de segunda",
+          "valor": 57,
+          "periodo": "90 dias (30/08/2026 a 27/11/2026)",
+          "campo": "periodos.90d.vendas.dias"
+        }
+      ],
+      "periodo": "30 dias: 16; 90 dias: 57",
+      "peca": "Processo - Horarios Fracos",
+      "classe_da_fonte": "opinião de João Barcelos",
+      "o_que_a_fonte_diz": "promoção no vale, de segunda a quarta; não no pico de sexta a domingo",
+      "outras_fontes": [
+        {
+          "peca": "Template - Metrica - Benchmarks - Sazonalidade e Horarios",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "número nacional de 2025, via imprensa: sexta a domingo cerca de 37% mais pedidos"
+        },
+        {
+          "peca": "Processo - Promocoes e Cupons Entrar Medir e Sair",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "cupom em janela de 3 a 7 dias, com pedido mínimo, em hora fraca"
+        }
+      ],
+      "indicador": "vendas de segunda em 7 dias",
+      "como_calcular": "periodos.7d.vendas.dias, dia monday",
+      "calculo": {
+        "funcao": "vendas_no_dia_da_semana",
+        "parametros": {
+          "periodo": "7d",
+          "dia": "monday"
+        }
+      },
+      "unidade": "pedidos",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 0,
+      "indicadores_de_apoio": [],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "30 dias podem ter 4 ou 5 repetições de cada dia da semana; a diferença pequena pode ser só isso.",
+        "Um único dia por semana oscila muito. Olhar pelo menos algumas semanas."
+      ],
+      "custo_ou_limite": "Desconto custa dinheiro a loja.",
+      "falta": [
+        "custo do prato"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Testar uma oferta só na segunda, por poucos dias, e comparar com as semanas anteriores.",
+        "porque": "É o dia que menos vende: 16 pedidos em 30 dias e 57 em 90 dias.",
+        "cuidado": "A diferença para os outros dias pode ser pequena e um dia só oscila muito.",
+        "medir": "pedidos na segunda em 7 dias"
+      },
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 6
+    },
+    {
+      "id": "c1795901710537:revisar-item:1x pizza grande (8 fatias): 1/2 calabresa + 1/2 frango c/ requeijao",
+      "chave": "revisar-item:1x pizza grande (8 fatias): 1/2 calabresa + 1/2 frango c/ requeijao",
+      "pergunta": 8,
+      "frente": "outra",
+      "area": "cardapio",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Revisar a foto e a descrição do prato mais visto, '1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão', medidas juntas.",
+      "motivo": "É o prato mais visto e converte menos que os pratos acima: 18 contra 22 vendas por 100 visitas.",
+      "dado_e_valor": [
+        {
+          "rotulo": "visitas / vendas",
+          "valor": "324 / 57",
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.cardapio.itens"
+        },
+        {
+          "rotulo": "vendas em 7 dias",
+          "valor": 18,
+          "periodo": "7 dias (21/11/2026 a 27/11/2026)",
+          "campo": "periodos.7d.cardapio.itens"
+        }
+      ],
+      "periodo": "30 e 7 dias",
+      "peca": "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+      "classe_da_fonte": "opinião de João Barcelos",
+      "o_que_a_fonte_diz": "item com muito clique e pouca compra: ler a descrição antes de mexer",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Cardapio Topo, Isca e Ancora",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "revisar nome e descrição dos 5 mais vendidos e fotografar os 3 mais pedidos"
+        }
+      ],
+      "indicador": "vendas de '1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão' em 7 dias",
+      "como_calcular": "periodos.7d.cardapio.itens, soma de vendas do item",
+      "calculo": {
+        "funcao": "item",
+        "parametros": {
+          "periodo": "7d",
+          "nome": "1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão",
+          "medida": "vendas"
+        }
+      },
+      "unidade": "vendas",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 18,
+      "indicadores_de_apoio": [
+        {
+          "nome": "% que pediu '1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão' em 7 dias",
+          "como_calcular": "vendas / visitas do item",
+          "calculo": {
+            "funcao": "item",
+            "parametros": {
+              "periodo": "7d",
+              "nome": "1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão",
+              "medida": "pct_pediram"
+            }
+          },
+          "unidade": "%",
+          "dias_para_medir": 8,
+          "valor_de_partida": 31.6,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Quem recebe mais visitas recebe mais curiosos: converter menos pode ser normal.",
+        "O corte de 'converte pouco' é a comparação com os pratos escolhidos, desta análise."
+      ],
+      "custo_ou_limite": "Mudar foto e texto não pede gasto no iFood. Pagar fotógrafo é gasto novo.",
+      "falta": [
+        "qualidade da foto: a coleta só diz se há foto",
+        "custo do prato"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Revisar a foto e a descrição do prato mais visto, “1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão”.",
+        "porque": "Ele é o mais visto e converte menos: 18 vendas por 100 visitas em 30 dias, contra 22 nos pratos acima.",
+        "cuidado": "Prato muito visto recebe mais curiosos; converter menos pode ser normal. Foto e descrição são medidas juntas, e mexa em um prato por vez.",
+        "medir": "vendas desse prato em 7 dias"
+      },
+      "tabelas": [
+        {
+          "titulo": "“1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão”: o que existe hoje",
+          "colunas": [
+            "Parte",
+            "Hoje"
+          ],
+          "linhas": [
+            [
+              "Posição, foto e descrição",
+              "não lidas: abrir o aplicativo como cliente"
+            ]
+          ],
+          "nota": ""
+        }
+      ],
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 7
+    },
+    {
+      "id": "c1795901710537:conferir-margem-das-promocoes",
+      "chave": "conferir-margem-das-promocoes",
+      "pergunta": 11,
+      "frente": "promocao",
+      "area": "promocoes",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Conferir se o preço cobre o custo nas promoções de menor retorno de venda e decidir se ficam: Campanha Inteligente: 35% de desconto (11 pedidos, R$ 3,56); Hits com R$ 8 de desconto no jantar e entrega grátis (10 pedidos, R$ 3,74); Hits com R$ 13 de desconto e entrega grátis (27 pedidos, R$ 4,45); Hits com R$ 13 de desconto e entrega grátis (7 pedidos, R$ 4,55); CI - BS - Preco Dinamico + Entrega Grátis até R$7,99 (10 pedidos, R$ 4,65).",
+      "motivo": "São as de menor retorno entre as com 5 pedidos ou mais (corte desta análise, sem referência na base). Entre os 276 pedidos com promoção em 30 dias, 260 usaram mais de uma (94%).",
+      "dado_e_valor": [
+        {
+          "rotulo": "Campanha Inteligente: 35% de desconto",
+          "valor": "11 pedidos, retorno R$ 3,56",
+          "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.marketing.por_promocao[].combinacoes"
+        },
+        {
+          "rotulo": "Hits com R$ 8 de desconto no jantar e entrega grátis",
+          "valor": "10 pedidos, retorno R$ 3,74",
+          "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.marketing.por_promocao[].combinacoes"
+        },
+        {
+          "rotulo": "Hits com R$ 13 de desconto e entrega grátis",
+          "valor": "27 pedidos, retorno R$ 4,45",
+          "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.marketing.por_promocao[].combinacoes"
+        },
+        {
+          "rotulo": "Hits com R$ 13 de desconto e entrega grátis",
+          "valor": "7 pedidos, retorno R$ 4,55",
+          "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.marketing.por_promocao[].combinacoes"
+        },
+        {
+          "rotulo": "CI - BS - Preco Dinamico + Entrega Grátis até R$7,99",
+          "valor": "10 pedidos, retorno R$ 4,65",
+          "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.marketing.por_promocao[].combinacoes"
+        }
+      ],
+      "periodo": "30 dias (28/10/2026 a 27/11/2026)",
+      "peca": "Processo - Promocoes e Cupons Entrar Medir e Sair",
+      "classe_da_fonte": "caderno (base fraca)",
+      "o_que_a_fonte_diz": "sair se a margem apertar ou a cozinha não aguentar",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Campanha Inteligente",
+          "classe_da_fonte": "opinião de Eduardo Nanni",
+          "o_que_a_fonte_diz": "o valor da campanha é por pedido, não por produto"
+        }
+      ],
+      "indicador": "pedidos das promoções citadas em 7 dias",
+      "como_calcular": "soma de pedidos das combinações citadas em periodos.7d.marketing.por_promocao",
+      "calculo": {
+        "funcao": "pedidos_das_promocoes",
+        "parametros": {
+          "periodo": "7d",
+          "nomes": [
+            "CI - Tudo com 35% OFF - Ativos M+1 + Entrega Grátis até R$7,99",
+            "Entrega Grátis - Sempre Ativa - HITS + Hits com R$8 OFF no Jantar",
+            "Hits com R$13 OFF - Pizzas - Sempre ligado + Entrega Grátis - Sempre Ativa - HITS",
+            "Hits com R$ 13 (+R$ 2 iFood) OFF - Sempre ligado + Entrega Grátis - Sempre Ativa - HITS",
+            "CI - BS - Preco Dinamico + Entrega Grátis até R$7,99"
+          ]
+        }
+      },
+      "unidade": "pedidos",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 20,
+      "indicadores_de_apoio": [
+        {
+          "nome": "retorno de venda das promoções citadas em 7 dias",
+          "como_calcular": "vendas dividido pelo investimento da loja, menos 1, somando as citadas",
+          "calculo": {
+            "funcao": "retorno_das_promocoes",
+            "parametros": {
+              "periodo": "7d",
+              "nomes": [
+                "CI - Tudo com 35% OFF - Ativos M+1 + Entrega Grátis até R$7,99",
+                "Entrega Grátis - Sempre Ativa - HITS + Hits com R$8 OFF no Jantar",
+                "Hits com R$13 OFF - Pizzas - Sempre ligado + Entrega Grátis - Sempre Ativa - HITS",
+                "Hits com R$ 13 (+R$ 2 iFood) OFF - Sempre ligado + Entrega Grátis - Sempre Ativa - HITS",
+                "CI - BS - Preco Dinamico + Entrega Grátis até R$7,99"
+              ]
+            }
+          },
+          "unidade": "R$",
+          "dias_para_medir": 9,
+          "valor_de_partida": 4.32,
+          "fonte": "coleta"
+        },
+        {
+          "nome": "vendas da loja em 7 dias",
+          "como_calcular": "campo periodos.7d.vendas.vendas",
+          "calculo": {
+            "funcao": "campo",
+            "parametros": {
+              "caminho": "periodos.7d.vendas.vendas"
+            }
+          },
+          "unidade": "pedidos",
+          "dias_para_medir": 9,
+          "valor_de_partida": 58,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 9,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Retorno baixo em venda não quer dizer prejuizo, e retorno alto não quer dizer lucro.",
+        "Linhas com o mesmo nome são promoções separadas no portal; o indicador soma todas.",
+        "A medida de 7 dias tem poucos pedidos por linha e oscila."
+      ],
+      "custo_ou_limite": "Tirar promoção pode reduzir pedidos.",
+      "falta": [
+        "custo de cada prato"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Conferir se o preço cobre o custo nas 5 promoções que menos devolvem venda (estão na tabela abaixo).",
+        "porque": "O retorno por real investido vai de R$ 3,56 a R$ 4,65 nelas, entre as com 5 pedidos ou mais.",
+        "cuidado": "Retorno é venda, não lucro. Só o seu custo diz se dá prejuízo.",
+        "medir": "pedidos e retorno dessas promoções em 7 dias"
+      },
+      "tabelas": [
+        {
+          "titulo": "Suas promoções nos últimos 30 dias, por grupo",
+          "colunas": [
+            "Grupo",
+            "Pedidos",
+            "Valor médio do pedido",
+            "Retorno por real investido pela loja"
+          ],
+          "linhas": [
+            [
+              "Hits e entrega grátis",
+              "191",
+              "R$ 64,70",
+              "R$ 4,53"
+            ],
+            [
+              "Clube",
+              "19",
+              "R$ 56,31",
+              "R$ 3,53"
+            ],
+            [
+              "Desconto em porcentagem",
+              "14",
+              "R$ 64,33",
+              "R$ 6,16"
+            ],
+            [
+              "Outras",
+              "3",
+              "R$ 63,23",
+              "R$ 6,04"
+            ]
+          ],
+          "nota": "Retorno por real investido é a conta do portal do iFood: vendas divididas pelo investimento, menos 1 (o valor investido sai da conta). É venda, não lucro. Os grupos foram montados por nós, pelo nome de cada promoção: são frágeis. O portal aponta “Hits” como a que mais trouxe clientes novos (129 novos clientes); o período desse destaque não foi conferido contra esta tabela."
+        },
+        {
+          "titulo": "As que menos devolvem venda (5 pedidos ou mais, 30 dias)",
+          "colunas": [
+            "Promoção",
+            "Pedidos",
+            "Valor médio do pedido",
+            "Retorno por real investido pela loja"
+          ],
+          "linhas": [
+            [
+              "Campanha Inteligente: 35% de desconto",
+              "11",
+              "R$ 55,08",
+              "R$ 3,56"
+            ],
+            [
+              "Hits com R$ 8 de desconto no jantar e entrega grátis",
+              "10",
+              "R$ 37,89",
+              "R$ 3,74"
+            ],
+            [
+              "Hits com R$ 13 de desconto e entrega grátis",
+              "27",
+              "R$ 70,90",
+              "R$ 4,45"
+            ],
+            [
+              "Hits com R$ 13 de desconto e entrega grátis",
+              "7",
+              "R$ 71,61",
+              "R$ 4,55"
+            ],
+            [
+              "CI - BS - Preco Dinamico + Entrega Grátis até R$7,99",
+              "10",
+              "R$ 66,59",
+              "R$ 4,65"
+            ]
+          ],
+          "nota": "Retorno por real investido é a conta do portal do iFood: vendas divididas pelo investimento, menos 1 (o valor investido sai da conta). É venda, não lucro. Nomes iguais são promoções separadas no portal."
+        }
+      ],
+      "data_de_medir": "2026-12-07",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 8
+    },
+    {
+      "id": "c1795901710537:revisao-para-pedido",
+      "chave": "revisao-para-pedido",
+      "pergunta": 12,
+      "frente": "comparacao com benchmark",
+      "area": "funil",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Conferir no portal taxa de entrega, tempo prometido e raio, comparar com o que o cliente ve, e decidir se reduz um deles.",
+      "motivo": "De quem chega a revisão, a loja conclui menos que a concorrência em todos os períodos lidos.",
+      "dado_e_valor": [
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "37,3 x 52,4",
+          "periodo": "7 dias (21/11/2026 a 27/11/2026)",
+          "campo": "periodos.7d.cardapio.funil.*.(concluidos/revisao)"
+        },
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "41,5 x 55,2",
+          "periodo": "30 dias (29/10/2026 a 27/11/2026)",
+          "campo": "periodos.30d.cardapio.funil.*.(concluidos/revisao)"
+        },
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "39,9 x 55,8",
+          "periodo": "90 dias (30/08/2026 a 27/11/2026)",
+          "campo": "periodos.90d.cardapio.funil.*.(concluidos/revisao)"
+        },
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "35,4 x 54,9",
+          "periodo": "mês 2026-08 (01/08/2026 a 31/08/2026)",
+          "campo": "periodos.mes_2026-08.cardapio.funil.*.(concluidos/revisao)"
+        },
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "38,6 x 55,4",
+          "periodo": "mês 2026-09 (01/09/2026 a 30/09/2026)",
+          "campo": "periodos.mes_2026-09.cardapio.funil.*.(concluidos/revisao)"
+        },
+        {
+          "rotulo": "revisão ao pedido: loja x concorrência (%)",
+          "valor": "39,8 x 56,7",
+          "periodo": "mês 2026-10 (01/10/2026 a 31/10/2026)",
+          "campo": "periodos.mes_2026-10.cardapio.funil.*.(concluidos/revisao)"
+        }
+      ],
+      "periodo": "7 dias, 30 dias, 90 dias, mês 2026-08, mês 2026-09, mês 2026-10",
+      "peca": "Processo - Diagnosticar o Funil e Escolher a Alavanca",
+      "classe_da_fonte": "caderno (base fraca)",
+      "o_que_a_fonte_diz": "revisão e conclusão: frete, pedido mínimo, raio e tempo",
+      "outras_fontes": [
+        {
+          "peca": "Template - Metrica - Portal e Alavancas - Funil e Diagnostico por Etapa",
+          "classe_da_fonte": "opinião de Eduardo Nanni e de Bia Fraga",
+          "o_que_a_fonte_diz": "faixas por etapa, só para informar; não são meta"
+        },
+        {
+          "peca": "Processo - Referencia de Comparacao",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "o painel compara com lojas parecidas; usar essa comparação primeiro"
+        }
+      ],
+      "indicador": "% da revisão ao pedido concluído, 7 dias",
+      "como_calcular": "concluídos / revisão x 100",
+      "calculo": {
+        "funcao": "funil_razao",
+        "parametros": {
+          "periodo": "7d",
+          "de": "revisao",
+          "para": "concluidos"
+        }
+      },
+      "unidade": "%",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 37.3,
+      "indicadores_de_apoio": [
+        {
+          "nome": "o mesmo na concorrência, 7 dias",
+          "como_calcular": "concluídos / revisão x 100, concorrência",
+          "calculo": {
+            "funcao": "funil_razao",
+            "parametros": {
+              "periodo": "7d",
+              "de": "revisao",
+              "para": "concluidos",
+              "quem": "concorrencia"
+            }
+          },
+          "unidade": "%",
+          "dias_para_medir": 8,
+          "valor_de_partida": 52.4,
+          "fonte": "coleta"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Esta razao é conta nossa; a tela mostra cada etapa sobre as visitas.",
+        "Os períodos se sobrepõem: não são provas separadas.",
+        "Sobre as visitas, a loja conclui MAIS que a concorrência em: 7 dias, 30 dias."
+      ],
+      "custo_ou_limite": "Baixar frete ou raio mexe em dinheiro e alcance.",
+      "falta": [],
+      "texto_para_o_dono": {
+        "fazer": "Conferir taxa de entrega, tempo prometido e área de entrega, como o cliente vê, e decidir se reduz algum.",
+        "porque": "Dos clientes que chegam à última tela antes de pagar, menos fecham o pedido do que na concorrência (30 dias: 42 contra 55 de cada 100).",
+        "cuidado": "A conta é desta análise e ainda não lemos a taxa nem o tempo. Contando sobre todas as visitas, a loja vence em alguns períodos.",
+        "medir": "de cada 100 que chegam à última tela, quantos fecham"
+      },
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 9
+    }
+  ]
+}

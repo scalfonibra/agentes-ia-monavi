@@ -1,0 +1,618 @@
+{
+ "atualizado_em": "2026-11-28T18:01:31-03:00",
+ "loja": "Pizzaria Monavi",
+ "fontes": [
+  {
+   "tipo": "precificacao",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  },
+  {
+   "tipo": "custo",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  },
+  {
+   "tipo": "ficha_tecnica",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  },
+  {
+   "tipo": "investimento",
+   "arquivo": "Arquivos/gestaocerta_fichas_export (2).json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  }
+ ],
+ "itens": [
+  {
+   "nome": "Queijo Muçarela 90g",
+   "preco_venda": null,
+   "custo": 3.42,
+   "ficha_tecnica": "Queijo: 90.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Queijo Muçarela 180g",
+   "preco_venda": null,
+   "custo": 6.84,
+   "ficha_tecnica": "Queijo: 180.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Calabresa (G)",
+   "preco_venda": 40.0,
+   "custo": 16.67,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Calabresa (P)",
+   "preco_venda": null,
+   "custo": 9.66,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango c/ Requeijão (Comum) (G)",
+   "preco_venda": 43.0,
+   "custo": 18.39,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Requeijão - Amido: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango c/ Requeijão (Comum) (P)",
+   "preco_venda": null,
+   "custo": 10.56,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Requeijão - Amido: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango c/ Requeijão (Premium) (G)",
+   "preco_venda": 52.0,
+   "custo": 22.67,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Requeijão - Premium: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango c/ Requeijão (Premium) (P)",
+   "preco_venda": null,
+   "custo": 12.71,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Requeijão - Premium: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Milho Verde (G)",
+   "preco_venda": 40.0,
+   "custo": 17.57,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Milho Verde: 340.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Milho Verde (P)",
+   "preco_venda": null,
+   "custo": 10.11,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Milho Verde: 170.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Mista (G)",
+   "preco_venda": 40.0,
+   "custo": 16.78,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Presunto: 200.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Mista (P)",
+   "preco_venda": null,
+   "custo": 9.71,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Presunto: 100.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Portuguesa (G)",
+   "preco_venda": 40.0,
+   "custo": 18.87,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Presunto: 200.0 g; Tomate: 70.0 g; Cebola: 60.0 g; Ovos: 2.0 un; Pimentão: 15.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Portuguesa (P)",
+   "preco_venda": null,
+   "custo": 10.76,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Presunto: 100.0 g; Tomate: 35.0 g; Cebola: 30.0 g; Ovos: 1.0 un; Pimentão: 7.5 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Muçarela (G)",
+   "preco_venda": 42.0,
+   "custo": 19.03,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 360.0 g; Tomate: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Muçarela (P)",
+   "preco_venda": null,
+   "custo": 10.84,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 180.0 g; Tomate: 30.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Margherita (G)",
+   "preco_venda": 42.0,
+   "custo": 19.91,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 360.0 g; Tomate: 80.0 g; Manjericão: 10.0 g; Orégano: 1.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Margherita (P)",
+   "preco_venda": null,
+   "custo": 11.05,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 180.0 g; Tomate: 40.0 g; Manjericão: 5.0 g; Orégano: 1.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Catupirela (G)",
+   "preco_venda": 42.0,
+   "custo": 17.57,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Requeijão - Amido: 180.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Catupirela (P)",
+   "preco_venda": null,
+   "custo": 9.92,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Requeijão - Amido: 90.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Catupirela (Premium) (G)",
+   "preco_venda": 52.0,
+   "custo": 21.85,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Requeijão - Premium: 180.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Catupirela (Premium) (P)",
+   "preco_venda": null,
+   "custo": 12.07,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Requeijão - Premium: 90.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Baiana (G)",
+   "preco_venda": 40.0,
+   "custo": 16.08,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Pimenta Calabresa: 1.0 g; Orégano: 1.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Baiana (P)",
+   "preco_venda": null,
+   "custo": 9.13,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Pimenta Calabresa: 0.5 g; Orégano: 1.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "A Moda da Casa (G)",
+   "preco_venda": 50.0,
+   "custo": 21.87,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Cheddar (premium): 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "A Moda da Casa (P)",
+   "preco_venda": null,
+   "custo": 12.3,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Cheddar (premium): 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango (G)",
+   "preco_venda": 42.0,
+   "custo": 17.03,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango (P)",
+   "preco_venda": null,
+   "custo": 9.84,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango Acebolado (G)",
+   "preco_venda": 42.0,
+   "custo": 18.16,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Cebola: 120.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango Acebolado (P)",
+   "preco_venda": null,
+   "custo": 10.4,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Cheddar (G)",
+   "preco_venda": 50.0,
+   "custo": 21.77,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 90.0 g; Queijo: 180.0 g; Frango: 180.0 g; Cheddar (premium): 150.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Cheddar (P)",
+   "preco_venda": null,
+   "custo": 12.29,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Cheddar (premium): 75.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Milho Verde (G)",
+   "preco_venda": 44.0,
+   "custo": 19.4,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Milho Verde: 170.0 g; Orégano: 1.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Milho Verde (P)",
+   "preco_venda": null,
+   "custo": 10.79,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Milho Verde: 85.0 g; Orégano: 1.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "2 Queijos (Mussarela e Catupiry) (G)",
+   "preco_venda": 50.0,
+   "custo": 24.44,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 360.0 g; Requeijão - Premium: 180.0 g; Orégano: 2.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "2 Queijos (Mussarela e Catupiry) (P)",
+   "preco_venda": null,
+   "custo": 13.61,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 180.0 g; Requeijão - Premium: 90.0 g; Orégano: 2.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Cream Cheese (G)",
+   "preco_venda": 52.0,
+   "custo": 23.29,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Cream Cheese: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Cream Cheese (P)",
+   "preco_venda": null,
+   "custo": 13.01,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Cream Cheese: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Atum (G)",
+   "preco_venda": 54.0,
+   "custo": 25.19,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Atum Ralado em Óleo: 240.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Atum (P)",
+   "preco_venda": null,
+   "custo": 13.92,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Atum Ralado em Óleo: 120.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Carne de Sol (G)",
+   "preco_venda": 54.0,
+   "custo": 27.78,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Carne de Sol: 180.0 g; Queijo Coalho: 100.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Carne de Sol (P)",
+   "preco_venda": null,
+   "custo": 15.21,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Carne de Sol: 90.0 g; Queijo Coalho: 50.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Lombo C/ Catupiry (Premium) (G)",
+   "preco_venda": 56.0,
+   "custo": 26.93,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Lombo: 180.0 g; Requeijão - Premium: 180.0 g; Cebola: 60.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Lombo C/ Catupiry (Premium) (P)",
+   "preco_venda": null,
+   "custo": 14.84,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Lombo: 90.0 g; Requeijão - Premium: 90.0 g; Cebola: 30.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Bacon (G)",
+   "preco_venda": 56.0,
+   "custo": 29.47,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Frango: 180.0 g; Bacon: 90.0 g; Cream Cheese: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango C/ Bacon (P)",
+   "preco_venda": null,
+   "custo": 16.1,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Frango: 90.0 g; Bacon: 45.0 g; Cream Cheese: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Carne de Sol C/Cream Cheese (G)",
+   "preco_venda": 68.0,
+   "custo": 34.05,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Carne de Sol: 180.0 g; Queijo Coalho: 100.0 g; Cebola: 60.0 g; Cream Cheese: 180.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Carne de Sol C/Cream Cheese (P)",
+   "preco_venda": null,
+   "custo": 18.39,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Carne de Sol: 90.0 g; Queijo Coalho: 50.0 g; Cebola: 30.0 g; Cream Cheese: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Brigadeiro (G)",
+   "preco_venda": 52.0,
+   "custo": 19.9,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Queijo: 15.0 g; Chocolate - Harold: 300.0 g; Granulado: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Brigadeiro (P)",
+   "preco_venda": null,
+   "custo": 10.93,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Queijo: 7.5 g; Chocolate - Harold: 150.0 g; Granulado: 15.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Doce de Leite com Paçoca (G)",
+   "preco_venda": 42.0,
+   "custo": 14.8,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Queijo: 15.0 g; Doce de Leite: 300.0 g; Paçoca: 5.0 un; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Doce de Leite com Paçoca (P)",
+   "preco_venda": null,
+   "custo": 8.38,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Queijo: 7.5 g; Doce de Leite: 150.0 g; Paçoca: 2.5 un; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Ouro Branco (G)",
+   "preco_venda": 52.0,
+   "custo": 29.33,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Queijo: 15.0 g; Chocolate - Harold: 300.0 g; Ouro Branco: 6.0 un; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Ouro Branco (P)",
+   "preco_venda": null,
+   "custo": 15.64,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Queijo: 7.5 g; Chocolate - Harold: 150.0 g; Ouro Branco: 3.0 un; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Frango c/ catupiry & Calabresa (P)",
+   "preco_venda": 41.0,
+   "custo": 10.13,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 50.0 g; Cebola: 20.0 g; Frango: 45.0 g; Requeijão - Amido: 45.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 15.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 2.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Borda de Cheddar",
+   "preco_venda": 15.0,
+   "custo": 5.67,
+   "ficha_tecnica": "Cheddar (premium): 180.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Borda de Requeijão (Comum)",
+   "preco_venda": 5.0,
+   "custo": 1.27,
+   "ficha_tecnica": "Requeijão - Amido: 180.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Borda de Requeijão (Premium)",
+   "preco_venda": 15.0,
+   "custo": 5.56,
+   "ficha_tecnica": "Requeijão - Premium: 180.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Borda de Cream Cheese",
+   "preco_venda": 15.0,
+   "custo": 6.18,
+   "ficha_tecnica": "Cream Cheese: 180.0 g",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Costela Defumada c/ Barbecue (G)",
+   "preco_venda": 54.0,
+   "custo": 26.01,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Costela Bovina: 180.0 g; Cebola: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Barbecue: 100.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Costela Defumada c/ Barbecue (P)",
+   "preco_venda": null,
+   "custo": 14.33,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Costela Bovina: 90.0 g; Cebola: 45.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Barbecue: 50.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Calabresa com Barbecue",
+   "preco_venda": 40.0,
+   "custo": 17.64,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 200.0 g; Orégano: 1.0 g; Barbecue: 100.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Calabresa com Barbecue (P)",
+   "preco_venda": null,
+   "custo": 10.14,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 100.0 g; Orégano: 1.0 g; Barbecue: 50.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (P): 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Molhos de Acompanhamento",
+   "preco_venda": 2.0,
+   "custo": 0.56,
+   "ficha_tecnica": "Maionese de Cenoura: 40.0 g; Catchup: 20.0 g; Saquinho de Flau: 3.0 un; Saquinho de 300ml: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Dois Amores (G)",
+   "preco_venda": null,
+   "custo": 24.92,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Queijo: 15.0 g; Chocolate - Harold: 250.0 g; Chocolate - Leitinho: 180.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Dois Amores (P)",
+   "preco_venda": null,
+   "custo": 13.44,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Queijo: 7.5 g; Chocolate - Harold: 125.0 g; Chocolate - Leitinho: 90.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Ninho com Avelã (G)",
+   "preco_venda": null,
+   "custo": 25.49,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Queijo: 30.0 g; Chocolate - Harold: 250.0 g; Chocolate - Leitinho: 180.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Ninho com Avelã (P)",
+   "preco_venda": null,
+   "custo": 13.72,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Queijo: 15.0 g; Chocolate - Harold: 125.0 g; Chocolate - Leitinho: 90.0 g; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Combo - Pizza (P) Frango com Catupiry & Calabresa + Refri de 1L",
+   "preco_venda": null,
+   "custo": 16.52,
+   "ficha_tecnica": "Massa de Pizza: 260.0 g; Molho de Tomate - Bonare: 60.0 g; Queijo: 90.0 g; Calabresa: 50.0 g; Cebola: 30.0 g; Frango: 45.0 g; Requeijão - Amido: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Guaraná 1L: 1.0 un; Caixa (P): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Combo - Pizza (G) Frango com Catupiry & Calabresa",
+   "preco_venda": null,
+   "custo": 17.48,
+   "ficha_tecnica": "Massa de Pizza: 420.0 g; Molho de Tomate - Bonare: 100.0 g; Queijo: 180.0 g; Calabresa: 100.0 g; Cebola: 30.0 g; Frango: 90.0 g; Requeijão - Amido: 90.0 g; Orégano: 1.0 g; Maionese de Cenoura: 30.0 g; Catchup: 30.0 g; Caixa (G): 1.0 un; Papel Acoplado: 1.0 un; Saquinho de Flau: 2.0 un; Saquinho de 300ml: 1.0 un; Mesinhas: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Coca-Cola Lata",
+   "preco_venda": 7.0,
+   "custo": 4.0,
+   "ficha_tecnica": "Coca-Cola Lata 395ml: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Guaraná Lata",
+   "preco_venda": 7.0,
+   "custo": 4.0,
+   "ficha_tecnica": "Guaraná Lata 350: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Guaraná Antarctica 2L",
+   "preco_venda": 14.0,
+   "custo": 12.0,
+   "ficha_tecnica": "Guaraná Antarctica 2L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Coca-Cola 2L",
+   "preco_venda": 14.0,
+   "custo": 12.0,
+   "ficha_tecnica": "Coca-Cola 2L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Guaraná Kuat 2L",
+   "preco_venda": 14.0,
+   "custo": 9.0,
+   "ficha_tecnica": "Guaraná Kuat 2L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Coca-Cola sem Açúcar",
+   "preco_venda": 12.0,
+   "custo": 9.0,
+   "ficha_tecnica": "Coca-Cola sem Açúcar 1L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Coca-Cola 1L",
+   "preco_venda": 12.0,
+   "custo": 7.0,
+   "ficha_tecnica": "Coca-Cola 1L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  },
+  {
+   "nome": "Guaraná Antarctica 1L",
+   "preco_venda": 9.0,
+   "custo": 6.0,
+   "ficha_tecnica": "Guaraná 1L: 1.0 un",
+   "fonte": "Gestao Certa (fichas)"
+  }
+ ],
+ "investimentos": [],
+ "faltando": [
+  "preço de venda de: Queijo Muçarela 90g",
+  "preço de venda de: Queijo Muçarela 180g",
+  "preço de venda de: Calabresa (P)",
+  "preço de venda de: Frango c/ Requeijão (Comum) (P)",
+  "preço de venda de: Frango c/ Requeijão (Premium) (P)",
+  "preço de venda de: Milho Verde (P)",
+  "preço de venda de: Mista (P)",
+  "preço de venda de: Portuguesa (P)",
+  "preço de venda de: Muçarela (P)",
+  "preço de venda de: Margherita (P)",
+  "preço de venda de: Catupirela (P)",
+  "preço de venda de: Catupirela (Premium) (P)",
+  "preço de venda de: Baiana (P)",
+  "preço de venda de: A Moda da Casa (P)",
+  "preço de venda de: Frango (P)",
+  "preço de venda de: Frango Acebolado (P)",
+  "preço de venda de: Frango C/ Cheddar (P)",
+  "preço de venda de: Frango C/ Milho Verde (P)",
+  "preço de venda de: 2 Queijos (Mussarela e Catupiry) (P)",
+  "preço de venda de: Frango C/ Cream Cheese (P)",
+  "preço de venda de: Atum (P)",
+  "preço de venda de: Carne de Sol (P)",
+  "preço de venda de: Lombo C/ Catupiry (Premium) (P)",
+  "preço de venda de: Frango C/ Bacon (P)",
+  "preço de venda de: Carne de Sol C/Cream Cheese (P)",
+  "preço de venda de: Brigadeiro (P)",
+  "preço de venda de: Doce de Leite com Paçoca (P)",
+  "preço de venda de: Ouro Branco (P)",
+  "preço de venda de: Costela Defumada c/ Barbecue (P)",
+  "preço de venda de: Calabresa com Barbecue (P)",
+  "preço de venda de: Dois Amores (G)",
+  "preço de venda de: Dois Amores (P)",
+  "preço de venda de: Ninho com Avelã (G)",
+  "preço de venda de: Ninho com Avelã (P)",
+  "preço de venda de: Combo - Pizza (P) Frango com Catupiry & Calabresa + Refri de 1L",
+  "preço de venda de: Combo - Pizza (G) Frango com Catupiry & Calabresa",
+  "nenhum investimento documentado"
+ ]
+}

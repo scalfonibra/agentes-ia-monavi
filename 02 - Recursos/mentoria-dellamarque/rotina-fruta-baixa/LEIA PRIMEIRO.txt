@@ -1,0 +1,119 @@
+ROTINA DE FRUTA BAIXA - LEIA PRIMEIRO
+
+São cinco habilidades ("skills") para o seu agente de inteligência artificial.
+
+COMO USAR (para você, dono do restaurante)
+Não precisa abrir o arquivo. Mande este zip para o seu agente e escreva: "instala".
+
+
+PARA O AGENTE QUE RECEBEU ESTE ZIP
+
+Quando o dono pedir para instalar, faça nesta ordem.
+
+1. Descompacte o zip numa pasta nova e separada.
+2. Use como pasta de trabalho a pasta em que o dono quer guardar a rotina.
+   Se ele não disse, use a pasta atual e diga qual é.
+3. Instale as cinco habilidades (as cinco pastas dentro de "skills"):
+   - No Claude Code: copie para ".claude/skills/" dentro da pasta de trabalho.
+   - Em outro agente: use a pasta de habilidades dele. Se não houver, deixe em
+     "skills/" na pasta de trabalho.
+4. Se já existir uma habilidade com o mesmo nome, avise e peça o sim antes de
+   substituir. Nunca apague nem substitua a pasta "Recursos": são os dados do dono.
+5. Confira que o Python 3 funciona ("python3 --version" ou "python --version").
+   Se faltar, avise. Instalar precisa do sim do dono.
+6. Logo em seguida, comece a ativação: leia o SKILL.md da pasta "ativar-rotina"
+   e siga o passo a passo, sem esperar outro pedido. Avise que dá para pular.
+   Não é preciso reiniciar para isso: leia o arquivo direto.
+7. Não abra o iFood nem rode outra habilidade sem o dono pedir.
+8. Para usar uma habilidade depois, leia o SKILL.md dela. No Claude Code, ela
+   pode aparecer sozinha só depois de abrir uma conversa nova na mesma pasta.
+
+
+O QUE VOCÊ PRECISA
+- Um computador com Python 3.
+- Um agente que trabalhe com arquivos do seu computador.
+- Para o estudo da região e a coleta: o agente precisa controlar o Chrome.
+  No Claude Code, isso é a extensão "Claude in Chrome".
+  O agente também precisa conseguir enviar um arquivo para a página.
+
+PRIMEIRO: ATIVAR A ROTINA (extra, pode pular)
+Peça: "ativar a rotina".
+O agente pergunta, uma coisa por vez, se você tem preços, custos, ficha técnica
+e investimento. Pode arrastar um arquivo, mandar planilha, exportar de um
+aplicativo ou digitar. "Não tenho" vale. Ele não pede senha e não calcula lucro.
+
+A ORDEM NA PRIMEIRA SEMANA
+1. coletar-dados-ifood ......... "coleta meus dados do iFood"
+   Lê o Portal do Parceiro. Leva de 35 a 60 minutos. Ela vem primeiro.
+2. estudar-regiao-ifood ........ "estuda minha região"
+   Olha os concorrentes no iFood de cliente.
+   Antes: entre na sua conta de cliente e salve nela o endereço da loja.
+3. analisar-dados-ifood ........ "analisa meus dados do iFood"
+   Mostra as ações. Você responde "fiz", "não fiz" ou "vou fazer".
+4. acompanhar-acoes-ifood ...... "mede o resultado"
+   Compara antes e depois. Precisa de uma coleta feita depois da ação.
+
+NAS SEMANAS SEGUINTES
+Estudo da região, coleta, análise e acompanhamento.
+Se o nome da loja no aplicativo for diferente do nome no portal, o agente deve
+perguntar se é a mesma loja. Responda, para não criar duas pastas.
+
+SE A COLETA TERMINAR COM FALTAS
+A análise diz o que faltou. Você escolhe: completar a coleta ou analisar assim mesmo.
+
+SE O AGENTE NÃO CONSEGUIR ENVIAR O ARQUIVO À PÁGINA
+Para ler o portal, o agente precisa enviar o arquivo "leitor-ifood.js" para a página.
+Se ele não conseguir, a coleta para ali. Não há outro caminho. Não peça para ele
+redigitar o arquivo. Avise quem lhe entregou o pacote.
+
+O LOGIN É SEU
+- Só você digita senha, código ou verificação. Nunca passe a senha ao agente.
+- A coleta e o estudo só leem. O estudo pode trocar o endereço do iFood de
+  cliente por outro já salvo, e tenta voltar o anterior no fim.
+- Quem muda qualquer coisa na loja é você.
+
+O QUE A COLETA E O ESTUDO LEEM NO SEU COMPUTADOR
+- No Claude Code, o programa que grava os dados abre os registros de conversa do
+  Claude Code guardados no seu computador (pasta ".claude/projects", no seu usuário).
+- Ele abre os registros mexidos nas últimas 6 horas, de TODAS as suas conversas e
+  projetos no Claude Code, não só os desta rotina.
+- Para quê: achar, dentro deles, o texto que o leitor tirou da tela do iFood.
+- O que ele guarda: só os blocos com o código desta coleta ou deste estudo, no
+  arquivo da sua loja. Ele não copia o resto das conversas.
+- Esse programa não envia nada pela internet.
+- Em outro agente, o texto da tela é salvo num arquivo, e o programa lê esse arquivo.
+
+ONDE FICAM SEUS DADOS
+- No seu computador, dentro da sua pasta de trabalho:
+  Recursos/Rotinas/Rotina de Fruta Baixa/NOME DA LOJA - CIDADE
+- Nenhuma habilidade manda esses arquivos para nós.
+- O que o agente lê passa pelo serviço de inteligência artificial que você usa.
+
+O QUE AINDA NÃO ESTÁ PROVADO
+Coleta
+- O teste completo no iFood foi em uma loja só, e terminou com faltas.
+  Alguns passos desse teste foram feitos fora do texto da habilidade.
+- Os últimos consertos foram vistos na tela só em parte.
+- A troca de loja sozinha foi provada na tela, numa conta.
+- No Hits, o item com um preço só (sem "de" e "por") não é lido. Deve sair um aviso.
+- Parte dos dados pode não sair. O programa registra o que faltou.
+Estudo da região
+- A troca e a volta do endereço não foram provadas na tela.
+  Confira o endereço no iFood depois de cada estudo.
+- A parada por verificação contra robô não foi provada.
+Análise
+- Foi testada com o histórico de uma loja só. Outra loja pode sair com "sem dado".
+- Ela cruza os seus pratos com os dados que você entregar. Esse cruzamento não foi
+  testado com aluno. Confira a lista de pratos que o agente mostrar.
+Acompanhamento e ativação
+- O acompanhamento não foi testado com duas coletas reais separadas por semanas.
+- A regra de "manter, ampliar ou trocar" ainda pode mudar. Ela só vale com o seu sim.
+- A ativação foi testada só com uma planilha inventada, sem agente nem dono de verdade.
+  Planilha .xlsx com data ou fórmula pode sair estranha. Confira os números.
+Geral
+- Nenhum aluno instalou este pacote sozinho ainda.
+- Não testamos em Windows nem em Mac. Se "python3" não existir, use "python".
+- Não testamos em outro agente além do Claude Code.
+
+A rotina não calcula margem nem lucro. Se você entregar o custo, ela pode mostrar.
+O iFood muda as telas com frequência. Se algo falhar, não force: avise quem lhe entregou o pacote.

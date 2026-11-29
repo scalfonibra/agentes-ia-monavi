@@ -1,0 +1,551 @@
+{
+  "itens": [
+    {
+      "nome": "Queijo Muçarela 90g",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Queijo Muçarela 180g",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Calabresa (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Calabresa (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango c/ Requeijão (Comum) (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango c/ Requeijão (Comum) (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango c/ Requeijão (Premium) (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango c/ Requeijão (Premium) (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Milho Verde (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Milho Verde (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Mista (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Mista (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Portuguesa (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Portuguesa (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Muçarela (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Muçarela (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Margherita (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Margherita (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Catupirela (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Catupirela (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Catupirela (Premium) (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Catupirela (Premium) (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Baiana (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Baiana (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "A Moda da Casa (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "A Moda da Casa (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango Acebolado (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango Acebolado (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Cheddar (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Cheddar (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Milho Verde (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Milho Verde (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "2 Queijos (Mussarela e Catupiry) (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "2 Queijos (Mussarela e Catupiry) (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Cream Cheese (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Cream Cheese (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Atum (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Atum (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Carne de Sol (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Carne de Sol (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Lombo C/ Catupiry (Premium) (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Lombo C/ Catupiry (Premium) (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Bacon (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango C/ Bacon (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Carne de Sol C/Cream Cheese (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Carne de Sol C/Cream Cheese (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Brigadeiro (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Brigadeiro (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Doce de Leite com Paçoca (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Doce de Leite com Paçoca (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Ouro Branco (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Ouro Branco (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Frango c/ catupiry & Calabresa (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Borda de Cheddar",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Borda de Requeijão (Comum)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Borda de Requeijão (Premium)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Borda de Cream Cheese",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Costela Defumada c/ Barbecue (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Costela Defumada c/ Barbecue (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Calabresa com Barbecue",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Calabresa com Barbecue (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Molhos de Acompanhamento",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Dois Amores (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Dois Amores (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Ninho com Avelã (G)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Ninho com Avelã (P)",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Combo - Pizza (P) Frango com Catupiry & Calabresa + Refri de 1L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Combo - Pizza (G) Frango com Catupiry & Calabresa",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Coca-Cola Lata",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Guaraná Lata",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Guaraná Antarctica 2L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Coca-Cola 2L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Guaraná Kuat 2L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Coca-Cola sem Açúcar",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Coca-Cola 1L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    },
+    {
+      "nome": "Guaraná Antarctica 1L",
+      "preco_venda": null,
+      "custo": null,
+      "ficha_tecnica": null,
+      "fonte": "Gestao Certa (fichas)"
+    }
+  ],
+  "investimentos": []
+}

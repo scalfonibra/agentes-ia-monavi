@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-28T15:48:32-03:00",
+  "atualizado_em": "2026-11-29T03:00:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Etapa 6 (G06) concluida: Inicio 80/20, Raio-X, KDS somente Cozinha, iFood Etapa 2, agrupamento direcional 30/500m, separacao Entregas x Equipe, isolamento Empresas validado e deploy v2.37 (ff62055) publicado na VPS (app.gestaocerta.io HTTP 200).",
-    "proximo_passo": "Iniciar Fase 3 - Etapa 7 (G07: Acervo da mentoria Dellamarque e automacoes inteligentes) mediante autorizacao do Leonardo.",
+    "ultima_acao": "Etapa 8 (G08) publicada na VPS em v2.40 (c93d934): parser real Pluxee XLSX (quadro resumo), upload Tuna Pagamentos, preservacao de casos isolados Rede como sem_pedido e correcao de CANCELAMENTO PARCIAL do iFood. Etapa 7 (G07): 7.1, 7.2, 7.3 (58/60) e 7.5 (9 acoes) concluidas.",
+    "proximo_passo": "Concluir Etapa 7 (7.4 estudo da regiao liberado a partir das 03:20 + 7.6 acompanhamento) e itens complementares da Etapa 8 se priorizados pelo Leonardo.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",

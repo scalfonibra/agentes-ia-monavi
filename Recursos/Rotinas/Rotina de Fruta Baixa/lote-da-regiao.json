@@ -1,0 +1,16 @@
+{
+ "codigo": "LOTE-20261129-023259",
+ "teto": 80,
+ "parado": "",
+ "original": null,
+ "trocado_em": null,
+ "fila": [
+  {
+   "pasta": "Pizzaria Monavi - Maceio",
+   "situacao": "em andamento",
+   "motivo": "",
+   "leitura": "LOTE-20261129-023259-L1-1"
+  }
+ ],
+ "leituras": 1
+}

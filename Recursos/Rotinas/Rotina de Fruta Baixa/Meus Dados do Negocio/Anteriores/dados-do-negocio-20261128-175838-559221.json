@@ -1,0 +1,31 @@
+{
+ "atualizado_em": "2026-11-28T17:58:38-03:00",
+ "loja": "Pizzaria Monavi",
+ "fontes": [
+  {
+   "tipo": "precificacao",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  },
+  {
+   "tipo": "custo",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  },
+  {
+   "tipo": "ficha_tecnica",
+   "arquivo": "Arquivos/gestaocerta_fichas_export.json",
+   "como_chegou": "exportado de aplicativo",
+   "data": "2026-11-28"
+  }
+ ],
+ "itens": [],
+ "investimentos": [],
+ "faltando": [
+  "investimento: sem resposta",
+  "nenhum produto documentado",
+  "nenhum investimento documentado"
+ ]
+}
