@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29T03:00:00-03:00",
+  "atualizado_em": "2026-11-29T03:31:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Etapa 8 (G08) publicada na VPS em v2.40 (c93d934): parser real Pluxee XLSX (quadro resumo), upload Tuna Pagamentos, preservacao de casos isolados Rede como sem_pedido e correcao de CANCELAMENTO PARCIAL do iFood. Etapa 7 (G07): 7.1, 7.2, 7.3 (58/60) e 7.5 (9 acoes) concluidas.",
-    "proximo_passo": "Concluir Etapa 7 (7.4 estudo da regiao liberado a partir das 03:20 + 7.6 acompanhamento) e itens complementares da Etapa 8 se priorizados pelo Leonardo.",
+    "ultima_acao": "Leonardo definiu que o Item 8 sera refeito depois (precisa baixar automaticamente os relatorios de Tuna, 99Food, Rede, iFood e Pluxee e cruzar pedido a pedido para fechar caixa). Retomando Etapa 7 (7.4 estudo da regiao e 7.6 acompanhamento).",
+    "proximo_passo": "Executar Etapa 7.4 (Estudo da regiao iFood - LOTE-20261129-023259) e Etapa 7.6 (Acompanhamento das 9 acoes).",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
