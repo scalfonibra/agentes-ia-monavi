@@ -1,16 +1,15 @@
 {
- "codigo": "LOTE-20261129-033316",
+ "codigo": "LOTE-20261129-100933",
  "teto": 80,
- "parado": "trava de 1 hora contra robo ainda ativa",
+ "parado": "verificacao contra robo",
  "original": null,
  "trocado_em": null,
  "fila": [
   {
    "pasta": "Pizzaria Monavi - Maceio",
-   "situacao": "com problema",
-   "motivo": "houve verificacao contra robo ha menos de uma hora",
-   "leitura": "LOTE-20261129-033316-L1-1",
-   "fim": 1795934025.5872078
+   "situacao": "interrompida",
+   "motivo": "verificacao contra robo",
+   "leitura": "LOTE-20261129-100933-L1-1"
   }
  ],
  "leituras": 1
