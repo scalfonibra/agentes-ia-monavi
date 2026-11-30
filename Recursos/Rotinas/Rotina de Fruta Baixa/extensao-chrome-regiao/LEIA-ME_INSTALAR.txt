@@ -1,0 +1,16 @@
+EXTENSAO FRUTA BAIXA — GESTAO CERTA (CHROME / BRAVE)
+=====================================================
+
+Como instalar em 3 passos (uma unica vez):
+
+1. Extraia este arquivo .zip para uma pasta fixa no seu computador (ex.: C:\Monavi\extensao_fruta_baixa).
+2. No Google Chrome ou Brave, abra:
+   - Chrome: chrome://extensions
+   - Brave:  brave://extensions
+   Ative "Modo do desenvolvedor" (canto superior direito).
+3. Clique em "Carregar sem compactacao" ("Load unpacked") e selecione a pasta extraida (onde esta manifest.json).
+
+Como usar no dia a dia:
+1. Abra quantas abas de pizzarias e buscas no iFood quiser (20, 30 abas...).
+2. Clique no icone "FB" da extensao -> clique no botao unico "Coletar abas iFood e Enviar".
+3. A extensao le todas as lojas, envia direto para o Gestao Certa, fecha as abas e abre a aba Fruta Baixa com o comparativo pronto!

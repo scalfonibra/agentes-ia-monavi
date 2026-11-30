@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-29T11:18:00-03:00",
+  "atualizado_em": "2026-11-30T13:20:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Trabalho pontual 'Correcao Isolamento Cadastro Entregadores' concluido localmente e aprovado por auditoria independente (VEREDITO: APROVADO): diagnostico Tales x Igor fechado, commit 625ee89 (v2.42, ja incorporado em origin/main via 45143b1) + commit b7e4a25 (v2.42.1, local), suite 11/11 cenarios + copia isolada do backup real 2026-11-29_061501 aprovadas. Etapa 7 (7.1, 7.2, 7.3 e 7.5 concluidas; 7.4 aguardando pos-trava e 7.6 pendente) e Etapa 8 preservadas.",
-    "proximo_passo": "Aguardar confirmacao explicita do Leonardo para publicar b7e4a25 (v2.42.1) na VPS via deploy_gestaocerta_vps.ps1 e rodar reparar_dados_tales_igor.py --aplicar; depois retomar Etapa 7 (7.4/7.6) e Etapa 8.",
+    "ultima_acao": "Sessao fechada em 2026-11-30: v2.44.1 (cf14582) pronta local, nao publicada. ERP tem alteracoes de dinheiro (entrega_sem_finalizar) em cw_service.py/despacho_service.py sem commit. Pedido novo Recriar entrega ainda nao implementado.",
+    "proximo_passo": "Leonardo decide: revisar/commitar regra do dinheiro; autorizar deploy da v2.44.1 na VPS (fora de 18h-01h); mandar implementar Recriar entrega no mapa de Entregas. Depois push origin/main e Etapas 7.4/7.6 e 8.6.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -26,7 +26,8 @@
       "G04 fechado: correcoes aplicadas na VPS em 2026-11-28 fora do horario das 18h com aprovacao do Leonardo e conferencia independente aprovada",
       "Modelo do thread configurado para gemini-4-argon (thought_level: medium) na conta grupoalagoas",
       "G03 fechado: repositorio GitHub privado scalfonibra/monavi-app-web sincronizado na v2.36 (0b191f0), ERP testado local e deploy seguro Local -> VPS validado e aprovado por auditor independente",
-      "G01 fechado: 12/12 pastas do OpenBot triadas, ativos uteis migrados, backup compacto salvo em 06 - Arquivados/openbot-legado-2026-11-28.tar.gz e openbot.service desabilitado na VPS com 0 processos"
+      "G01 fechado: 12/12 pastas do OpenBot triadas, ativos uteis migrados, backup compacto salvo em 06 - Arquivados/openbot-legado-2026-11-28.tar.gz e openbot.service desabilitado na VPS com 0 processos",
+      "2026-11-29: Leonardo aprovou publicar v2.44.1 (correcao iFood no app do entregador) na manha seguinte, sem alterar a producao durante o expediente"
     ],
     "fontes_carregadas_em": "2026-11-29T10:28:06-03:00"
   },
