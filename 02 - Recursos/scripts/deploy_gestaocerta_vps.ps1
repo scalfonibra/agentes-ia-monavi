@@ -89,6 +89,25 @@ if ($httpPublic -ne "200") {
 }
 Write-Host "URL publica https://app.gestaocerta.io/ -> HTTP $httpPublic OK" -ForegroundColor Green
 
+# Atualiza a copia descompactada que o Brave da loja ja utiliza.
+$chatInstalado = Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Downloads/Extensao_Chat_Monavi'
+$chatFonte = Join-Path $SourceDir 'extensao_chat'
+$manifestLocal = Join-Path $chatInstalado 'manifest.json'
+if (Test-Path -LiteralPath $manifestLocal -PathType Leaf) {
+    $nomeLocal = (Get-Content -Raw -Encoding UTF8 -LiteralPath $manifestLocal | ConvertFrom-Json).name
+    $nomeFonte = (Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $chatFonte 'manifest.json') | ConvertFrom-Json).name
+    if ($nomeLocal -eq $nomeFonte) {
+        foreach ($arquivo in (Get-ChildItem -LiteralPath $chatFonte -File | Sort-Object { $_.Name -eq 'manifest.json' })) {
+            $destino = Join-Path $chatInstalado $arquivo.Name
+            Copy-Item -LiteralPath $arquivo.FullName -Destination $destino -Force
+            if ((Get-FileHash -LiteralPath $destino).Hash -ne (Get-FileHash -LiteralPath $arquivo.FullName).Hash) {
+                throw "Falha ao conferir extensao local: $destino"
+            }
+        }
+        Write-Host "Extensao da loja atualizada no disco. Clique em Atualizar no popup do Brave."
+    }
+}
+
 if (-not $SkipGitPush -and -not $AllowDirty) {
     Write-Host "Sincronizando commit com GitHub (origin/main)..." -ForegroundColor Cyan
     & git -C $SourceDir push origin main --tags
@@ -98,8 +117,11 @@ if (-not $SkipGitPush -and -not $AllowDirty) {
 }
 
 if (Test-Path $MirrorDir) {
+    $prevEap = $ErrorActionPreference
+    $ErrorActionPreference = "Continue"
     & git -C $MirrorDir fetch $SourceDir main:refs/remotes/local_source/main 2>$null
     & git -C $MirrorDir merge --ff-only refs/remotes/local_source/main 2>$null
+    $ErrorActionPreference = $prevEap
 }
 
 Write-Host "`n=== DEPLOY CONCLUIDO E VALIDADO COM HTTP 200 OK ===" -ForegroundColor Green
