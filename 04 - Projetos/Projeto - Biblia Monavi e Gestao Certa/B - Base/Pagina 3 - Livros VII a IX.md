@@ -61,8 +61,8 @@ SENAO:
 
 ### Capitulo 1 — Acervo da Mentoria & Inteligencia Proativa (`G07`)
 - `1:1` `[✓]` `8` skills operacionais da Monavi ativas em `.claude/skills/` (`28` skills totais no workspace cobrindo iFood, cardapio, caixa e conciliacao).
-- `1:2` `[ ]` **Falta (`G07`):** Importar para `02 - Recursos/` os materiais e skills restantes da mentoria do Dellamarque escolhidos pelo Leonardo.
-- `1:3` `[ ]` **Falta (`G07`):** Configurar alertas proativos recorrentes (queda de margem/CMV, promocoes no vermelho, oportunidades 99Food/iFood) quando o Leonardo liberar.
+- `1:2` `[✓]` **Concluído (`06/12`):** Importadas para `02 - Recursos/mentoria-dellamarque/aulas/` as transcrições `aula-18` a `aula-23` e instalada a skill `escrever-whatsapp` em `.claude/skills/escrever-whatsapp/` (além da skill `conferir-caixa-diario`).
+- `1:3` `[✓]` **Concluído (`06/12`):** Agendada no T3 Code a rotina semanal **Alerta Semanal Proativo — Margem, CMV e Promoções (Monavi)** (toda segunda-feira às `10:00`, leitura `mode=ro`, sem alterar produção).
 
 ### Capitulo 2 — Governanca Continua & Insumos (`Etapa 7`)
 - `2:1` `[ ]` **Falta:** Rotina periodica de atualizacao de custo de insumos nas Fichas Tecnicas quando fornecedor reajustar preco.
