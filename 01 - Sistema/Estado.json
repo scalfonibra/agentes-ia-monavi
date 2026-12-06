@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T15:03:00-03:00",
+  "atualizado_em": "2026-12-06T15:07:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Trabalho Fechamento e Conciliacao de Caixa Diario encerrado (relatorio 05/12 em C - Pronto, skill conferir-caixa-diario sem Pluggy + coletar_downloads_t3.py validados em Gemini 4 Hydrogen Low) e Etapa 7 concluida (aulas 18-23 + skill escrever-whatsapp + alerta semanal proativo agendado p/ segundas 10:00).",
-    "proximo_passo": "1) Hoje as 18:00 (abertura da loja): executar E:\\Banco de Dados Monavi\\Ligar_Robo.bat e validar atendimento real do Chat Plano A; 2) Amanha 07/12 as 10:00: revisar 1a execucao do Alerta Semanal Proativo.",
+    "ultima_acao": "Sessao encerrada em 2026-12-06 15:07: Redesign compacto do ERP publicado em producao (commits 0e83002 e e97c79c, HTTP 200); conciliacao de 05/12 concluida com baixa na Ton Lourdes/Galego, #55, #88 (Rede 4108) e 6 Pix da Tuna (#16,#20,#22,#51,#81,#90).",
+    "proximo_passo": "As 18h (abertura da loja): executar Ligar_Robo.bat e validar o atendimento automatico com os primeiros pedidos reais.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
