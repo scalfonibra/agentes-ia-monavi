@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T17:15:00-03:00",
+  "atualizado_em": "2026-12-06T02:16:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,20 +16,15 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "v2.44.4 (8f6eac7) publicada em producao na VPS e GitHub. Etapa 7 (7.1 a 7.6 Fruta Baixa) 100% concluida com CMV, Top 10, periodos personalizados e acompanhamento Antes x Depois. Backup app_2026-11-30_171424.db.gz salvo local e na VPS.",
-    "proximo_passo": "Etapa 8: mapear cliques automaticos de Rede, iFood e Tuna no Coletor Local (com Agent browser access ativo na proxima conversa ou via prints).",
+    "ultima_acao": "Sessao encerrada em 2026-12-06 02:16 com 28/28 testes Python + EXTENSAO_DOM_SIMULACAO_OK (v1.3.7): motor Plano A completo (chat_bridge_plano_a.py via Playwright + Sendbird WS/IMStorageDB + buffer anti-queda + envio isolado por canal), 6 bugs reais pegos ao vivo corrigidos em atendimento_service.py e ponte (status released->em_rota, vinculo primeiro nome 99Food, anti-duplicata ia_auto 90s, blindagem global anti-eco, close-icon e rota expedition no iFood, timeout 15s), abas Na loja/Em entrega/Concluidos + status/entregador no Chat PDV, e setas de reordenacao em Rotas/Em Rota. Loja fechada com 0 viagens/pedidos abertos e proativo_saida_ativo=0.",
+    "proximo_passo": "Antes das 18h de domingo (2026-12-06): (1) publicar pacote validado na VPS via deploy_gestaocerta_vps.ps1 com backup SQLite; (2) logar usuario exclusivo do robo no iFood e na 99Store via python chat_bridge_plano_a.py --login e iniciar em modo --headless; (3) validado o Plano A nos dois canais, remover extensao_chat/ e referencias de extensao do ERP.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
-      "G02 fechado: celular ativo no PC de casa + 2 contas Google dedicadas (e-mail principal mantido desconectado por seguranca; Grok/GPT fora desta fase por falta de token e separacao de projetos)",
-      "G04 fechado: correcoes aplicadas na VPS em 2026-11-28 fora do horario das 18h com aprovacao do Leonardo e conferencia independente aprovada",
-      "Modelo do thread configurado para gemini-4-argon (thought_level: medium) na conta grupoalagoas",
-      "G03 fechado: repositorio GitHub privado scalfonibra/monavi-app-web sincronizado na v2.36 (0b191f0), ERP testado local e deploy seguro Local -> VPS validado e aprovado por auditor independente",
-      "G01 fechado: 12/12 pastas do OpenBot triadas, ativos uteis migrados, backup compacto salvo em 06 - Arquivados/openbot-legado-2026-11-28.tar.gz e openbot.service desabilitado na VPS com 0 processos",
-      "2026-11-29: Leonardo aprovou publicar v2.44.1 (correcao iFood no app do entregador) na manha seguinte, sem alterar a producao durante o expediente"
+      "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais"
     ],
-    "fontes_carregadas_em": "2026-11-29T10:28:06-03:00"
+    "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
   "fundacao": {
     "destino_desejado": {
@@ -73,17 +68,27 @@
     "atingido": true
   },
   "projetos": {
-    "ativo_agora": null,
-    "em_andamento": []
-  },
-  "trabalhos": {
+    "ativo_agora": "Projeto - Biblia Monavi e Gestao Certa",
     "em_andamento": [
       {
-        "nome": "Correcao Isolamento Cadastro Entregadores",
-        "ancora": "05 - Trabalho/Correcao Isolamento Cadastro Entregadores/Ancora - Correcao Isolamento Cadastro Entregadores.md",
-        "status": "aguardando_aval_deploy"
+        "nome": "Projeto - Biblia Monavi e Gestao Certa",
+        "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
+        "status": "em_execucao_paginas_1_a_3_publicadas_62_concluidos_17_pendentes",
+        "dono": "Operador Principal T3",
+        "devolver_para": "Leonardo",
+        "atualizado_em": "2026-12-03"
+      },
+      {
+        "nome": "Projeto - Engenheiro de Cardapio Monavi",
+        "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
+        "status": "v2.53.5_em_producao_reavaliacao_7d_agendada_09_12",
+        "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
+        "atualizado_em": "2026-12-03"
       }
     ]
+  },
+  "trabalhos": {
+    "em_andamento": []
   },
   "compromissos_avulsos": []
 }

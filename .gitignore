@@ -17,3 +17,7 @@ __pycache__/
 *$py.class
 venv/
 .venv/
+
+# Planilhas financeiras locais da pasta de entrada (Muse / Brave)
+Planilhas Monavi Entrada/
+

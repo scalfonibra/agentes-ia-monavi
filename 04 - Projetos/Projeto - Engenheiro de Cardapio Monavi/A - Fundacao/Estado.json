@@ -1,0 +1,75 @@
+{
+  "projeto": "Engenheiro de Cardapio Monavi",
+  "sigla": "ECM",
+  "dono": "Codex (conduz); Leonardo decide direcao e confere",
+  "devolver_para": "Leonardo",
+  "fundacao": {
+    "destino_desejado": "ativo",
+    "situacao_atual": "ativo",
+    "gaps": "ativo",
+    "caminho": "ativo",
+    "sequencia": "ativo"
+  },
+  "entregas": [
+    {
+      "nome": "Pacote Completo Engenheiro de Cardapio Monavi (C2 + Fruta Baixa)",
+      "caminho": "D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip",
+      "data": "2026-12-01",
+      "conteudo": "22 arquivos: guia de instalacao, motor Python + camada de servico completa (SQLite, Gemini API, Fruta Baixa e agendamento semanal) com 10/10 testes passando, rotina semanal (Etapa 6), especificacao C2, metodo, fundacao e base da Etapa 1."
+    }
+  ],
+  "trabalhos": [
+    {
+      "id": "01",
+      "nome": "Base de Conhecimento Delivery",
+      "caminho": "C - Em Producao/01 - Base de Conhecimento Delivery",
+      "status": "concluido e apresentado a Leonardo",
+      "proximo_passo": "Usar como base das etapas 2 a 6."
+    },
+    {
+      "id": "02",
+      "nome": "Metodo de Analise",
+      "caminho": "C - Em Producao/02 - Metodo de Analise/Metodo - Engenheiro de Cardapio Monavi.md",
+      "status": "concluido e revisado",
+      "proximo_passo": "Servir de especificacao para o formato escolhido na Etapa 4."
+    },
+    {
+      "id": "03",
+      "nome": "Escolha do Formato",
+      "caminho": "C - Em Producao/03 - Escolha do Formato/Comparativo - Formatos do Engenheiro de Cardapio.md",
+      "status": "concluido",
+      "proximo_passo": "Executar a Etapa 5 com o formato C2 (Tela/Modulo novo dentro do Gestao Certa + IA)."
+    },
+    {
+      "id": "04",
+      "nome": "Pacote Handoff Gestao Certa (C2)",
+      "caminho": "C - Em Producao/04 - Pacote Handoff Gestao Certa/Especificacao - Modulo Engenheiro de Cardapio (C2).md",
+      "status": "concluido",
+      "proximo_passo": "Consolidado dentro do Pacote Completo ZIP em D - Pronto/."
+    },
+    {
+      "id": "05",
+      "nome": "Pacote Completo Instalacao (ZIP + Motor Python + Fruta Baixa)",
+      "caminho": "D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip",
+      "status": "pronto e revisado para envio ao agente Monavi",
+      "proximo_passo": "Leonardo enviar o ZIP ao agente Monavi para instalar no Gestao Certa e validar os 5 criterios da Etapa 5."
+    }
+  ],
+  "etapa_atual": "Etapa 5 de 6: Construir e testar — Pacote ZIP completo (C2 + Fruta Baixa) revisado e pronto para o agente Monavi instalar no Gestao Certa",
+  "proximo_passo": "Leonardo enviar D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip ao agente Monavi (comecando por GUIA_INSTALACAO_AGENTE_MONAVI.md); apos a instalacao no Gestao Certa, validar os 5 criterios da Etapa 5 e iniciar a Etapa 6 (rotina semanal).",
+  "decisoes": [
+    {
+      "id": "D01",
+      "decisao": "Escolher o formato do engenheiro somente depois da pesquisa e do inventario de dados — Leonardo escolheu C2 (Tela/Modulo novo dentro do Gestao Certa + IA) em 01/12/2026",
+      "por": "Leonardo",
+      "estado": "decidida (C2)"
+    }
+  ],
+  "limite_tempo": "sem prazo fixo; avanco por etapas e criterios de pronto",
+  "notebooklm": {
+    "titulo": "Engenheiro de Cardápio Monavi — Base de Conhecimento",
+    "status": "aberto e autenticado; 13 fontes selecionadas apos incluir dois mapas curados, tres guias Cardapio Web, Cofti e nota de iscas e desmarcar nota de escopo antiga; varias URLs oficiais seguem com erro de importacao direta",
+    "proximo_passo": "consultar os mapas curados e as fontes originais; nao tratar URL com erro como fonte lida pelo NotebookLM"
+  },
+  "escopo": "100% delivery: Cardápio Web, iFood e 99Food. Diagnóstico semanal, sugestões visuais, teste aprovado e acompanhamento de vendas e margens."
+}

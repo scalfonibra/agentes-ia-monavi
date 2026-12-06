@@ -1,0 +1,104 @@
+{
+  "projeto": "Biblia Monavi e Gestao Certa",
+  "sigla": "BMGC",
+  "dono": "Operador Principal T3 (conduz); Leonardo decide direcao e aprova",
+  "devolver_para": "Leonardo",
+  "contrato_tamanho": {
+    "prazo_estrutura_inicial_dias": 1,
+    "pronto_quando": "9 Livros e 22 Capitulos organizados em 3 Paginas cobrindo v0.1 ate v2.53.5 + pendencias abertas, com validacao local e conferencia independente aprovada"
+  },
+  "fundacao": {
+    "destino_desejado": "rascunho",
+    "situacao_atual": "rascunho",
+    "gaps": "rascunho",
+    "caminho": "rascunho",
+    "sequencia": "rascunho"
+  },
+  "paginacao": {
+    "total_paginas": 3,
+    "total_livros": 9,
+    "total_capitulos": 22,
+    "total_versiculos": 79,
+    "arquivos": [
+      "B - Base/Indice - Arvore Biblica Monavi.md",
+      "B - Base/Pagina 1 - Livros I a III.md",
+      "B - Base/Pagina 2 - Livros IV a VI.md",
+      "B - Base/Pagina 3 - Livros VII a IX.md"
+    ]
+  },
+  "entregas": [
+    {
+      "id": "01",
+      "nome": "Arvore Biblica Paginada (Paginas 1 a 3 — v0.1 a v2.53.5)",
+      "caminho": "B - Base/Indice - Arvore Biblica Monavi.md",
+      "data": "2026-12-03",
+      "status": "fechado"
+    },
+    {
+      "id": "02",
+      "nome": "Dashboard Executivo Financeiro c/ Tooltips + Blindagem Multiempresa (v2.53.7 — fecha Livro II 1:4 e 2:4)",
+      "caminho": "B - Base/Pagina 1 - Livros I a III.md",
+      "data": "2026-12-03",
+      "status": "fechado"
+    },
+    {
+      "id": "03",
+      "nome": "Aba Conferencia do Dia em Entregas (acessivel a Aleksandra) + Trava Vermelha de Dinheiro Pendente (v2.53.8 — Livro IV 1:4)",
+      "caminho": "B - Base/Pagina 2 - Livros IV a VI.md",
+      "data": "2026-12-03",
+      "status": "fechado"
+    },
+    {
+      "id": "04",
+      "nome": "Aba Alertas para Entregadores (popup som/vibracao) + Dividir Pagamento na Conferencia + Remocao Area de Teste (v2.53.9 — Livro IV 1:4–1:5)",
+      "caminho": "B - Base/Pagina 2 - Livros IV a VI.md",
+      "data": "2026-12-03",
+      "status": "fechado"
+    }
+  ],
+  "trabalhos": [
+    {
+      "id": "01",
+      "nome": "Montar Arvore Biblica Paginas 1 a 3 (BMGC)",
+      "status": "fechado",
+      "gaps": ["BG01"],
+      "proximo_passo": "Concluido, validado localmente e conferido por auditor independente em 2026-12-03; aguarda revisao visual do Leonardo"
+    },
+    {
+      "id": "02",
+      "nome": "Alinhar governanca macro & backup off-site (Livro I 2:5, 3:3)",
+      "status": "sem comecar",
+      "gaps": ["BG02", "BG07"],
+      "proximo_passo": "Aguardar escolha de prioridade do Leonardo"
+    },
+    {
+      "id": "03",
+      "nome": "Cartao Itau no Pluggy & Zerar Pendencias Caixa/Extrato (Livro VI 2:3, Livro VII 1:3, 2:4, 3:3)",
+      "status": "sem comecar",
+      "gaps": ["BG04"],
+      "proximo_passo": "Aguardar decisao Pluggy cartao vs rateio de fatura"
+    },
+    {
+      "id": "04",
+      "nome": "Fase 2 — Pluggy x Folha de Colaboradores & Fiados (Livro V 2:3)",
+      "status": "sem comecar",
+      "gaps": ["BG03"],
+      "proximo_passo": "Aguardar aprovacao para iniciar"
+    },
+    {
+      "id": "05",
+      "nome": "Acompanhamento 7/15/30d, Portais & Retencao (Livro III 2:4, 2:5, 3:3, Livro VIII 2:3)",
+      "status": "observando",
+      "gaps": ["BG05", "BG06"],
+      "proximo_passo": "Execucao automatica da reavaliacao de 7 dias em 09/12/2026 as 10:00"
+    },
+    {
+      "id": "06",
+      "nome": "Fase 3 — Mentoria Dellamarque & Rotinas Proativas (Livro IX 1:2, 1:3, 2:1)",
+      "status": "sem comecar",
+      "gaps": ["BG07"],
+      "proximo_passo": "Aguardar liberacao explicita do Leonardo"
+    }
+  ],
+  "atualizado_em": "2026-12-03T18:35:00-03:00"
+}

@@ -5,9 +5,16 @@ $DEST_DIR = "E:\Agentes IA Monavi\backups-vps-offsite"
 $SSH_KEY = "C:\Users\Home\.ssh\monavi_vps_ed25519"
 $VPS_HOST = "root@189.24.7.6"
 $VPS_BACKUP_DIR = "/var/lib/gestaocerta/backups"
+$STAMP_FILE = Join-Path $DEST_DIR ".ultima_sincronizacao.txt"
+$HOJE = Get-Date -Format "yyyy-MM-dd"
 
 if (!(Test-Path -Path $DEST_DIR)) {
     New-Item -ItemType Directory -Path $DEST_DIR -Force | Out-Null
+}
+
+if ((Test-Path $STAMP_FILE) -and ((Get-Content $STAMP_FILE -Raw).Trim() -eq $HOJE)) {
+    Write-Host "Backup off-site ja sincronizado hoje ($HOJE). Saindo." -ForegroundColor Gray
+    exit 0
 }
 
 Write-Host "=== 1. LISTANDO BACKUPS DISPONIVEIS NA VPS ===" -ForegroundColor Cyan
@@ -53,5 +60,6 @@ print(f'Integridade gzip OK em {len(files)}/ {len(files)} arquivos.')
 if ($LASTEXITCODE -ne 0) { throw "Falha na verificacao de integridade gzip local!" }
 
 $files = Get-ChildItem -Path $DEST_DIR -Filter "*.db.gz" | Sort-Object LastWriteTime -Descending
+Set-Content -Path $STAMP_FILE -Value $HOJE -NoNewline
 Write-Host "`nSincronizacao concluida: $novos arquivo(s) novo(s) baixado(s). Total local: $($files.Count) arquivos." -ForegroundColor Green
 $files | Select-Object -First 10 Name, Length, LastWriteTime | Format-Table -AutoSize

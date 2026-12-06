@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, gaps
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-28
+Ultima Atualizacao: 2026-12-03
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -18,7 +18,7 @@ SENAO:
 
 # 3 - Gaps
 
-Status: vigente (Fase 1 `G01`–`G04` fechada em `2026-11-28`; abertos `G05`, `G06` e `G07`). Validacao: `[usuario]`.
+Status: vigente (`G01`–`G06`, `G08` e `G09` fechados; aberto `G07` + pendencias detalhadas na Arvore Biblica `BMGC`). Validacao: `[usuario]`.
 
 Uma entrada por gap. Se o gap nao tem medida, ele ainda e uma tarefa disfarcada: reescrever.
 
@@ -29,14 +29,14 @@ Uma entrada por gap. Se o gap nao tem medida, ele ainda e uma tarefa disfarcada:
 | G03 [FECHADO 2026-11-28] | Fechado: repositorio GitHub privado `https://github.com/scalfonibra/monavi-app-web.git` reconciliado e sincronizado no commit `0b191f0` (tag `v2.36`) no PC (`E:\Banco de Dados Monavi\app` e `backup-vps/gestaocerta`), na VPS (`/opt/gestaocerta/app`) e no GitHub (`origin/main`) com `0` segredos; ERP validado rodando localmente no PC (`23/23` modulos e `HTTP 200` em 7 rotas) e 1 ciclo completo de deploy seguro (`deploy_gestaocerta_vps.ps1`) validado e aprovado por auditor independente com `0` queda. | Nao negociaveis (Nao quebrar producao); Criterio de fim #1 e #2 | O retrato (Git v2.36 ativo no PC, VPS e GitHub) | Repositorio GitHub privado conectado ao PC e a VPS (`sim`) e `1` ciclo completo de validacao local -> deploy na VPS concluido com 0 minutos de indisponibilidade (`sim`). |
 | G04 [FECHADO 2026-11-28] | Fechado: auditoria 100% concluida, permissoes 750/640 aplicadas na VPS, backup diario ampliado cobrindo monavi_novo.db, master.db e empresas/*.db com PRAGMA integrity_check e cron 06:15 validado sem erro, SSH com autenticacao por senha desabilitada e copias off-site sincronizadas no PC (18 backups). Restauracao testada com PRAGMA integrity_check = ok em 3 bases por auditor independente. | A vontade; Nao negociaveis (Protecao de dados sensiveis); Criterio de fim #4 | O retrato (Bancos protegidos em 640/750, cron 06:15 ativo, backups off-site) | Checklist 100% auditado (`sim`), backup automatico rodando (`sim`) e restauracao testada com `PRAGMA integrity_check = ok` (`sim`). |
 | G05 [FECHADO 2026-11-28] | Fechado: auditoria formal concluida na janela de 8 dias fechados (`17/11` a `25/11`, `390` pedidos validos) com `0` erros de calculo em CardapioWeb, CMV (`390/390`), iFood (`77/77`), Caixa (`110/110`), Foody (`382` entregas, `0` tempos negativos) e Rede (`42` transacoes, `0` erros de taxa). Relatorio salvo em `05 - Trabalho/Auditoria de Batimento de Canais e Taxas/C - Pronto/Relatorio - Auditoria G05 2026-11-28.md`. Automacoes de download (iFood, 99Food, Rede, Pluxee) e tratamento de gorjeta na maquininha registrados na Etapa 8 (`G08`). | A vontade; Criterio de fim #2 e #3 | O retrato (Motor de calculo do ERP auditado com 0 erros criticos) | Relatorio datado de auditoria de batimento entre iFood, Cardapio Web, 99Food e Rede com `0` divergencias criticas sem explicacao ou correcao (`sim` em 2026-11-28). |
-| G06 | Painel do Gestao Certa funciona, mas exibe excesso de informacoes desnecessarias e precisa de ajustes finos de layout/usabilidade no uso diario. | O que muda para quem; Criterio de fim #4 | O que ja existe (Painel ERP); O que nao foi medido (Lista de ajustes de layout) | `100%` dos itens da lista de ajustes de tela priorizados pelo Leonardo aplicados, validados localmente e conferidos por terceiro. |
+| G06 [FECHADO 2026-12-03] | Fechado integralmente da `v2.37` ate a `v2.53.7` (limpeza visual do painel, Inicio 80/20, separacao Entregas x Equipe e Dashboard Executivo em Resumo & Canais com tooltips flutuantes, encerrando `Livro II 2:4` do `BMGC`). | O que muda para quem; Criterio de fim #4 | O retrato (Painel ERP `v2.53.7` em producao) | `100%` dos itens priorizados publicados em producao (`sim` em 2026-12-03). |
 | G07 | Materiais e skills da mentoria do Dellamarque (ex.: skill de analise semanal do iFood) ainda nao estao em `02 - Recursos/` e controles/alertas proativos (lucro/prejuizo, CMV, cardapio/fotos, oportunidades 99Food) ainda nao rodam (fase futura, apos arrumar a casa). | A vontade; O que muda para quem; Criterio de fim #3 e #4 | O retrato (`0` arquivos de mentoria em `02 - Recursos/`); O que nao foi medido | Acervo priorizado da mentoria importado para `02 - Recursos/` (`sim`/`nao`) e numero de analises/controles proativos priorizados operando na cadencia acordada sem atraso mensal (`>= 1` ciclo validado apos liberacao de rotinas pelo Leonardo). |
-| G08 | Download e consolidacao de relatorios (iFood, 99Food, Rede e Pluxee/vouchers) ainda sao manuais, e transacoes de maquininha com diferenca de gorjeta/acrescimo ficam sem vinculo automatico. | A vontade; Criterio de fim #2 e #3 | O retrato (Importacoes feitas manualmente; Pluxee sem taxa automatica) | Fluxo automatizado (somente leitura) de coleta/consolidacao de iFood, 99Food, Rede e Pluxee + tratamento de gorjeta na maquininha validados em producao (`sim`/`nao`, apos liberacao de rotinas). |
+| G08 [FECHADO 2026-12-01] | Fechado: Conciliador Monavi automatico ativo para iFood, 99Food, Rede, Tuna e Pluxee + Fechamento de Caixa lado a lado (CardapioWeb x Apps) com tags clicaveis e `So pendentes` padrao (`v2.44.20`, commit `1fb3cd5`). | A vontade; Criterio de fim #2 e #3 | O retrato (Conciliacao automatizada via extensao e ERP `v2.44.20`) | Fluxo automatizado de coleta/consolidacao validado em producao (`sim` em 2026-12-01). |
+| G09 [FECHADO 2026-12-01] | Fechado: integracao Open Finance Pluggy (`backend/pluggy_service.py`, `v2.45.4`, commit `36bf76b`) ativa em producao com credenciais protegidas em `/etc/gestaocerta/app.env` (`640`), widget Pluggy Connect + webhook `/api/v1/webhooks/pluggy` e 1a sincronizacao real validada com `505` movimentacoes novas (`0` duplicadas) de Stone Empresas, Itau Empresas e Itau Pessoal. | A vontade; Criterio de fim #2 e #3 | O retrato (Extratos bancarios sincronizando automaticamente via Open Finance Pluggy) | Credenciais Pluggy protegidas no backend (`sim`) e sincronizacao real validada sem duplicidade (`sim` em 2026-12-01). |
 
 ## Gaps ainda sem retrato
 
 Gaps confirmados que existem hoje, mas cujo ponto de partida numerico ainda precisa ser medido na execucao:
 
-- **G05 (Batimento de canais e taxas):** ainda nao foi medida a taxa atual de divergencia entre iFood, Cardapio Web, 99Food e maquininha Rede em um periodo fechado.
-- **G06 (Ajustes de layout):** ainda nao existe a lista fechada de campos/blocos que sobram em cada tela do ERP.
-- **G07 (Horas manuais e acervo da mentoria):** ainda nao foram medidas as horas semanais gastas nas tarefas manuais nem catalogados os arquivos/skills da mentoria do Dellamarque (explicitamente deixado pelo Leonardo para fase futura, apos arrumar a casa).
+- **G07 (Horas manuais e acervo da mentoria):** ainda nao foram medidas as horas semanais gastas nas tarefas manuais nem catalogados os arquivos/skills restantes da mentoria do Dellamarque (`Livro IX 1:2–1:3`).
+- **Pendencias operacionais detalhadas (`BMGC`):** fila de caixas/extratos Out–Nov e compras detalhadas do Cartao Itau Empresas final `8288` (`04 - Projetos/Projeto - Biblia Monavi e Gestao Certa/A - Fundacao/3 - Gaps da Biblia Monavi e Gestao Certa.md`).

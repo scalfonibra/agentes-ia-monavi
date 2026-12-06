@@ -1,7 +1,7 @@
 ---
 tags: crescimento, fundacao, sequencia
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-29
+Ultima Atualizacao: 2026-12-03
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
   - {doc: '2 - Situacao Atual', why: 'um dos cinco documentos da fundacao; responde outra pergunta'}
@@ -22,18 +22,18 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## Onde paramos
 
-**Fase 1 ("Arrumar a casa") 100% CONCLUIDA em 2026-11-28:** Trabalho 1 (`G02` - Provedores/Celular), Trabalho 2 (`G04` - Seguranca e Backup), Trabalho 3 (`G03` - GitHub Privado e Deploy Seguro) e Trabalho 4 (`G01` - Triagem do OpenBot e Desligamento na VPS) todos concluidos e aprovados por auditores independentes. Proximo marco a iniciar (Fase 2): **Trabalho 5 — Auditoria de batimento de canais e taxas (`G05`)**.
+**Fases 1 (`G01`–`G04`), 2 (`G05`–`G06`), Etapa 8 (`G08`) e Etapa 9 (`G09`) CONCLUIDAS (`v2.53.7` no ar).** Proximo passo oficial e a lista priorizada na Arvore Biblica do [Projeto - Biblia Monavi e Gestao Certa](file:///E:/Agentes%20IA%20Monavi/04%20-%20Projetos/Projeto%20-%20Biblia%20Monavi%20e%20Gestao%20Certa/README.md) (`BMGC`).
 
 ## O Marco
 
-- **Marco anterior (Fase 1 - CONCLUIDA em 2026-11-28):** Arrumar a casa e concluir a soberania local (`G02`, `G04`, `G03` e `G01` todos fechados). `[usuario]`
-- **Marco ativo agora (Fase 2 — Conferencia e Ajustes do ERP):** Garantir dados 100% confiaveis entre iFood, Cardapio Web, 99Food e maquininha Rede (`G05`) e limpar as telas do Gestao Certa (`G06`).
-- **Criterio de sim ou nao (Fase 2):** (1) Relatorio datado de batimento entre canais e taxas com `0` divergencias criticas sem explicacao ou correcao; (2) `100%` dos ajustes visuais priorizados pelo Leonardo aplicados localmente, publicados via `02 - Recursos/scripts/deploy_gestaocerta_vps.ps1` e validados em producao.
+- **Marcos concluidos:** Fase 1 (`G01`–`G04`, 28/11), Fase 2 (`G05`–`G06`, fechado ate `v2.53.7` em 03/12), Etapa 8 (`G08` Conciliador, 01/12), Etapa 9 (`G09` Pluggy, 01/12) e Engenheiro de Cardapio `C2` + Alinhamento 3 portais (`v2.53.5`, 03/12).
+- **Marco ativo agora:** Acompanhar reavaliacao de 7 dias do cardapio (`09/12/2026 10:00`) e fechar os `17` versiculos pendentes mapeados no Projeto Mestre `BMGC` (prioridade definida pelo Leonardo).
+- **Criterio de sim ou nao:** Versiculos escolhidos marcados `[✓]` com verificacao real local/producao e `0` divergencias criticas.
 - **Prazo:** A combinar com o Leonardo conforme necessidade da operacao.
 
 ## A ordem
 
-Ordem aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` compuseram a Fase 1 (concluida em `2026-11-28`); `5` e `6` compoem o Marco ativo agora (Fase 2); `7` fica reservado para a Fase 3 (futura, apos liberacao de rotinas).
+Ordem historica aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` (Fase 1), `5` e `6` (Fase 2), `8` (Conciliador) e `9` (Pluggy) concluidos; `7` (`G07`) e demais pendencias seguem organizados no Projeto Mestre `BMGC`.
 
 | # | Trabalho | O que entrega | Gaps que fecha | Quem faz | Quem confere | Depende de | Pronto quando |
 |---|---|---|---|---|---|---|---|
@@ -43,8 +43,9 @@ Ordem aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` 
 | 4 | Triagem do OpenBot + Desligamento seguro na VPS [CONCLUIDO 2026-11-28] | Mapa das 12 pastas de agentes, migracao de regras/skills/scripts para o nucleo unico local, backup compacto em `06 - Arquivados/` e desligamento do servico OpenBot na VPS | G01 | Subagente de leitura + Operador T3 (desligamento apos "sim" do Leonardo) | Subagente independente (aprovado em 2026-11-28: `0` processos OpenBot e `gestaocerta.service` ativo) | Trabalhos 2 e 3 (Trabalho 1 concluido) | `12/12` pastas triadas, OpenBot desativado na VPS e Gestao Certa operando normalmente (`sim` em 2026-11-28) |
 | 5 | Auditoria de batimento de canais e taxas (Fase 2) [CONCLUIDO 2026-11-28] | Relatorio datado comparando iFood, Cardapio Web, 99Food, tempos e taxas da maquininha Rede (`0` erros de calculo) | G05 | Operador T3 | Validado pelo Leonardo em 2026-11-28 | Trabalho 3 (ambiente local e Git prontos) | Relatorio fechado com `0` divergencias criticas sem explicacao ou correcao (`sim` em 2026-11-28) |
 | 6 | Limpeza visual e ajustes finos do ERP (Fase 2) [CONCLUIDO 2026-11-28] | Lista priorizada de limpeza de telas aplicada localmente e publicada na VPS (`v2.37`) | G06 | Operador T3 (implementacao local) + Leonardo (lista de ajustes) | Subagente independente (revisao de codigo/layout) + validacao visual do Leonardo | Trabalho 3 (fluxo local -> VPS pronto) | `100%` dos ajustes priorizados pelo Leonardo aplicados, conferidos e ativos em producao |
-| 7 | Acervo da mentoria e inteligencia proativa (Fase 3 - EM ANDAMENTO) | `7.1`, `7.2`, `7.3` (`58/60`) e `7.5` (`9` acoes) concluidas; faltando `7.4` (estudo da regiao) e `7.6` (acompanhamento) | G07 | Operador T3 (integracao) + Leonardo (fornecimento de materiais e liberacao de rotinas) | Subagente independente (auditoria da primeira execucao real) | Fase 1 concluida + liberacao explicita do Leonardo para rotinas | Acervo priorizado importado e `>= 1` analise proativa validada rodando sem atraso mensal |
-| 8 | Automacao de relatorios de portais e conciliacao fina (`REFAZER DEPOIS` — escopo ajustado pelo Leonardo) | Coleta automatizada (somente leitura) dos portais (Tuna, 99Food, Rede, iFood, Pluxee) + batimento pedido a pedido para fechamento de caixa (quem pagou, repasse real, divergencias); reestruturar depois da Etapa 7 | G08 | Operador T3 | Subagente independente + validacao do Leonardo | Etapa 7 + liberacao explicita de rotinas | Download automatico dos portais + conferencia pedido a pedido validados no fechamento de caixa |
+| 7 | Acervo da mentoria e inteligencia proativa (Fase 3 - EM ANDAMENTO) | `7.1`–`7.6` (Fruta Baixa) + Engenheiro de Cardapio `C2` (`v2.53.5`) concluidos; falta importar acervo restante da mentoria e liberar alertas proativos (`Livro IX 1:2–1:3`) | G07 | Operador T3 (integracao) + Leonardo (fornecimento de materiais e liberacao de rotinas) | Subagente independente (auditoria da primeira execucao real) | Fase 1 concluida + liberacao explicita do Leonardo para rotinas | Acervo priorizado importado e `>= 1` analise proativa validada rodando sem atraso mensal |
+| 8 | Automacao de relatorios de portais e conciliacao fina [CONCLUIDO 2026-12-01] | Conciliador Monavi (Tuna, 99Food, Rede, iFood, Pluxee) + Caixa lado a lado + tags clicaveis + `So pendentes` (`v2.44.20`) | G08 | Operador T3 | Validado em producao pelo Leonardo em 2026-12-01 | Etapa 7 | Download automatico dos portais + conferencia pedido a pedido validados no fechamento de caixa (`sim` em 2026-12-01) |
+| 9 | Integracao bancaria via API Pluggy (`meu.pluggy.ai`) [CONCLUIDO 2026-12-01] | Modulo `pluggy_service.py` + vinculo de contas Pluggy + sincronizacao mes a mes + auto-classificacao + regras aprendidas (`v2.45.4`–`v2.47.4`) | G09 | Operador T3 (integracao) + Leonardo (credenciais Pluggy) | Subagente independente (auditoria de seguranca e deduplicacao) + validacao real pelo Leonardo | Credenciais `clientId`/`clientSecret` + `itemId`(s) do Meu Pluggy | Extratos dos bancos sincronizando no Gestao Certa sem duplicidade e sem expor credenciais no frontend (`sim` em 2026-12-01) |
 
 ## Regras da Sequencia
 

@@ -65,6 +65,15 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 - **Pronto quando:** acervo priorizado da mentoria esta em `02 - Recursos/` e pelo menos `1` analise/controle proativo roda validado no ciclo acordado sem atraso mensal.
 - **Quem usa a peca e em que momento:** Leonardo, em revisoes semanais e mensais de gestao da Pizzaria Monavi, somente apos conclusao da Fase 1 e liberacao de rotinas.
 
+## Rota 6 (Passo 9) - Extrato bancario automatico via API Pluggy / Open Finance (fecha G09)
+
+- **O que o destino pede:** puxar automaticamente no Gestao Certa (aba **Financeiro -> Extratos**) os extratos e saldos das contas bancarias cadastradas no `meu.pluggy.ai/connections`, eliminando exportacao manual de OFX/CSV e evitando depender de app de banco no celular.
+- **O que ja existe e se aproveita:** modulo `backend/extrato_service.py` (contas, lancamentos de extrato, deduplicacao e classificacao de repasses/despesas) e aba **Financeiro -> Extratos** no frontend.
+- **O que muda:** criar modulo `backend/pluggy_service.py` (somente server-side, credenciais `PLUGGY_CLIENT_ID` / `PLUGGY_CLIENT_SECRET` protegidas em `.secrets/` e `/etc/gestaocerta/app.env`), autenticar em `POST https://api.pluggy.ai/auth`, listar contas (`GET /accounts`) e puxar transacoes (`GET /transactions?accountId=...&from=...&to=...`) com deduplicacao pelo `id` da transacao Pluggy, vinculando cada conta Pluggy a uma conta bancaria do Gestao Certa com botao **Sincronizar Pluggy** na aba **Extratos**.
+- **Quem faz e quem confere:** Leonardo fornece `clientId`, `clientSecret` (via `dashboard.pluggy.ai`) e `itemId`(s) das conexoes em `meu.pluggy.ai/connections`; operador principal T3 implementa e testa localmente em banco isolado; subagente independente audita seguranca (zero vazamento de segredos) antes do deploy na VPS.
+- **Pronto quando:** 100% das contas bancarias conectadas no Meu Pluggy sincronizam extrato na aba **Financeiro -> Extratos** do Gestao Certa sem duplicar lancamentos e com `clientSecret` protegido apenas no backend.
+- **Quem usa e em que momento:** Leonardo, na conferencia bancaria e fechamento financeiro diario/mensal no Gestao Certa.
+
 ## Decisoes
 
 - Prioridade aprovada em `2026-11-27`: concluir primeiro a Fase 1 ("Arrumar a casa": `G02`, `G04`, `G03`, `G01`), depois Fase 2 (`G05`, `G06`), deixando Fase 3 (`G07` - mentoria e automacoes) para depois. `[usuario]`

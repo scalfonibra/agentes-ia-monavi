@@ -91,14 +91,9 @@ async function testarHealth(origin, timeoutMs = 1800) {
   }
 }
 
-async function resolverServidorOrigin() {
+async function listarOrigensCandidatas(preferida) {
   const candidates = [];
-  try {
-    const saved = await chrome.storage.local.get(STORAGE_SERVER_KEY);
-    const savedOrigin = limparOrigin(saved[STORAGE_SERVER_KEY]);
-    if (savedOrigin) candidates.push(savedOrigin);
-  } catch (_) {}
-
+  if (preferida) candidates.push(preferida);
   try {
     const openAppTabs = await chrome.tabs.query({
       url: ['http://127.0.0.1/*', 'http://localhost/*', 'https://app.gestaocerta.io/*']
@@ -108,17 +103,58 @@ async function resolverServidorOrigin() {
       if (o && !candidates.includes(o)) candidates.push(o);
     }
   } catch (_) {}
-
+  try {
+    const saved = await chrome.storage.local.get(STORAGE_SERVER_KEY);
+    const savedOrigin = limparOrigin(saved[STORAGE_SERVER_KEY]);
+    if (savedOrigin && !candidates.includes(savedOrigin)) candidates.push(savedOrigin);
+  } catch (_) {}
   for (const c of CANDIDATE_ORIGINS) {
     if (!candidates.includes(c)) candidates.push(c);
   }
+  return candidates;
+}
 
+async function resolverServidorOrigin() {
+  const candidates = await listarOrigensCandidatas();
   for (const origin of candidates) {
     if (await testarHealth(origin)) {
       return origin;
     }
   }
   return null;
+}
+
+async function listarAbasPortalIfood() {
+  const todas = await chrome.tabs.query({ url: ['https://portal.ifood.com.br/*'] });
+  return todas.filter((t) => {
+    try {
+      const u = new URL(t.url || '');
+      return !u.pathname.includes('/login') && !u.hostname.includes('sso');
+    } catch (_) {
+      return false;
+    }
+  });
+}
+
+async function capturarPortalIfoodTabs(portalTabs) {
+  const paginas = [];
+  for (const tab of portalTabs) {
+    try {
+      const pronta = await garantirAbaPronta(tab);
+      const res = await chrome.scripting.executeScript({
+        target: { tabId: pronta.id },
+        func: () => ({
+          url: location.href,
+          titulo: document.title,
+          texto: (document.body ? document.body.innerText : '').slice(0, 12000),
+        }),
+      });
+      if (res && res[0] && res[0].result && res[0].result.texto) {
+        paginas.push(res[0].result);
+      }
+    } catch (_) {}
+  }
+  return paginas.length ? { capturado_em: new Date().toISOString(), paginas } : null;
 }
 
 async function listarAbasIfood() {
@@ -335,8 +371,9 @@ $('btnColetarEnviar').addEventListener('click', async () => {
   const btn = $('btnColetarEnviar');
   const fecharAbas = Boolean($('chkFecharAbas').checked);
   const tabs = await listarAbasIfood();
-  if (!tabs.length) {
-    setStatus('Nenhuma aba de loja ou busca do iFood aberta.', 'err');
+  const portalTabs = await listarAbasPortalIfood();
+  if (!tabs.length && !portalTabs.length) {
+    setStatus('Nenhuma aba do iFood ou Portal iFood aberta.', 'err');
     return;
   }
 
@@ -390,18 +427,19 @@ $('btnColetarEnviar').addEventListener('click', async () => {
   }
 
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, tabs.length) }, () => worker()));
+  const portalIfoodData = portalTabs.length ? await capturarPortalIfoodTabs(portalTabs) : null;
 
   const lojasArr = Object.values(lojas);
   renderResumo(lojasArr, buscas, erros);
 
-  if (abortedVerify && !lojasArr.length && !buscas.length) {
+  if (abortedVerify && !lojasArr.length && !buscas.length && !portalIfoodData) {
     setStatus('iFood pediu verificação humana. Resolva manualmente ou aguarde antes de tentar.', 'err');
     btn.disabled = false;
     return;
   }
 
-  if (!lojasArr.length && !buscas.length) {
-    setStatus('Nenhuma loja pôde ser lida das abas abertas.', 'err');
+  if (!lojasArr.length && !buscas.length && !portalIfoodData) {
+    setStatus('Nenhuma loja ou dado do Portal iFood pôde ser lido.', 'err');
     btn.disabled = false;
     return;
   }
@@ -410,38 +448,83 @@ $('btnColetarEnviar').addEventListener('click', async () => {
     rodada_id: rodadaId,
     capturado_em: new Date().toISOString(),
     origem: 'extensao_chrome',
-    total_abas: tabs.length,
+    total_abas: tabs.length + portalTabs.length,
     buscas,
     lojas,
+    portal_ifood: portalIfoodData,
     erros
   };
 
-  const origin = detectedOrigin || (await resolverServidorOrigin());
+  const origensEnvio = await listarOrigensCandidatas(detectedOrigin);
+  let origin = null;
   let enviadoOk = false;
   let motivoFalhaEnvio = '';
 
-  if (origin) {
+  if (origensEnvio.length) {
     setStatus('Enviando para o Gestão Certa e calculando Fruta Baixa…');
-    try {
-      const resp = await fetch(`${origin}/api/v1/fruta-baixa/captura`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        credentials: 'include',
-        body: JSON.stringify(payload)
-      });
-      if (resp.ok) {
-        const resJson = await resp.json().catch(() => ({}));
-        enviadoOk = true;
-        const qtdNicho = resJson.qtd_lojas_nicho ?? lojasArr.length;
-        setStatus(`Concluído! ${qtdNicho} pizzaria(s) analisadas no Gestão Certa.`, 'ok');
-      } else {
-        const errBody = await resp.json().catch(() => ({}));
-        motivoFalhaEnvio = errBody.erro || `HTTP ${resp.status}`;
+    for (const cand of origensEnvio) {
+      if (!(await testarHealth(cand, 1200))) continue;
+      try {
+        let respOk = false;
+        let resJson = {};
+        let statusCode = 0;
+
+        // Se existir aba aberta dessa origem, envia por dentro da aba (mesmo domínio = envia cookie SameSite=Lax)
+        const matchingTabs = await chrome.tabs.query({ url: [`${cand}/*`] }).catch(() => []);
+        if (matchingTabs.length && matchingTabs[0].id) {
+          try {
+            const execEnvio = await chrome.scripting.executeScript({
+              target: { tabId: matchingTabs[0].id },
+              func: async (bodyStr) => {
+                const r = await fetch('/api/v1/fruta-baixa/captura', {
+                  method: 'POST',
+                  headers: { 'Content-Type': 'application/json' },
+                  credentials: 'include',
+                  body: bodyStr,
+                });
+                const data = await r.json().catch(() => ({}));
+                return { ok: r.ok, status: r.status, data };
+              },
+              args: [JSON.stringify(payload)],
+            });
+            const out = execEnvio && execEnvio[0] && execEnvio[0].result;
+            if (out) {
+              respOk = Boolean(out.ok);
+              statusCode = out.status || 0;
+              resJson = out.data || {};
+            }
+          } catch (_) {}
+        }
+
+        // Fallback via fetch direto da extensão
+        if (!respOk && statusCode === 0) {
+          const resp = await fetch(`${cand}/api/v1/fruta-baixa/captura`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            credentials: 'include',
+            body: JSON.stringify(payload)
+          });
+          respOk = resp.ok;
+          statusCode = resp.status;
+          resJson = await resp.json().catch(() => ({}));
+        }
+
+        if (respOk) {
+          origin = cand;
+          enviadoOk = true;
+          try { await chrome.storage.local.set({ [STORAGE_SERVER_KEY]: cand }); } catch (_) {}
+          const qtdNicho = resJson.qtd_lojas_nicho ?? lojasArr.length;
+          setStatus(`Concluído! ${qtdNicho} pizzaria(s) analisadas no Gestão Certa.`, 'ok');
+          break;
+        } else {
+          motivoFalhaEnvio = resJson.erro || `HTTP ${statusCode}`;
+        }
+      } catch (e) {
+        motivoFalhaEnvio = e && e.message ? e.message : 'falha de rede';
       }
-    } catch (e) {
-      motivoFalhaEnvio = e && e.message ? e.message : 'falha de rede';
     }
-  } else {
+  }
+  if (!enviadoOk && !motivoFalhaEnvio) {
     motivoFalhaEnvio = 'site offline';
   }
 

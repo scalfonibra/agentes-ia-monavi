@@ -4,9 +4,9 @@
   "segmento": "pizzaria",
   "coleta_id": "c1795901710537",
   "coletado_em": "2026-11-28T18:36-03:00",
-  "rodada_da_regiao": null,
-  "regiao_coletada_em": null,
-  "sem_regiao_porque": "a pasta nao tem estudo da regiao",
+  "rodada_da_regiao": "EXT-20261130182051",
+  "regiao_coletada_em": "2026-11-30T15:37-03:00",
+  "sem_regiao_porque": null,
   "avisos": [
     {
       "tipo": "coleta usada incompleta",
@@ -177,11 +177,13 @@
       "situacao": "com ressalva",
       "achados": [
         "Complementos em 30 dias: 38 na lista, 10 com total R$ 0. Total zero pode ser escolha já incluída no preço; não prova venda baixa.",
-        "Marcações de melhoria nas avaliações do pedido (90 dias): Ingredientes 3, Aparência 2, Temperatura 1, Sabor 1, Quantidade 1, Embalagem 1. Números pequenos."
+        "Marcações de melhoria nas avaliações do pedido (90 dias): Ingredientes 3, Aparência 2, Temperatura 1, Sabor 1, Quantidade 1, Embalagem 1. Números pequenos.",
+        "Cardápio (cardápio do app em 30/11/2026): 11 linhas, 3 de comida; 0 sem foto; 0 pratos sem descrição. A qualidade da foto não foi avaliada.",
+        "Pedido mínimo R$ 29,90, abaixo do prato mais barato (R$ 37,90). Pela regra da base, o mínimo não trava o prato de entrada.",
+        "Itens da Campanha Inteligente que não apareceram no cardápio do app: 1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão, 1x Pizza Grande (8 Fatias): 1/2 Frango c/ Requeijão & 1/2 Calabresa + Guaraná 1l, 1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa, Coca-Cola 1l, Refrigerante Coca-Cola Original 2l. Pode ser horário, loja fechada na leitura ou item desligado. Conferir no aplicativo.",
+        "Entrega no portal: 12 faixas de distância lidas."
       ],
-      "falta": [
-        "sem o cardápio do app: rodar o estudo da região para ler fotos, descrições, ordem e pedido mínimo"
-      ],
+      "falta": [],
       "pecas": [
         "Processo - Cardapio Topo, Isca e Ancora",
         "Processo - Diagnosticar o Funil e Escolher a Alavanca",
@@ -209,10 +211,20 @@
       "texto": "Qual oferta ou combo eu não estou vendo e poderia existir?",
       "situacao": "com ressalva",
       "achados": [
-        "Mais vendidos em 30 dias: Pizza Grande (8 Fatias) - 2 Sabores (73), 1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão (57), 1x Pizza Grande (8 Fatias) + Coca - Cola 1l (51), 1x Pizza Grande (8 Fatias) + Refrigerante 1l (42), 1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa (36)."
+        "Mais vendidos em 30 dias: Pizza Grande (8 Fatias) - 2 Sabores (73), 1x Pizza Grande (8 fatias): 1/2 Calabresa + 1/2 Frango c/ Requeijão (57), 1x Pizza Grande (8 Fatias) + Coca - Cola 1l (51), 1x Pizza Grande (8 Fatias) + Refrigerante 1l (42), 1x Pizza Pequena (4 fatias): Frango c/ Requeijão & Calabresa (36).",
+        "Ideia da região, sem número: Bonna Pizza vende Combo Casal - 1 Pizza Calabresa + 1 Pizza Broto Brigadeiro + Coca 2l.",
+        "Ideia da região, sem número: Pizza Fone - Serraria vende À parmegiana Família, serve 4 pessoas. Escolha o sabor!.",
+        "Ideia da região, sem número: Empório da Pizza vende Combo Família Pizza Calabresa c/Catupiry + Frango c/Catupiry + Coca-Cola 2l, Combo Família Pizza Calabresa c/Catupiry + Frango c/Catupiry + Coca-Cola 2l.",
+        "Ideia da região, sem número: Vai Ter Pizza - Pizzaria vende 01 Pizza Grande + 01 Pizza Doce Pequena + Refrigerante 1l Grátis | Combo Casal.",
+        "Ideia da região, sem número: Fúzi Pizza - Pizzaria Artesanal vende 2 Pizzas Grandes (8 Fatias e 2 Sabores) + Refrigerante 1l Grátis | Combo Casal.",
+        "Ideia da região, sem número: Pizza Americana - Serraria vende Pizza Grande - Grátis Coca Cola Gelada - Combo Casal !!!, Oferta Combo Família 01 !!!, Combo Casal, Combo Família 01.",
+        "Ideia da região, sem número: Hamburgueria e Pizzaria Coma Bem vende Combo Casal Econômico - 1 Pizza Média + 2 Refrigerantes Lata.",
+        "Ideia da região, sem número: Pizzaria Murilo's - Delivery Rápido vende Combo Família 2 Pizzas Grandes (Escolha Seus Sabores) + 1 Coca Cola 1,5l, Combo Casal | 1 Pizza Grande (Escolha Seus Sabores) + 1 Coca Cola 1l Promoção!, Combo Família 2 Pizzas Grandes (Escolha Seus Sabores) + 1 Coca Cola 1,5l.",
+        "Ideia da região, sem número: Pizzaria Lets Pizza - GRUTA vende Combo Casal, Para familia Toda!! Let´s pizza Combo as Queridinhas + Coca-Cola 1,5l.",
+        "Preço por item contra a região (21 concorrentes do nicho, cardápio do app em 30/11/2026): 8 do topo, loja R$ 89,40 e região R$ 57,99; cardápio inteiro, loja R$ 67,90 e região R$ 58,90. Produtos diferentes e amostra pequena: não mudar preço com base nisso."
       ],
       "falta": [
-        "sem o cardápio do app não dá para dizer o que não existe"
+        "ideia de oferta que ninguém vende não sai de dado nenhum"
       ],
       "pecas": [
         "Processo - Cardapio Topo, Isca e Ancora",
@@ -525,6 +537,108 @@
       "numero": 1
     },
     {
+      "id": "c1795901710537:oferta-sobremesa",
+      "chave": "oferta-sobremesa",
+      "pergunta": 9,
+      "frente": "outra",
+      "area": "adicionais",
+      "nivel": 2,
+      "forma_de_fruta_baixa": "oferta ou combo ausente",
+      "fruta_baixa": true,
+      "acao": "Testar uma sobremesa que viaje bem, sozinha ou em combo com o prato.",
+      "motivo": "Nenhuma das 11 linhas do cardápio tem nome ou categoria de sobremesa (busca por palavras escolhidas por esta análise). A lista de 16 itens da Campanha Inteligente também não.",
+      "dado_e_valor": [
+        {
+          "rotulo": "linhas de sobremesa",
+          "valor": 0,
+          "periodo": "cardápio do app em 30/11/2026",
+          "campo": "regiao.lojas[loja].cardapio[]"
+        }
+      ],
+      "periodo": "cardápio do app em 30/11/2026",
+      "peca": "Processo - Cardapio Topo, Isca e Ancora",
+      "classe_da_fonte": "opinião de Bia Fraga",
+      "o_que_a_fonte_diz": "oferecer bebida, sobremesa e porção de entrada na montagem",
+      "outras_fontes": [
+        {
+          "peca": "Processo - Ajustes por Segmento",
+          "classe_da_fonte": "oficial do iFood",
+          "o_que_a_fonte_diz": "texto do iFood de 2024, atualizado em 2025, sem número: sobremesa vende como combo com o prato"
+        }
+      ],
+      "indicador": "vendas de sobremesa em 7 dias",
+      "como_calcular": "soma de vendas dos itens de periodos.7d.cardapio.itens com nome de sobremesa",
+      "calculo": {
+        "funcao": "vendas_por_palavra",
+        "parametros": {
+          "periodo": "7d",
+          "regex": "sobremesa|doce|brownie|pudim|sorvete|acai|churros|bolo|mousse|torta"
+        }
+      },
+      "unidade": "vendas",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 0,
+      "indicadores_de_apoio": [
+        {
+          "nome": "ticket médio em 7 dias",
+          "como_calcular": "campo periodos.7d.vendas.ticket_medio",
+          "calculo": {
+            "funcao": "campo",
+            "parametros": {
+              "caminho": "periodos.7d.vendas.ticket_medio"
+            }
+          },
+          "unidade": "R$",
+          "dias_para_medir": 8,
+          "valor_de_partida": 55.85,
+          "fonte": "coleta"
+        },
+        {
+          "nome": "linhas de sobremesa no cardápio (precisa de estudo da região novo)",
+          "como_calcular": "conta no cardápio do app",
+          "calculo": {
+            "funcao": "itens_com_palavra",
+            "parametros": {
+              "regex": "sobremesa|doce|brownie|pudim|sorvete|acai|churros|bolo|mousse|torta"
+            }
+          },
+          "unidade": "linhas",
+          "dias_para_medir": 8,
+          "valor_de_partida": 0,
+          "fonte": "estudo_da_regiao"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "O ganho não tem número na base. O ticket muda por outros motivos.",
+        "O cardápio foi lido com a loja fechada; item escondido naquela hora não aparece."
+      ],
+      "custo_ou_limite": "Pede produto, estoque e embalagem.",
+      "falta": [
+        "custo da sobremesa",
+        "se a cozinha consegue fazer"
+      ],
+      "texto_para_o_dono": {
+        "fazer": "Testar uma sobremesa que chegue bem na entrega, sozinha ou junto com o prato.",
+        "porque": "Não há sobremesa no cardápio lido nem na lista da Campanha Inteligente.",
+        "cuidado": "Não há número de ganho. O cardápio foi lido com a loja fechada.",
+        "medir": "vendas de sobremesa em 7 dias"
+      },
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 2
+    },
+    {
       "id": "c1795901710537:atrasos-e-chamados",
       "chave": "atrasos-e-chamados",
       "pergunta": 1,
@@ -597,7 +711,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 2
+      "numero": 3
     },
     {
       "id": "c1795901710537:campanhas-ci-sem-participar",
@@ -725,7 +839,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 3
+      "numero": 4
     },
     {
       "id": "c1795901710537:recuperar-clientes-perdidos",
@@ -871,7 +985,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 4
+      "numero": 5
     },
     {
       "id": "c1795901710537:visitas-abaixo-da-concorrencia",
@@ -1039,7 +1153,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 5
+      "numero": 6
     },
     {
       "id": "c1795901710537:dia-fraco-monday",
@@ -1122,7 +1236,89 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 6
+      "numero": 7
+    },
+    {
+      "id": "c1795901710537:descricao-numero-de-pessoas",
+      "chave": "descricao-numero-de-pessoas",
+      "pergunta": 7,
+      "frente": "outra",
+      "area": "cardapio",
+      "nivel": 3,
+      "forma_de_fruta_baixa": null,
+      "fruta_baixa": false,
+      "acao": "Escrever em cada prato quantas pessoas ele serve (e o peso, onde faltar). Começar pelos mais vendidos.",
+      "motivo": "3 de 3 linhas de comida não dizem em lugar nenhum quantas pessoas servem (busca por 'pessoa', 'serve', 'individual', 'casal' ou 'família' no nome, na descrição e no selo).",
+      "dado_e_valor": [
+        {
+          "rotulo": "linhas de comida sem número de pessoas",
+          "valor": 3,
+          "periodo": "cardápio do app em 30/11/2026",
+          "campo": "regiao.lojas[loja].cardapio[].descricao"
+        },
+        {
+          "rotulo": "linhas de comida",
+          "valor": 3,
+          "periodo": "cardápio do app em 30/11/2026",
+          "campo": "regiao.lojas[loja].cardapio[]"
+        }
+      ],
+      "periodo": "cardápio do app em 30/11/2026",
+      "peca": "Processo - Cardapio Topo, Isca e Ancora",
+      "classe_da_fonte": "opinião de Raphael Silva",
+      "o_que_a_fonte_diz": "descrição com gramatura e número de pessoas",
+      "outras_fontes": [],
+      "indicador": "% das visitas que chegam a sacola, 7 dias",
+      "como_calcular": "campo periodos.7d.cardapio.funil.sua_loja.sacola.pct_das_visitas",
+      "calculo": {
+        "funcao": "campo",
+        "parametros": {
+          "caminho": "periodos.7d.cardapio.funil.sua_loja.sacola.pct_das_visitas"
+        }
+      },
+      "unidade": "%",
+      "fonte_do_indicador": "coleta",
+      "valor_de_partida": 36.56,
+      "indicadores_de_apoio": [
+        {
+          "nome": "linhas de comida sem número de pessoas (precisa de estudo da região novo)",
+          "como_calcular": "conta no cardápio do app",
+          "calculo": {
+            "funcao": "itens_comida_sem_pessoas",
+            "parametros": {}
+          },
+          "unidade": "linhas",
+          "dias_para_medir": 8,
+          "valor_de_partida": 3,
+          "fonte": "estudo_da_regiao"
+        }
+      ],
+      "dias_para_medir": 8,
+      "regra_de_leitura": {
+        "tipo": "sem regra na base",
+        "texto": "sem regra na base",
+        "como_comparar": "A mesma loja contra ela mesma, em período do mesmo tamanho (Processo - Referência de Comparação)."
+      },
+      "contrapontos": [
+        "Na sacola a loja está acima da concorrência em 6 de 6 períodos lidos (7 dias: 36,6% contra 24,1%; 30 dias: 37,4% contra 25,2%). Esse dado enfraquece a ideia de que a descrição atrapalha a sacola.",
+        "O funil muda por muitos motivos; a mudança de texto sozinha pode não aparecer."
+      ],
+      "custo_ou_limite": "Só tempo de escrever.",
+      "falta": [],
+      "texto_para_o_dono": {
+        "fazer": "Escrever quantas pessoas serve nos pratos que não dizem isso, começando pelos que mais vendem.",
+        "porque": "3 de 3 pratos do cardápio não dizem isso em lugar nenhum: nem no nome, nem na descrição, nem em selo do aplicativo.",
+        "cuidado": "A loja já leva mais gente à sacola que a concorrência em 6 de 6 períodos; o ganho pode ser pequeno.",
+        "medir": "de cada 100 visitas, quantas põem item na sacola"
+      },
+      "data_de_medir": "2026-12-06",
+      "data_de_medir_e_prevista": true,
+      "decisao_do_dono": null,
+      "data_da_acao": null,
+      "nota_do_dono": null,
+      "registro_de_decisoes": [],
+      "decisoes_em_analises_anteriores": [],
+      "numero": 8
     },
     {
       "id": "c1795901710537:revisar-item:1x pizza grande (8 fatias): 1/2 calabresa + 1/2 frango c/ requeijao",
@@ -1235,7 +1431,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 7
+      "numero": 9
     },
     {
       "id": "c1795901710537:conferir-margem-das-promocoes",
@@ -1454,7 +1650,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 8
+      "numero": 10
     },
     {
       "id": "c1795901710537:revisao-para-pedido",
@@ -1579,7 +1775,7 @@
       "nota_do_dono": null,
       "registro_de_decisoes": [],
       "decisoes_em_analises_anteriores": [],
-      "numero": 9
+      "numero": 11
     }
   ]
 }

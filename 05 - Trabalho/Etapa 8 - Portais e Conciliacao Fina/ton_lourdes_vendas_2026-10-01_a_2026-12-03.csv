@@ -1,0 +1,94 @@
+﻿data;hora;origem;forma;bandeira;valor_bruto;taxa;valor_liquido;status
+29 nov. 2026;00:18;Maquininha;Crédito 1x;visa;55.00;-3.29;51.71;Aprovada
+29 nov. 2026;00:10;Wilkson da Silva Barnabe;Pix;pix;74.00;-0.73;73.27;Aprovada
+29 nov. 2026;00:01;Maquininha;Débito;visa;47.00;-1.41;45.59;Aprovada
+28 nov. 2026;23:52;Maquininha;Débito;mastercard;48.00;-1.44;46.56;Aprovada
+28 nov. 2026;22:40;Maquininha;Crédito 1x;mastercard;28.00;-1.68;26.32;Aprovada
+27 nov. 2026;22:40;Tales Dimitri Gomes da Silva;Pix;pix;57.24;-0.56;56.68;Aprovada
+27 nov. 2026;22:40;Aleksandra Bueno de Oliveira;Pix;pix;5.00;-0.04;4.96;Aprovada
+25 nov. 2026;23:15;Maquininha;Crédito 1x;mastercard;64.00;-3.83;60.17;Aprovada
+25 nov. 2026;20:00;Maquininha;Crédito 1x;mastercard;34.00;-2.04;31.96;Aprovada
+24 nov. 2026;22:25;CLEVANSOSTENIS DA SILVA BARBOSA;Pix;pix;94.00;-0.93;93.07;Aprovada
+22 nov. 2026;22:51;Maquininha;Crédito 1x;visa;71.00;-4.25;66.75;Aprovada
+22 nov. 2026;21:34;Maquininha;Débito;mastercard;51.50;-1.54;49.96;Aprovada
+22 nov. 2026;21:26;Maquininha;Crédito 1x;visa;47.00;-2.82;44.18;Aprovada
+22 nov. 2026;20:42;Maquininha;Crédito 1x;visa;45.20;-2.71;42.49;Aprovada
+22 nov. 2026;19:00;SUAN CAIQUE DE FARIAS GOMES;Pix;pix;41.00;-0.40;40.60;Aprovada
+20 nov. 2026;23:11;Maquininha;Débito;elo;61.00;-2.43;58.57;Aprovada
+19 nov. 2026;20:55;Maquininha;Débito;mastercard;53.00;-1.58;51.42;Aprovada
+19 nov. 2026;18:58;RODRIGO BARBOSA MACHADO LOPES;Pix;pix;49.00;-0.48;48.52;Aprovada
+18 nov. 2026;22:39;Maquininha;Crédito 1x;mastercard;53.00;-3.17;49.83;Aprovada
+18 nov. 2026;21:58;Maquininha;Crédito 1x;mastercard;52.70;-3.16;49.54;Aprovada
+18 nov. 2026;20:29;Maquininha;Débito;mastercard;32.00;-0.96;31.04;Aprovada
+18 nov. 2026;18:31;Maquininha;Débito;visa;38.00;-1.14;36.86;Aprovada
+15 nov. 2026;23:24;Maquininha;Crédito 1x;visa;50.00;-3.00;47.00;Aprovada
+15 nov. 2026;23:12;Maquininha;Crédito 1x;mastercard;31.00;-1.86;29.14;Aprovada
+15 nov. 2026;22:28;Maquininha;Crédito 1x;mastercard;53.00;-3.17;49.83;Aprovada
+15 nov. 2026;21:46;CLEVANSOSTENIS DA SILVA BARBOSA;Pix;pix;48.00;-0.47;47.53;Aprovada
+15 nov. 2026;20:06;RONALDO BATISTA SANTOS;Pix;pix;55.00;-0.54;54.46;Aprovada
+15 nov. 2026;19:44;Maquininha;Crédito 1x;mastercard;26.10;-1.56;24.54;Aprovada
+10 nov. 2026;19:53;Maquininha;Crédito 1x;mastercard;90.00;-5.39;84.61;Aprovada
+09 nov. 2026;00:09;Maquininha;Débito;mastercard;80.00;-2.39;77.61;Aprovada
+08 nov. 2026;21:00;HUMBERTO DOUGLAS DA SILVA;Pix;pix;2.00;-0.01;1.99;Aprovada
+08 nov. 2026;20:59;Aleksandra Bueno de Oliveira;Pix;pix;2.00;-0.01;1.99;Aprovada
+08 nov. 2026;19:42;Carlos Eduardo Alves Dos Santos;Pix;pix;30.00;-0.29;29.71;Aprovada
+08 nov. 2026;19:08;Rogério Correia Alves;Pix;pix;72.90;-0.72;72.18;Aprovada
+08 nov. 2026;18:59;DIEGO GOMES DE LIMA;Pix;pix;34.00;-0.33;33.67;Aprovada
+07 nov. 2026;22:22;MOISES BARBOSA DA SILVA;Pix;pix;49.00;-0.48;48.52;Aprovada
+07 nov. 2026;19:55;Maquininha;Crédito 1x;mastercard;47.00;-2.82;44.18;Aprovada
+07 nov. 2026;19:28;Maquininha;Crédito 1x;mastercard;51.00;-3.05;47.95;Aprovada
+07 nov. 2026;19:02;Maquininha;Crédito 1x;mastercard;144.00;-8.63;135.37;Aprovada
+06 nov. 2026;23:21;Maquininha;Débito;visa;31.00;-0.93;30.07;Aprovada
+05 nov. 2026;21:40;FLAVIO MANOEL MATIAS DA SILVA;Pix;pix;48.00;-0.47;47.53;Aprovada
+05 nov. 2026;20:33;Maquininha;Crédito 1x;mastercard;26.10;-1.56;24.54;Aprovada
+02 nov. 2026;22:06;JOHN VICTOR DE LIMA FERREIRA;Pix;pix;57.00;-0.56;56.44;Aprovada
+02 nov. 2026;21:59;CESAR HENRIQUE DOS SANTOS ALVES;Pix;pix;55.00;-0.54;54.46;Aprovada
+02 nov. 2026;21:13;Maquininha;Crédito 1x;mastercard;43.00;-2.58;40.42;Aprovada
+01 nov. 2026;20:23;Maquininha;Crédito 1x;mastercard;81.00;-4.85;76.15;Aprovada
+01 nov. 2026;20:20;Maquininha;Crédito 1x;mastercard;51.00;-3.05;47.95;Aprovada
+01 nov. 2026;19:36;Maquininha;Débito;elo;78.00;-3.11;74.89;Aprovada
+29 out. 2026;22:19;Maquininha;Débito;mastercard;44.20;-1.32;42.88;Aprovada
+29 out. 2026;20:28;Maquininha;Crédito 1x;mastercard;48.00;-2.88;45.12;Aprovada
+29 out. 2026;19:45;Maquininha;Crédito 1x;visa;156.00;-9.34;146.66;Aprovada
+28 out. 2026;22:38;Maquininha;Débito;visa;51.00;-1.52;49.48;Aprovada
+28 out. 2026;19:50;Maquininha;Crédito 1x;visa;44.20;-2.65;41.55;Aprovada
+27 out. 2026;21:17;Maquininha;Crédito 1x;mastercard;47.40;-2.84;44.56;Aprovada
+25 out. 2026;23:59;MACKELLY VICTORIA OLIVEIRA PEREIRA;Pix;pix;43.00;-0.42;42.58;Aprovada
+25 out. 2026;23:25;63 835 914 EDMILSON JOSE DA SILVA;Pix;pix;62.00;-0.61;61.39;Aprovada
+25 out. 2026;20:36;Maquininha;Débito;mastercard;83.60;-2.50;81.10;Aprovada
+25 out. 2026;00:07;CARLOS HENRIQUE AURINO DA SILVA;Pix;pix;3.00;-0.02;2.98;Aprovada
+24 out. 2026;23:54;Jose Adeildo da Silva;Pix;pix;15.00;-0.14;14.86;Aprovada
+24 out. 2026;20:54;Maquininha;Crédito 1x;mastercard;61.00;-3.65;57.35;Aprovada
+24 out. 2026;19:40;Maquininha;Crédito 1x;visa;113.00;-6.77;106.23;Aprovada
+23 out. 2026;23:35;Maquininha;Crédito 1x;visa;46.00;-2.76;43.24;Aprovada
+22 out. 2026;23:17;Lucas Pereira da Silva;Pix;pix;61.00;-0.60;60.40;Aprovada
+22 out. 2026;22:43;Suellen Maria Lima de Oliveira;Pix;pix;24.00;-0.23;23.77;Aprovada
+22 out. 2026;22:43;Maquininha;Crédito 1x;mastercard;24.00;-1.44;22.56;Aprovada
+22 out. 2026;18:51;Maquininha;Débito;visa;53.00;-1.58;51.42;Aprovada
+21 out. 2026;23:17;Maquininha;Crédito 1x;mastercard;49.10;-2.94;46.16;Aprovada
+21 out. 2026;19:43;Maquininha;Crédito 1x;mastercard;49.00;-2.94;46.06;Aprovada
+20 out. 2026;22:47;Maquininha;Débito;mastercard;64.00;-1.91;62.09;Aprovada
+18 out. 2026;20:08;Maquininha;Crédito 1x;visa;42.40;-2.54;39.86;Aprovada
+18 out. 2026;19:50;Maquininha;Crédito 1x;mastercard;59.00;-3.53;55.47;Aprovada
+18 out. 2026;18:33;Maquininha;Débito;elo;42.60;-1.70;40.90;Aprovada
+17 out. 2026;21:57;Maquininha;Crédito 1x;visa;45.00;-2.70;42.30;Aprovada
+15 out. 2026;20:53;LUCAS PEREIRA DA SILVA;Pix;pix;9.00;-0.08;8.92;Aprovada
+14 out. 2026;19:55;Maquininha;Débito;mastercard;51.60;-1.54;50.06;Aprovada
+12 out. 2026;23:12;Maquininha;Débito;visa;47.00;-1.41;45.59;Aprovada
+12 out. 2026;19:19;Maquininha;Débito;mastercard;37.00;-1.11;35.89;Aprovada
+12 out. 2026;18:51;Maquininha;Débito;visa;54.20;-1.62;52.58;Aprovada
+11 out. 2026;21:35;Maquininha;Crédito 1x;visa;113.20;-6.78;106.42;Aprovada
+10 out. 2026;22:44;Maquininha;Débito;mastercard;47.60;-1.42;46.18;Aprovada
+10 out. 2026;21:09;Maquininha;Débito;mastercard;27.90;-0.83;27.07;Aprovada
+10 out. 2026;19:53;RONNIELY CLAUDIO DE JESUS LIMA;Pix;pix;49.00;-0.48;48.52;Aprovada
+08 out. 2026;19:35;Maquininha;Débito;elo;47.00;-1.88;45.12;Aprovada
+07 out. 2026;21:06;Maquininha;Débito;mastercard;45.00;-1.35;43.65;Aprovada
+07 out. 2026;19:52;HUMBERTO DOUGLAS DA SILVA;Pix;pix;3.00;-0.02;2.98;Aprovada
+07 out. 2026;19:47;Maquininha;Crédito 1x;mastercard;100.00;-5.99;94.01;Aprovada
+06 out. 2026;23:23;Maquininha;Débito;mastercard;6.00;-0.18;5.82;Aprovada
+05 out. 2026;00:14;JOSE ERIC SEVERO FEITOZA;Pix;pix;51.00;-0.50;50.50;Aprovada
+05 out. 2026;00:00;Maquininha;Débito;mastercard;51.00;-1.52;49.48;Aprovada
+04 out. 2026;23:34;Maquininha;Crédito 1x;mastercard;50.00;-3.00;47.00;Aprovada
+04 out. 2026;21:11;Maquininha;Débito;visa;40.00;-1.20;38.80;Aprovada
+04 out. 2026;19:05;Maquininha;Crédito 1x;mastercard;64.00;-3.83;60.17;Aprovada
+03 out. 2026;21:40;Maquininha;Débito;mastercard;56.00;-1.67;54.33;Aprovada

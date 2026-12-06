@@ -1,8 +1,13 @@
 {
   "manifest_version": 3,
   "name": "Fruta Baixa — Coletor iFood (Gestão Certa)",
-  "version": "2.0.0",
-  "description": "Passa o pente fino nas abas do iFood abertas por você, envia direto para o Gestão Certa e fecha as abas.",
+  "version": "2.1.0",
+  "description": "Passa o pente fino nas abas do iFood (lojas, buscas e Portal do Parceiro) e envia direto para o Gestão Certa.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
   "permissions": [
     "tabs",
     "scripting",
@@ -11,12 +16,18 @@
   ],
   "host_permissions": [
     "https://www.ifood.com.br/*",
+    "https://portal.ifood.com.br/*",
     "http://127.0.0.1/*",
     "http://localhost/*",
     "https://app.gestaocerta.io/*"
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Coletar Abas iFood — Fruta Baixa"
+    "default_title": "Fruta Baixa (Uva) — Coletar iFood",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
   }
 }
