@@ -49,7 +49,7 @@ if (-not $SkipBackup) {
 
 Write-Host "`n=== 3. EMPACOTANDO E ENVIANDO CODIGO VERSIONADO PARA A VPS ===" -ForegroundColor Cyan
 $tmpTar = Join-Path $env:TEMP "gestaocerta_deploy_$(Get-Date -Format 'yyyyMMdd_HHmmss').tar.gz"
-& tar --exclude='.secrets' --exclude='data' --exclude='__pycache__' --exclude='*.pyc' --exclude='*.bak*' --exclude='*.db*' -czf $tmpTar -C $SourceDir .
+& tar --exclude='.git' --exclude='.secrets' --exclude='data' --exclude='__pycache__' --exclude='*.pyc' --exclude='*.bak*' --exclude='*.db*' -czf $tmpTar -C $SourceDir .
 if ($LASTEXITCODE -ne 0) { throw "Falha ao criar pacote tar.gz local." }
 
 & scp -i $SshKey $tmpTar "${VpsHost}:/tmp/gestaocerta_deploy.tar.gz"
@@ -78,8 +78,8 @@ if [ "$HTTP_LOCAL" != "200" ]; then
 fi
 echo "Healthcheck VPS OK (service=$STATUS, http_local=$HTTP_LOCAL)"
 '@
-$remoteCmdUnix = $remoteCmd.Replace("`r`n", "`n")
-$remoteCmdUnix | & ssh -i $SshKey -o BatchMode=yes -o ConnectTimeout=10 $VpsHost "bash -s"
+# Windows PowerShell can append CRLF when piping to ssh.exe.
+$remoteCmd | & ssh -i $SshKey -o BatchMode=yes -o ConnectTimeout=10 $VpsHost "sed 's/\r$//' | bash -s"
 if ($LASTEXITCODE -ne 0) { throw "Erro na aplicacao ou healthcheck interno na VPS!" }
 
 Write-Host "`n=== 5. VALIDANDO URL PUBLICA E SINCRONIZANDO GITHUB / ESPELHO ===" -ForegroundColor Cyan
@@ -88,25 +88,6 @@ if ($httpPublic -ne "200") {
     throw "ALERTA: https://app.gestaocerta.io/ retornou HTTP $httpPublic!"
 }
 Write-Host "URL publica https://app.gestaocerta.io/ -> HTTP $httpPublic OK" -ForegroundColor Green
-
-# Atualiza a copia descompactada que o Brave da loja ja utiliza.
-$chatInstalado = Join-Path ([Environment]::GetFolderPath('UserProfile')) 'Downloads/Extensao_Chat_Monavi'
-$chatFonte = Join-Path $SourceDir 'extensao_chat'
-$manifestLocal = Join-Path $chatInstalado 'manifest.json'
-if (Test-Path -LiteralPath $manifestLocal -PathType Leaf) {
-    $nomeLocal = (Get-Content -Raw -Encoding UTF8 -LiteralPath $manifestLocal | ConvertFrom-Json).name
-    $nomeFonte = (Get-Content -Raw -Encoding UTF8 -LiteralPath (Join-Path $chatFonte 'manifest.json') | ConvertFrom-Json).name
-    if ($nomeLocal -eq $nomeFonte) {
-        foreach ($arquivo in (Get-ChildItem -LiteralPath $chatFonte -File | Sort-Object { $_.Name -eq 'manifest.json' })) {
-            $destino = Join-Path $chatInstalado $arquivo.Name
-            Copy-Item -LiteralPath $arquivo.FullName -Destination $destino -Force
-            if ((Get-FileHash -LiteralPath $destino).Hash -ne (Get-FileHash -LiteralPath $arquivo.FullName).Hash) {
-                throw "Falha ao conferir extensao local: $destino"
-            }
-        }
-        Write-Host "Extensao da loja atualizada no disco. Clique em Atualizar no popup do Brave."
-    }
-}
 
 if (-not $SkipGitPush -and -not $AllowDirty) {
     Write-Host "Sincronizando commit com GitHub (origin/main)..." -ForegroundColor Cyan
