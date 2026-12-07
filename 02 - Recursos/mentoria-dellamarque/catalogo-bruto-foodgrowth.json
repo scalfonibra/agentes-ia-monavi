@@ -1,0 +1,735 @@
+{
+  "coletado_em": "2026-12-07",
+  "painel_bloqueados": [
+    {
+      "modulo": "Treinamento FotoRAD",
+      "status": "Bloqueado (Liberar gravação)"
+    }
+  ],
+  "skills_zips": {
+    "operar-notebooklm": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\operar-notebooklm.zip",
+      "size_bytes": 39931,
+      "sha256": "13c15d6f0c41dc70611a4c8be97003ab39c7e486c897ee8feaddc87d7c542a27",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\operar-notebooklm",
+      "files_count": 9,
+      "sample_files": [
+        "operar-notebooklm/LEIA-ME.md",
+        "operar-notebooklm/SKILL.md",
+        "operar-notebooklm/references/cadernos.md",
+        "operar-notebooklm/references/conta-e-limites.md",
+        "operar-notebooklm/references/criar-material-estudio.md",
+        "operar-notebooklm/references/fontes.md",
+        "operar-notebooklm/references/organizar.md",
+        "operar-notebooklm/references/perguntar.md",
+        "operar-notebooklm/references/pesquisar-na-internet.md"
+      ]
+    },
+    "alinhar-expectativa": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\alinhar-expectativa.zip",
+      "size_bytes": 3757,
+      "sha256": "34f35566c26a486e4052fe98a15011f40e54cd8de0b7b0a5d4ff96e511f510cf",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\alinhar-expectativa",
+      "files_count": 1,
+      "sample_files": [
+        "alinhar-expectativa/SKILL.md"
+      ]
+    },
+    "conexao-cardapio-web": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\conexao-cardapio-web.zip",
+      "size_bytes": 98710,
+      "sha256": "e7cc808893b4ae6255fd672ddbf81d1d3ae3b36416ef1dbb4c15ab68897342a5",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\conexao-cardapio-web",
+      "files_count": 53,
+      "sample_files": [
+        "Conex├úo Card├ípio Web/",
+        "Conex├úo Card├ípio Web/INSTALL.md",
+        "Conex├úo Card├ípio Web/LEIA-ME.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Documenta├º├úo/",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Documenta├º├úo/Como Usar.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Documenta├º├úo/Mapa de Endpoints.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Documenta├º├úo/API Integradores - Criar Pedido.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Documenta├º├úo/Sobre a API.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Configura├º├╡es/",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Configura├º├╡es/requirements.txt",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Configura├º├╡es/clientes.json",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Configura├º├╡es/conexao.py",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/SKILL.md",
+        "Conex├úo Card├ípio Web/conexao-cardapio-web/Ferramentas/"
+      ]
+    },
+    "executar-fotorad": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\executar-fotorad.zip",
+      "size_bytes": 40949,
+      "sha256": "b01de1e1e2428051a432d582b79fb37bd93ebfd9f3a7f4dfa413b77de22ebf1b",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\executar-fotorad",
+      "files_count": 10,
+      "sample_files": [
+        "executar-fotorad/LEIA-ME.md",
+        "executar-fotorad/SKILL.md",
+        "executar-fotorad/Referencias/Realismo de Pessoa.md",
+        "executar-fotorad/Referencias/Subtipos de Foto.md",
+        "executar-fotorad/Referencias/Pessoa + Produto.md",
+        "executar-fotorad/Referencias/Linguagem do Prompt.md",
+        "executar-fotorad/Referencias/Fidelidade ao Produto.md",
+        "executar-fotorad/Referencias/Estetica e Proibicoes Visuais.md",
+        "executar-fotorad/Referencias/Banner.md",
+        "executar-fotorad/Referencias/Esquema do Prompt.md"
+      ]
+    },
+    "conexao-instagram": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\conexao-instagram.zip",
+      "size_bytes": 7051,
+      "sha256": "48c8bdc32655f62821adff284a3ab9aac6a4f254768b03125f23706817a6e775",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\conexao-instagram",
+      "files_count": 3,
+      "sample_files": [
+        "conexao-instagram/",
+        "conexao-instagram/Manual - Conexao Instagram.md",
+        "conexao-instagram/config.exemplo.json"
+      ]
+    },
+    "meta-ads": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\meta-ads.zip",
+      "size_bytes": 36954,
+      "sha256": "8d78c9ad14cefeacb29d63b6b770b60bb63f31adfd257144d1a1edb0659af5a3",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\meta-ads",
+      "files_count": 13,
+      "sample_files": [
+        "meta-ads/LEIA-ME.md",
+        "meta-ads/config.exemplo.json",
+        "meta-ads/Manual - Conexao Meta.md",
+        "meta-ads/analisar-campanha-meta-ads/SKILL.md",
+        "meta-ads/analisar-campanha-meta-ads/references/comandos-graph-api.md",
+        "meta-ads/analisar-campanha-meta-ads/references/metricas-e-decisoes.md",
+        "meta-ads/analisar-campanha-meta-ads/scripts/meta_ads_read.py",
+        "meta-ads/gerenciar-campanha-meta-ads/SKILL.md",
+        "meta-ads/gerenciar-campanha-meta-ads/examples/plano-campanha.json",
+        "meta-ads/gerenciar-campanha-meta-ads/references/edge-cases.md",
+        "meta-ads/gerenciar-campanha-meta-ads/references/operacoes-graph-api.md",
+        "meta-ads/gerenciar-campanha-meta-ads/references/plano-e-objetivos.md",
+        "meta-ads/gerenciar-campanha-meta-ads/scripts/meta_ads_write.py"
+      ]
+    },
+    "programar-execucoes": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\programar-execucoes.zip",
+      "size_bytes": 11597,
+      "sha256": "4d569a5e4a3fa803b112383c442874451026dd0342c0ebdc47a9b4c32ba99147",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\programar-execucoes",
+      "files_count": 5,
+      "sample_files": [
+        "programar-execucoes/SKILL.md",
+        "programar-execucoes/LEIA-ME.md",
+        "programar-execucoes/scripts/executar_execucao.py",
+        "programar-execucoes/scripts/programar_execucoes.py",
+        "programar-execucoes/references/compatibilidade.md"
+      ]
+    },
+    "coletar-relatorio-ifood": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\coletar-relatorio-ifood.zip",
+      "size_bytes": 9070,
+      "sha256": "c1046116897d113678556ebf5e8401d573468c34b5c885b5549a08269f82f5ad",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\coletar-relatorio-ifood",
+      "files_count": 7,
+      "sample_files": [
+        "coletar-relatorio-ifood/",
+        "coletar-relatorio-ifood/agents/",
+        "coletar-relatorio-ifood/references/",
+        "coletar-relatorio-ifood/LEIA-ME.md",
+        "coletar-relatorio-ifood/SKILL.md",
+        "coletar-relatorio-ifood/agents/openai.yaml",
+        "coletar-relatorio-ifood/references/procedimento-coleta.md"
+      ]
+    },
+    "plugin-dellos": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\plugin-dellos.zip",
+      "size_bytes": 162649,
+      "sha256": "48e0f048e65f4bee1b5e636506aa626abd2a47b8e637c0d461da6772d5a8a750",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\plugin-dellos",
+      "files_count": 78,
+      "sample_files": [
+        "LEIA-ME.md",
+        "agents/agente-haiku.md",
+        "agents/agente-opus.md",
+        "agents/agente-sonnet.md",
+        "output-styles/operador-sistema.md",
+        "templates/CLAUDE.md",
+        "templates/settings.json",
+        "templates/memory/MEMORY.md",
+        "templates/rules/constituicao.md",
+        "templates/rules/documentos.md",
+        "templates/rules/escrita.md",
+        "templates/rules/execucao.md",
+        "templates/rules/localizar-antes-de-criar.md",
+        "templates/rules/mapa.md",
+        "templates/rules/memoria.md"
+      ]
+    },
+    "escrever-whatsapp": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\escrever-whatsapp.zip",
+      "size_bytes": 11302,
+      "sha256": "93ecb99540cf80c46231882ecd439f2f1c281cd8e593a9950fdaa5700d42a4c1",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\escrever-whatsapp",
+      "files_count": 5,
+      "sample_files": [
+        "escrever-whatsapp/LEIA-ME.md",
+        "escrever-whatsapp/SKILL.md",
+        "escrever-whatsapp/references/configuracao.md",
+        "escrever-whatsapp/references/formatacao-whatsapp.md",
+        "escrever-whatsapp/references/modelo-de-perfil.md"
+      ]
+    },
+    "trafego-ia": {
+      "zip": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-pacotes-zip\\trafego-ia.zip",
+      "size_bytes": 129670,
+      "sha256": "60026a3f7326b8de099577acc0defefd1ddd63f0d5d4d136224967160f46063d",
+      "extracted_to": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\skills-extraidas\\trafego-ia",
+      "files_count": 22,
+      "sample_files": [
+        "trafego-ia/GUIA-CONEXAO-META.md",
+        "trafego-ia/LEIA-ME.md",
+        "trafego-ia/skills/analisar-campanha-meta-ads/SKILL.md",
+        "trafego-ia/skills/analisar-campanha-meta-ads/references/modelo-relatorio.md",
+        "trafego-ia/skills/iniciar-trabalho-de-trafego/SKILL.md",
+        "trafego-ia/skills/iniciar-trabalho-de-trafego/references/entrevista.md",
+        "trafego-ia/skills/iniciar-trabalho-de-trafego/references/estudo-da-conta.md",
+        "trafego-ia/skills/iniciar-trabalho-de-trafego/references/modelo-dados.json",
+        "trafego-ia/skills/iniciar-trabalho-de-trafego/references/modelo-historico.md",
+        "trafego-ia/skills/operar-meta-ads/SKILL.md",
+        "trafego-ia/skills/operar-meta-ads/references/armadilhas.md",
+        "trafego-ia/skills/operar-meta-ads/references/conexao-api.md",
+        "trafego-ia/skills/operar-meta-ads/references/conexao-mcp.md",
+        "trafego-ia/skills/operar-meta-ads/references/estrutura-do-trabalho.md",
+        "trafego-ia/skills/operar-meta-ads/references/legenda.md"
+      ]
+    }
+  },
+  "aulas": [
+    {
+      "aula": "01",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-01-transcricao.md",
+      "chars": 160787,
+      "words": 30144,
+      "old_sha256": null,
+      "new_sha256": "6614ac901d90022f5dc94c88d29198a45677eabdad4d07238bd42b1172dce4ec",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 01 - Infraestrutura de Agentes | Club",
+      "ytIds": [
+        "Rv3kPraCsmU"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 01 · Base\n Infraestrutura de Agentes\n A base de tudo: o que é um agente, como instalar o seu no computador e deixar ele pronto pra trabalhar no seu negócio.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 01\n Infraestrutura de Agentes\n A base de tudo: o que é um agente, como instalar o seu no computador e deixar ele pronto pra trabalhar no seu negócio.\n \n \n \n Como usar esta aula\n Assista no seu "
+    },
+    {
+      "aula": "02",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-02-transcricao.md",
+      "chars": 153790,
+      "words": 29188,
+      "old_sha256": null,
+      "new_sha256": "8851d8c724da3dc0e78057042dc1f19cf2d3b95cfe2154ae62fb4ee81d7517dc",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 02 - Extração de Conhecimento | Club",
+      "ytIds": [
+        "VaCgMkf54xs"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 02 · Base\n Extração de Conhecimento\n Como transformar vídeo, documento e material bruto em conhecimento que o seu agente usa pra trabalhar.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 02\n Extração de Conhecimento\n Como transformar vídeo, documento e material bruto em conhecimento que o seu agente usa pra trabalhar.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisa"
+    },
+    {
+      "aula": "03",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-03-transcricao.md",
+      "chars": 119330,
+      "words": 22223,
+      "old_sha256": null,
+      "new_sha256": "ef690ebcfc2ee3a54807e46e1c58c1cc4ab3d71d006c1b18c68d22be90acc1f8",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 03 - Visão, Estratégia e Tática | Club",
+      "ytIds": [
+        "ab8vAHdls-s"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 03 · Método\n Visão, Estratégia e Tática\n O esquema de direção que governa o agente: visão, estratégia e tática antes de qualquer execução.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 03\n Visão, Estratégia e Tática\n O esquema de direção que governa o agente: visão, estratégia e tática antes de qualquer execução.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisar ap"
+    },
+    {
+      "aula": "04",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-04-transcricao.md",
+      "chars": 166968,
+      "words": 31094,
+      "old_sha256": null,
+      "new_sha256": "f09c35b5087db44da6ea8e2d0ad43576cfb82b93c45039476a5c21f67a89be2b",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 04 - Execução Prática | Club",
+      "ytIds": [
+        "hdMvj3CKVto"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 04 · Método\n Execução Prática\n Colocando o agente pra executar de verdade: o método da aula anterior rodando na prática, com o Cardápio Web de exemplo.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 04\n Execução Prática\n Colocando o agente pra executar de verdade: o método da aula anterior rodando na prática, com o Cardápio Web de exemplo.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volt"
+    },
+    {
+      "aula": "05",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-05-transcricao.md",
+      "chars": 183934,
+      "words": 34070,
+      "old_sha256": null,
+      "new_sha256": "efb77ca2911290cfba623b676687cdd30ab0b4e802e962f09135052e8097a8fa",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 05 - Projeto - Mão na Massa | Club",
+      "ytIds": [
+        "8kjTExxpoKM"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 05 · Método\n Projeto - Mão na Massa\n Construindo um projeto completo com o agente, do zero ao funcionando.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 05\n Projeto - Mão na Massa\n Construindo um projeto completo com o agente, do zero ao funcionando.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisar aplicar.\n \n \n\n Contexto\n Tema: Método\n \n Palavras-chave: projeto, "
+    },
+    {
+      "aula": "06",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-06-transcricao.md",
+      "chars": 130962,
+      "words": 25101,
+      "old_sha256": null,
+      "new_sha256": "7ef1af3fe0602a31adbe90754d8a6dbb9ce9d3c25439c430d09d40d5e70b5162",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 06 - Segurança e Memória | Club",
+      "ytIds": [
+        "DQIuITVd2rI"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 06 · Segurança e Memória\n Segurança e Memória\n Como proteger seus dados e acessos, guardar tudo no GitHub e dar memória ao agente pra ele lembrar entre conversas.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 06\n Segurança e Memória\n Como proteger seus dados e acessos, guardar tudo no GitHub e dar memória ao agente pra ele lembrar entre conversas.\n \n \n \n Como usar esta aula\n Assista no seu rit"
+    },
+    {
+      "aula": "07",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-07-transcricao.md",
+      "chars": 129918,
+      "words": 24570,
+      "old_sha256": null,
+      "new_sha256": "eb44bda158f38f47aa40540028c7300f8af718df58362f751a487e0f2f7ab88f",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 07 - Conectando Plataforma de Cardápio ao Agente | Club",
+      "ytIds": [
+        "-MMFVzeC6zU"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 07 · Cardápio Web\n Conectando Plataforma de Cardápio ao Agente\n Primeira conexão do agente com a plataforma de cardápio: o agente começa a operar a sua loja.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 07\n Conectando Plataforma de Cardápio ao Agente\n Primeira conexão do agente com a plataforma de cardápio: o agente começa a operar a sua loja.\n \n \n \n Como usar esta aula\n Assista no seu ritmo "
+    },
+    {
+      "aula": "08",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-08-transcricao.md",
+      "chars": 134334,
+      "words": 24998,
+      "old_sha256": null,
+      "new_sha256": "1da2167628386595c8879a4fb6282c2611f5bfe352f2a36938b17faf396df64f",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 08 - Conectando Cardápio Web - Parte 02 | Club",
+      "ytIds": [
+        "SVoUL2AizM4"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 08 · Cardápio Web\n Conectando Cardápio Web - Parte 02\n Aprofundando a conexão com o Cardápio Web: mais operações da loja por comando, com segurança.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 08\n Conectando Cardápio Web - Parte 02\n Aprofundando a conexão com o Cardápio Web: mais operações da loja por comando, com segurança.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte q"
+    },
+    {
+      "aula": "09",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-09-transcricao.md",
+      "chars": 144614,
+      "words": 26923,
+      "old_sha256": null,
+      "new_sha256": "07fb5f9df531c2432fb399eeeec6ee6c62f7c45012e6f4b55c8d13a8f88b230b",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 09 - Conectando Cardápio Web - Final | Club",
+      "ytIds": [
+        "QhZxuNpKQY4"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 09 · Cardápio Web\n Conectando Cardápio Web - Final\n Fechando a conexão completa: a skill do Cardápio Web pronta e operando (a mesma que está na área de Skills).\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 09\n Conectando Cardápio Web - Final\n Fechando a conexão completa: a skill do Cardápio Web pronta e operando (a mesma que está na área de Skills).\n \n \n \n Como usar esta aula\n Assista no seu "
+    },
+    {
+      "aula": "10",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-10-transcricao.md",
+      "chars": 161419,
+      "words": 30265,
+      "old_sha256": null,
+      "new_sha256": "85ca9da0d7ced9cb198015da18324872fa76ee3b5709339f34a8abb521b62e7b",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 10 - Fábrica de Posts - Parte 01 | Club",
+      "ytIds": [
+        "eANGqGBEtqw"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 10 · Fábrica de Posts\n Fábrica de Posts - Parte 01\n Começando a fábrica de posts: o agente gerando imagem e publicação pro seu Instagram.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 10\n Fábrica de Posts - Parte 01\n Começando a fábrica de posts: o agente gerando imagem e publicação pro seu Instagram.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisar aplicar.\n \n \n\n"
+    },
+    {
+      "aula": "11",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-11-transcricao.md",
+      "chars": 113020,
+      "words": 21094,
+      "old_sha256": null,
+      "new_sha256": "ec4006476ef7872006157a8288fef6cab2ed5ee63a86e4aea53223f69938e90d",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 11 - Fábrica de Posts - Skill FotoRAD | Club",
+      "ytIds": [
+        "JwMicdNFbOc"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 11 · Fábrica de Posts\n Fábrica de Posts - Skill FotoRAD\n Continuando a fábrica de posts: a construção ao vivo da skill FotoRAD, que transforma a foto do seu produto num prompt profissional pra gerar a imagem no Google Flow.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 11\n Fábrica de Posts - Skill FotoRAD\n Continuando a fábrica de posts: a construção ao vivo da skill FotoRAD, que transforma a "
+    },
+    {
+      "aula": "12",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-12-transcricao.md",
+      "chars": 170100,
+      "words": 32524,
+      "old_sha256": null,
+      "new_sha256": "781b81be3021d618bf495f2afa304f5c5e039824198b4954cadb1ffb0b995592",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 12 - Processo Inicial + Tira Dúvidas | Club",
+      "ytIds": [
+        "c9uSZb_jOHI"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 12 · Mentoria\n Processo Inicial + Tira Dúvidas\n Reinstalação do agente do zero (Antigravity + plugin DellOS) e um tira-dúvidas ao vivo, aluno por aluno: banco de dados como base de qualquer sistema, como liberar tempo antes de trocar ferramenta, e como quebrar um projeto em funcionalidades pra direcionar o agente direito.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 12\n Processo Inicial + Tir"
+    },
+    {
+      "aula": "13",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-13-transcricao.md",
+      "chars": 163406,
+      "words": 30772,
+      "old_sha256": null,
+      "new_sha256": "27c6fac5dbcf81147ebb7331ae996d03588ee3edceb2e90cfe87c822b6fae8e0",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 13 - Fábrica de Posts - Conexão Supabase | Club",
+      "ytIds": [
+        "zvKdVI8KKHU"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 13 · Fábrica de Posts\n Fábrica de Posts - Conexão Supabase\n Construção ao vivo da Entrega 2 da Máquina de Post: conectar o agente ao Supabase pra guardar a foto do produto e devolver o link público que o Instagram exige pra postar. Manual de conexão testado, script de envio de foto sem precisar abrir navegador, e um bug real no bucket corrigido ao vivo.\n\n Aula\n \n \n \n \n \n \n \n \n \n"
+    },
+    {
+      "aula": "14",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-14-transcricao.md",
+      "chars": 150400,
+      "words": 28060,
+      "old_sha256": null,
+      "new_sha256": "267256e24cafe7c8aa950e2503f13ebc0ced5e714313b05a9891291df45c0c46",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 14 - Fábrica de Posts - Skill de Postar | Club",
+      "ytIds": [
+        "C81eHlh_Iqk"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 14 · Fábrica de Posts\n Fábrica de Posts - Skill de Postar\n Construção ao vivo da skill que publica direto no Instagram — o motor que posta foto, carrossel e story pela conta do aluno, fechando a Máquina de Post. Com tira-dúvidas ao vivo no começo do encontro.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 14\n Fábrica de Posts - Skill de Postar\n Construção ao vivo da skill que publica direto no "
+    },
+    {
+      "aula": "15",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-15-transcricao.md",
+      "chars": 154353,
+      "words": 29290,
+      "old_sha256": null,
+      "new_sha256": "a6bf0510e606f9350d70c2f7ce5eb9e2951f80603821d511ed167d2bb9977a59",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 15 - Fábrica de Posts - Programar Execuções | Club",
+      "ytIds": [
+        "OZZLaDfnQ9g"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 15 · Fábrica de Posts\n Fábrica de Posts - Programar Execuções\n Construção ao vivo da skill Programar Execuções: o mecanismo que deixa qualquer ação do agente rodando sozinha, uma vez ou de forma recorrente, no computador ou na VPS do aluno — sem precisar estar com o agente aberto. Fecha a Máquina de Post transformando o motor de publicação em fila automática. Com tira-dúvidas lo"
+    },
+    {
+      "aula": "16",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-16-transcricao.md",
+      "chars": 131889,
+      "words": 24797,
+      "old_sha256": null,
+      "new_sha256": "3550706b3f51042b81b5dffb7d33b5a1b70bce7112fbbc66862177a6cecf26c6",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 16 - Extração de Dados - iFood | Club",
+      "ytIds": [
+        "Lg113eR82ug"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 16 · Extração de Dados\n Extração de Dados - iFood\n Construção ao vivo da skill que entra no Portal do Parceiro do iFood pelo navegador do aluno e puxa os números da loja — vendas, ticket médio, clientes, conversão do cardápio, anúncios e repasse financeiro. O agente mapeia as telas sozinho, monta o processo e roda a coleta inteira em cerca de 7 minutos, achando de quebra dois er"
+    },
+    {
+      "aula": "17",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-17-transcricao.md",
+      "chars": 172685,
+      "words": 32497,
+      "old_sha256": null,
+      "new_sha256": "c0c3a7ec1a8e9818992ec23e68fe18e2d7006d67ca9e72ce92bb22d7d84b9e4a",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 17 - Otimização de Tráfego | Club",
+      "ytIds": [
+        "uZcTUnNoxTg"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 17 · Tráfego\n Otimização de Tráfego\n Encontro ao vivo de tráfego: o Della abre o gerenciador junto com os alunos, analisa a campanha real de cada um e mostra como ler os números pra decidir o que muda — público quente e frio, teste de criativo, campanha direta pra venda e o que cada métrica quer dizer. Fecha no papel do agente na operação: quem lê o dado e executa dentro do gere"
+    },
+    {
+      "aula": "18",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-18-transcricao.md",
+      "chars": 147886,
+      "words": 27378,
+      "old_sha256": "9769aaa0a7c69240ff4a317263c18f89212878f4ca9a2d29053fb1a0d15a7bb4",
+      "new_sha256": "9769aaa0a7c69240ff4a317263c18f89212878f4ca9a2d29053fb1a0d15a7bb4",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 18 - Agente de Atendimento: Orquestração e Piloto | Club",
+      "ytIds": [
+        "tDs5sjfJBSo"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 18 · Atendimento\n Agente de Atendimento: Orquestração e Piloto\n Encontro ao vivo em que o Della retoma com os alunos o projeto do agente de atendimento no WhatsApp. Ele conversa por voz com um agente orquestrador que coordena várias sessões de trabalho ao mesmo tempo: uma faz perguntas de decisão de produto, outra audita a ordem das entregas e outra prepara a infraestrutura do p"
+    },
+    {
+      "aula": "19",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-19-transcricao.md",
+      "chars": 109625,
+      "words": 20043,
+      "old_sha256": "b492201020882da4110362a5ff850061889919bfe296b7811e75629ba49b0a50",
+      "new_sha256": "b492201020882da4110362a5ff850061889919bfe296b7811e75629ba49b0a50",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 19 - Agente de Atendimento: Extração, Prompt e Teste | Club",
+      "ytIds": [
+        "QdrJlZQg4NM"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 19 · Atendimento\n Agente de Atendimento: Extração, Prompt e Teste\n Encontro ao vivo em que o Della avança o agente de atendimento para delivery. Ele monta um grupo de agentes no Codex, com um orquestrador que fala com os outros. Manda um contrato de investigação para extrair o padrão real de atendimento de uma operação de aluno, sem dados de cliente, e analisa o resultado, como "
+    },
+    {
+      "aula": "20",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-20-transcricao.md",
+      "chars": 64340,
+      "words": 11930,
+      "old_sha256": "329925bb6b985458dce3585bc0e4723d36ba9b75da4972d022e15bd82b2d0273",
+      "new_sha256": "329925bb6b985458dce3585bc0e4723d36ba9b75da4972d022e15bd82b2d0273",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 20 - Agente de Atendimento: Teste Coletivo e Vídeo com IA | Club",
+      "ytIds": [
+        "I_N6xhU5rds"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 20 · Atendimento\n Agente de Atendimento: Teste Coletivo e Vídeo com IA\n Encontro ao vivo em que o Della e os alunos trocam o que já construíram com agentes para delivery, como disparos pela API do WhatsApp, mensagens de utilidade que baixam o custo e acompanhamento automático de clientes. O Della mostra no Flow uma ferramenta que troca a pessoa e o produto em vídeos de gente com"
+    },
+    {
+      "aula": "21",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-21-transcricao.md",
+      "chars": 75495,
+      "words": 13667,
+      "old_sha256": "72ebdd7796368b8c5ed31fd4b6e6f85e4b45e5e286650dd746b216447aa63810",
+      "new_sha256": "72ebdd7796368b8c5ed31fd4b6e6f85e4b45e5e286650dd746b216447aa63810",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 21 - Agente de Atendimento: Arquitetura e Custo da API do WhatsApp | Club",
+      "ytIds": [
+        "3JauhQ3AtNA"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 21 · Atendimento\n Agente de Atendimento: Arquitetura e Custo da API do WhatsApp\n Encontro ao vivo, com poucos participantes, em que o Della desenha com a IA a arquitetura do agente de atendimento: uma versão inicial que tira dúvidas, consulta o cardápio e manda o link para o cliente pedir, e uma avançada que monta o pedido. Ele explica a nova cobrança da API oficial do WhatsApp,"
+    },
+    {
+      "aula": "22",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-22-transcricao.md",
+      "chars": 58818,
+      "words": 10903,
+      "old_sha256": "da7b9688c17675bd9809c9672eb723de038cef57845a6be5cd656af6a9db6b8d",
+      "new_sha256": "da7b9688c17675bd9809c9672eb723de038cef57845a6be5cd656af6a9db6b8d",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 22 - Agente de Atendimento: Resultado de Vendas, Tráfego e Teste ao Vivo | Club",
+      "ytIds": [
+        "6bFsP5YM2H4"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 22 · Atendimento\n Agente de Atendimento: Resultado de Vendas, Tráfego e Teste ao Vivo\n Encontro ao vivo em que um aluno mostra o resultado do atendente de WhatsApp no primeiro mês de uso: 209 conversas, 14,8% de conversão atribuída ao atendente e vendas pelo link, pelo site e por balcão ou portal depois da conversa. Em seguida o grupo analisa uma campanha de tráfego no gerenciad"
+    },
+    {
+      "aula": "23",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-23-transcricao.md",
+      "chars": 11375,
+      "words": 2148,
+      "old_sha256": "77ec8e34f6f01e8eb87a3072f4d235f2c7fde0b262b1f889c570378a550ab316",
+      "new_sha256": "77ec8e34f6f01e8eb87a3072f4d235f2c7fde0b262b1f889c570378a550ab316",
+      "unchanged_vs_existing": true,
+      "page_title": "Aula 23 - Agente de Atendimento: Anúncios Novos e Sessões Orquestradas | Club",
+      "ytIds": [
+        "NjR3oP5VNtU"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 23 · Atendimento\n Agente de Atendimento: Anúncios Novos e Sessões Orquestradas\n Encontro curto ao vivo em que o Della explica como saiu de custo por venda de R$ 150 a R$ 800 para R$ 27 no lançamento da imersão: criou hipóteses de público, escolheu cinco e fez três variações de anúncio para cada uma, em vez de reaproveitar anúncios antigos. Ele mostra uma sessão de agentes orques"
+    },
+    {
+      "aula": "24",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-24-transcricao.md",
+      "chars": 166823,
+      "words": 31312,
+      "old_sha256": null,
+      "new_sha256": "7aadf77fff58a5336eb32eb08bb8124f852d3a714963b577f737d6cdbda8ec00",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 24 - Encontro 1 da Temporada (26/10) | Club",
+      "ytIds": [
+        "nep3qe6Un0g"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 24 · Temporada\n Encontro 1 da Temporada (26/10)\n Club: Time de Vendas para Delivery, encontro 1: plano das 12 semanas.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 24\n Encontro 1 da Temporada (26/10)\n Club: Time de Vendas para Delivery, encontro 1: plano das 12 semanas.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisar aplicar.\n \n \n\n Contexto\n Tema: Temporada\n \n\n "
+    },
+    {
+      "aula": "25",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-25-transcricao.md",
+      "chars": 112001,
+      "words": 20714,
+      "old_sha256": null,
+      "new_sha256": "7e486fd19c2c1fe7eb8d34c605e88d031fc90fb613bb00c4942151ce2b6c209d",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 25 - Encontro 2 da Temporada (27/10) | Club",
+      "ytIds": [
+        "lu6BNY64Pp8"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 25 · Temporada\n Encontro 2 da Temporada (27/10)\n Club: Time de Vendas para Delivery, encontro 2: o Club com o agente de atendimento.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 25\n Encontro 2 da Temporada (27/10)\n Club: Time de Vendas para Delivery, encontro 2: o Club com o agente de atendimento.\n \n \n \n Como usar esta aula\n Assista no seu ritmo e volte na parte que precisar aplicar.\n \n \n\n Co"
+    },
+    {
+      "aula": "26",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-26-transcricao.md",
+      "chars": 151580,
+      "words": 28275,
+      "old_sha256": null,
+      "new_sha256": "6fdb3fbba500e8a11431bbe6eaf0df3003c76ca3355f56b7ee9d2a84373f081b",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 26 - Encontro semanal (03/11) | Club",
+      "ytIds": [
+        "dflpngoP89M"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 26 · Temporada\n Encontro semanal (03/11)\n Club: encontro ao vivo de 03/11, agentes de IA, contexto, banco de dados e rotinas. Um trecho com dado de cliente foi cortado. A tela compartilhada desta aula entra depois, se a gente recuperar.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 26\n Encontro semanal (03/11)\n Club: encontro ao vivo de 03/11, agentes de IA, contexto, banco de dados e rotinas."
+    },
+    {
+      "aula": "27",
+      "path": "E:\\Agentes IA Monavi\\02 - Recursos\\mentoria-dellamarque\\aulas\\aula-27-transcricao.md",
+      "chars": 115334,
+      "words": 21321,
+      "old_sha256": null,
+      "new_sha256": "e60c9223df9823b0e12df579f846c0dd4bd3d7602aa43ea10a3fb5cc14de3d56",
+      "unchanged_vs_existing": false,
+      "page_title": "Aula 27 - Encontro semanal (09/11) | Club",
+      "ytIds": [
+        "tkpVEtpR8rQ"
+      ],
+      "page_text_sample": "Home\n \n \n \n \n Aula 27 · Temporada\n Encontro semanal (09/11)\n Club: encontro ao vivo de 09/11, infraestrutura e o CRM de WhatsApp com atendente de IA. Os trechos em que aparecem chaves de acesso e gastos de conta foram cortados.\n\n Aula\n \n \n \n \n \n \n \n \n \n Aula 27\n Encontro semanal (09/11)\n Club: encontro ao vivo de 09/11, infraestrutura e o CRM de WhatsApp com atendente de IA. Os trechos em que apar"
+    }
+  ],
+  "fotorad_ytIds": {
+    "/agente/videos/encontro-1": [
+      "ffJWzhK8XCA"
+    ],
+    "/agente/videos/encontro-2": [
+      "rBkZ6pEcyvw"
+    ],
+    "/agente/videos/encontro-3": [
+      "MrmTp1XryAQ"
+    ],
+    "/agente/videos/encontro-4": [
+      "owW0_4KS_gI"
+    ],
+    "/agente/videos/encontro-5": [
+      "WZT9QDL5xU0"
+    ],
+    "/agente/videos/encontro-6": [
+      "DV890RdnA5k"
+    ]
+  },
+  "imersao_ytIds": [
+    "I_o7xBTQs3A",
+    "gd9aB1N5p1Y",
+    "rOWI6n5bz50",
+    "LCBbW-QlhiU",
+    "mKf9rdolwbo",
+    "fSUbeOU8P70",
+    "5zhG-8YnCto"
+  ],
+  "temporada_ytIds": [
+    "dflpngoP89M",
+    "tkpVEtpR8rQ",
+    "lu6BNY64Pp8",
+    "nep3qe6Un0g"
+  ],
+  "extra_links": [
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/alinhar-expectativa.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/conexao-cardapio-web.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/executar-fotorad.zip"
+    ],
+    [
+      "/club",
+      "Baixar material (.zip)",
+      "/club/skills/conexao-instagram.zip"
+    ],
+    [
+      "/club",
+      "Baixar pacote (.zip)",
+      "/club/skills/meta-ads.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/programar-execucoes.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/coletar-relatorio-ifood.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/operar-notebooklm.zip"
+    ],
+    [
+      "/club",
+      "Baixar plugin (.zip)",
+      "/club/skills/plugin-dellos.zip"
+    ],
+    [
+      "/club",
+      "Baixar skill (.zip)",
+      "/club/skills/escrever-whatsapp.zip"
+    ],
+    [
+      "/club",
+      "Baixar pacote (.zip)",
+      "/club/skills/trafego-ia.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/alinhar-expectativa.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/conexao-cardapio-web.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/executar-fotorad.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar material (.zip)",
+      "/club/skills/conexao-instagram.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar pacote (.zip)",
+      "/club/skills/meta-ads.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/programar-execucoes.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/coletar-relatorio-ifood.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/operar-notebooklm.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar plugin (.zip)",
+      "/club/skills/plugin-dellos.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar skill (.zip)",
+      "/club/skills/escrever-whatsapp.zip"
+    ],
+    [
+      "/club/skills",
+      "Baixar pacote (.zip)",
+      "/club/skills/trafego-ia.zip"
+    ]
+  ]
+}

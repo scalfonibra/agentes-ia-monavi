@@ -1,0 +1,9 @@
+{
+  "name": "dellos-base",
+  "description": "Kit base para iniciar um sistema de trabalho com agentes, memoria, skills, rules e sessao estruturada.",
+  "version": "3.0.0",
+  "author": {
+    "name": "FoodGrowth Club"
+  },
+  "homepage": "https://foodgrowth.com.br"
+}

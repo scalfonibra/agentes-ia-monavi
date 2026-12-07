@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coletar Relatório iFood"
+  short_description: "Puxa os números da sua loja no iFood, por loja e período"
+  default_prompt: "Use $coletar-relatorio-ifood para puxar o relatório de performance da minha loja no iFood."

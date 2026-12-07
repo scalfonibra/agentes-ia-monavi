@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T00:42:00-03:00",
+  "atualizado_em": "2026-12-07T15:22:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,13 +16,14 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Sessao encerrada em 2026-12-07 00:42: Chat Plano A corrigido ao vivo (iFood e 99Food 1o contato, status separado, loop 1s, prioridade humano, reuso chat), travas Rota Auto (4 pedidos/10min/+1 unico), bloqueio mistura de rotas no Despachar e KDS Cozinha sem alertas de entrega. Tudo publicado na VPS (commit a2af690, HTTP 200).",
-    "proximo_passo": "Na proxima abertura da loja: atualizar o robo no PC da pizzaria via Configuracoes -> Baixar Robo (versao a2af690) e acompanhar o atendimento.",
+    "ultima_acao": "Deploy unificado publicado na VPS (commit a742c61, backup app_2026-12-07_151957.db.gz, 111/111 testes OK + auditoria independente flash APROVADA): migrado CRM iFood/99Food do espelho para E:\\Banco de Dados Monavi\\app com lancador auto-update e topbar unificada + implementada distincao visual no Caixa entre Consolidado (Sim), Consolidado D+2 (Sim · D+2 / Nao informado) e Nao importado (validado ao vivo em 2026-12-06: 17 liquidados, 19 D+2 iFood e 48 nao importados 99Food).",
+    "proximo_passo": "Leonardo: (1) baixar tarefa 7001_3747136519936042_69 na 99Food e avisar 'baixei' para zerar os 48 pedidos de 06/12 (+5 de 05/12) e conferir pendencias (#16 Ton R$86, #29, #119, #43, #112/#113, Rede R$20/R$9); (2) antes das 18h no PC da loja, acessar Atendimento -> engrenagem -> 'Instalar Robo no PC (1a vez)' e rodar Instalar_Robo.bat.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
-      "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais"
+      "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
+      "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)"
     ],
     "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
@@ -34,18 +35,16 @@
     },
     "situacao_atual": {
       "status": "vigente",
-      "ultima_atualizacao": "2026-11-28",
+      "ultima_atualizacao": "2026-12-07",
       "pendencias": [
-        "Auditar batimento de canais e taxas (G05)",
-        "Limpeza visual do ERP (G06)",
-        "Importar materiais/skills da mentoria (G07)"
+        "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 13 versiculos operacionais pendentes no BMGC"
       ]
     },
     "gaps": {
       "status": "vigente",
-      "ultima_atualizacao": "2026-11-28",
+      "ultima_atualizacao": "2026-12-07",
       "pendencias": [
-        "Fase 1 (G02, G04, G03, G01) 100% concluida; proximo: G05 (Auditoria de batimento de canais e taxas)"
+        "G01-G09 100% concluidos em 2026-12-07; restam 13 versiculos operacionais detalhados na Arvore Biblica BMGC"
       ]
     },
     "caminho": {
@@ -73,22 +72,36 @@
       {
         "nome": "Projeto - Biblia Monavi e Gestao Certa",
         "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
-        "status": "em_execucao_paginas_1_a_3_publicadas_62_concluidos_17_pendentes",
+        "status": "em_execucao_paginas_1_a_3_publicadas_66_concluidos_13_pendentes",
         "dono": "Operador Principal T3",
         "devolver_para": "Leonardo",
-        "atualizado_em": "2026-12-03"
+        "atualizado_em": "2026-12-07"
       },
       {
         "nome": "Projeto - Engenheiro de Cardapio Monavi",
         "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
-        "status": "v2.53.5_em_producao_reavaliacao_7d_agendada_09_12",
+        "status": "v2.53.5_em_producao_regua_7_15_30d_agendada",
         "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
-        "atualizado_em": "2026-12-03"
+        "atualizado_em": "2026-12-07"
       }
     ]
   },
   "trabalhos": {
-    "em_andamento": []
+    "em_andamento": [
+      {
+        "nome": "CRM iFood e 99",
+        "pasta": "05 - Trabalho/CRM iFood e 99",
+        "status": "publicado_vps_aguardando_instalacao_pc",
+        "resumo": "Robos iFood/99Food separados, heartbeat por canal, robo_launcher.py auto-update, Instalar_Robo.bat e topbar unificada publicados na VPS (a742c61; backup app_2026-12-07_151957.db.gz); aguardando 1a instalacao no PC da loja.",
+        "atualizado_em": "2026-12-07"
+      },
+      {
+        "nome": "Inteligencia Proativa Monavi",
+        "pasta": "05 - Trabalho/Inteligencia Proativa Monavi",
+        "status": "ativo_rotina_semanal",
+        "atualizado_em": "2026-12-07"
+      }
+    ]
   },
   "compromissos_avulsos": []
 }

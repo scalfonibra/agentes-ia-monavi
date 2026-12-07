@@ -22,18 +22,18 @@ Status: preenchido e aprovado na pesquisa inicial em 2026-11-27 (`[usuario]`).
 
 ## Onde paramos
 
-**Fases 1 (`G01`–`G04`), 2 (`G05`–`G06`), Etapa 8 (`G08`) e Etapa 9 (`G09`) CONCLUIDAS (`v2.53.7` no ar).** Proximo passo oficial e a lista priorizada na Arvore Biblica do [Projeto - Biblia Monavi e Gestao Certa](file:///E:/Agentes%20IA%20Monavi/04%20-%20Projetos/Projeto%20-%20Biblia%20Monavi%20e%20Gestao%20Certa/README.md) (`BMGC`).
+**Fases 1 (`G01`–`G04`), 2 (`G05`–`G06`), 3 (`G07`), Etapa 8 (`G08`) e Etapa 9 (`G09`) CONCLUIDAS (`ff9434d` em produção).** Próximo passo oficial é a lista priorizada na Árvore Bíblica do [Projeto - Biblia Monavi e Gestao Certa](file:///E:/Agentes%20IA%20Monavi/04%20-%20Projetos/Projeto%20-%20Biblia%20Monavi%20e%20Gestao%20Certa/README.md) (`BMGC`).
 
 ## O Marco
 
-- **Marcos concluidos:** Fase 1 (`G01`–`G04`, 28/11), Fase 2 (`G05`–`G06`, fechado ate `v2.53.7` em 03/12), Etapa 8 (`G08` Conciliador, 01/12), Etapa 9 (`G09` Pluggy, 01/12) e Engenheiro de Cardapio `C2` + Alinhamento 3 portais (`v2.53.5`, 03/12).
-- **Marco ativo agora:** Acompanhar reavaliacao de 7 dias do cardapio (`09/12/2026 10:00`) e fechar os `17` versiculos pendentes mapeados no Projeto Mestre `BMGC` (prioridade definida pelo Leonardo).
+- **Marcos concluidos:** Fase 1 (`G01`–`G04`, 28/11), Fase 2 (`G05`–`G06`, fechado ate `v2.53.7` em 03/12 + auditoria/reparo `ff9434d` em 07/12), Fase 3 (`G07`, Etapa 7 concluida em 07/12), Etapa 8 (`G08` Conciliador, 01/12), Etapa 9 (`G09` Pluggy, 01/12) e Engenheiro de Cardapio `C2` + Alinhamento 3 portais (`v2.53.5`, 03/12).
+- **Marco ativo agora:** Acompanhar régua `7/15/30d` do cardápio (`09/12`, `17/12`, `01/01`) e fechar os `13` versículos operacionais pendentes mapeados no Projeto Mestre `BMGC`.
 - **Criterio de sim ou nao:** Versiculos escolhidos marcados `[✓]` com verificacao real local/producao e `0` divergencias criticas.
 - **Prazo:** A combinar com o Leonardo conforme necessidade da operacao.
 
 ## A ordem
 
-Ordem historica aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos `1` a `4` (Fase 1), `5` e `6` (Fase 2), `8` (Conciliador) e `9` (Pluggy) concluidos; `7` (`G07`) e demais pendencias seguem organizados no Projeto Mestre `BMGC`.
+Ordem historica aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Todos os trabalhos `1` a `9` (`G01`–`G09`) concluidos; pendencias operacionais seguem organizadas no Projeto Mestre `BMGC`.
 
 | # | Trabalho | O que entrega | Gaps que fecha | Quem faz | Quem confere | Depende de | Pronto quando |
 |---|---|---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Ordem historica aprovada pelo Leonardo em `2026-11-27` (`[usuario]`). Trabalhos 
 | 4 | Triagem do OpenBot + Desligamento seguro na VPS [CONCLUIDO 2026-11-28] | Mapa das 12 pastas de agentes, migracao de regras/skills/scripts para o nucleo unico local, backup compacto em `06 - Arquivados/` e desligamento do servico OpenBot na VPS | G01 | Subagente de leitura + Operador T3 (desligamento apos "sim" do Leonardo) | Subagente independente (aprovado em 2026-11-28: `0` processos OpenBot e `gestaocerta.service` ativo) | Trabalhos 2 e 3 (Trabalho 1 concluido) | `12/12` pastas triadas, OpenBot desativado na VPS e Gestao Certa operando normalmente (`sim` em 2026-11-28) |
 | 5 | Auditoria de batimento de canais e taxas (Fase 2) [CONCLUIDO 2026-11-28] | Relatorio datado comparando iFood, Cardapio Web, 99Food, tempos e taxas da maquininha Rede (`0` erros de calculo) | G05 | Operador T3 | Validado pelo Leonardo em 2026-11-28 | Trabalho 3 (ambiente local e Git prontos) | Relatorio fechado com `0` divergencias criticas sem explicacao ou correcao (`sim` em 2026-11-28) |
 | 6 | Limpeza visual e ajustes finos do ERP (Fase 2) [CONCLUIDO 2026-11-28] | Lista priorizada de limpeza de telas aplicada localmente e publicada na VPS (`v2.37`) | G06 | Operador T3 (implementacao local) + Leonardo (lista de ajustes) | Subagente independente (revisao de codigo/layout) + validacao visual do Leonardo | Trabalho 3 (fluxo local -> VPS pronto) | `100%` dos ajustes priorizados pelo Leonardo aplicados, conferidos e ativos em producao |
-| 7 | Acervo da mentoria e inteligencia proativa (Fase 3 - EM ANDAMENTO) | `7.1`–`7.6` (Fruta Baixa) + Engenheiro de Cardapio `C2` (`v2.53.5`) concluidos; falta importar acervo restante da mentoria e liberar alertas proativos (`Livro IX 1:2–1:3`) | G07 | Operador T3 (integracao) + Leonardo (fornecimento de materiais e liberacao de rotinas) | Subagente independente (auditoria da primeira execucao real) | Fase 1 concluida + liberacao explicita do Leonardo para rotinas | Acervo priorizado importado e `>= 1` analise proativa validada rodando sem atraso mensal |
+| 7 | Acervo da mentoria e inteligencia proativa (Fase 3) [CONCLUIDO 2026-12-07] | Acervo FoodGrowth em `02 - Recursos/mentoria-dellamarque/` + NotebookLM (`7/7` fontes) + 12 skills novas (10 FoodGrowth + 2 proativas) + `alerta_proativo_monavi.py` + 1º ciclo real aprovado + régua `7/15/30d` (`Livro IX 1:2–2:2`) | G07 | Operador T3 + Leonardo (login e liberação) | Auditor independente (`flash`, aprovado em 2026-12-07) | Fase 1 concluida + liberacao explicita do Leonardo | Acervo importado, skills integradas, rotinas configuradas e 1º ciclo proativo validado (`sim` em 2026-12-07) |
 | 8 | Automacao de relatorios de portais e conciliacao fina [CONCLUIDO 2026-12-01] | Conciliador Monavi (Tuna, 99Food, Rede, iFood, Pluxee) + Caixa lado a lado + tags clicaveis + `So pendentes` (`v2.44.20`) | G08 | Operador T3 | Validado em producao pelo Leonardo em 2026-12-01 | Etapa 7 | Download automatico dos portais + conferencia pedido a pedido validados no fechamento de caixa (`sim` em 2026-12-01) |
 | 9 | Integracao bancaria via API Pluggy (`meu.pluggy.ai`) [CONCLUIDO 2026-12-01] | Modulo `pluggy_service.py` + vinculo de contas Pluggy + sincronizacao mes a mes + auto-classificacao + regras aprendidas (`v2.45.4`–`v2.47.4`) | G09 | Operador T3 (integracao) + Leonardo (credenciais Pluggy) | Subagente independente (auditoria de seguranca e deduplicacao) + validacao real pelo Leonardo | Credenciais `clientId`/`clientSecret` + `itemId`(s) do Meu Pluggy | Extratos dos bancos sincronizando no Gestao Certa sem duplicidade e sem expor credenciais no frontend (`sim` em 2026-12-01) |
 

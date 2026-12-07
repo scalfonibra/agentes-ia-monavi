@@ -1,0 +1,149 @@
+{
+  "cliente": "",
+  "slug": "",
+  "status": "em_cadastro",
+  "conexao": "mcp",
+  "meta": {
+    "conta_anuncio_id": "",
+    "pixel_id": 0,
+    "pagina_id": "",
+    "instagram_id": "",
+    "whatsapp_numero": "",
+    "url_destino": "",
+    "lista_compradores_publico_id": null
+  },
+  "negocio": {
+    "tipo": "pronta_entrega",
+    "cidade": "",
+    "raio_km": 3,
+    "raio_motivo": "",
+    "latitude": null,
+    "longitude": null,
+    "presenca_marca": "tem",
+    "objetivo": "eficiencia",
+    "horario_anuncio_venda": []
+  },
+  "publicos": { "compradores_pixel_180d": [], "engajados_180d": [], "outros": [], "motivo": "", "definido_em": null },
+  "verba": {
+    "mensal": 0,
+    "divisao": {
+      "compra": 0.7,
+      "mensagem": 0.0,
+      "engajamento": 0.2,
+      "seguidor": 0.1
+    },
+    "por_criativo_semana": 50,
+    "ciclo_dias": 7
+  },
+  "metas": {
+    "retorno_minimo": 4,
+    "retorno_libera_verba": 5,
+    "custo_aceitavel": {
+      "compra": null,
+      "mensagem": null,
+      "seguidor": null,
+      "engajamento": null
+    },
+    "origem_metas": "primeiro_ciclo",
+    "prazo": {
+      "inicio": "AAAA-MM-DD",
+      "fim": "AAAA-MM-DD"
+    },
+    "plano_trimestre": ""
+  },
+  "limiares": {
+    "dentro_da_media_ate": 0.1,
+    "observacao_ate": 0.2,
+    "aumento_maximo_semana": 0.2,
+    "dias_para_provar": 7,
+    "saturacao_frequencia": 3,
+    "saturacao_queda_ctr": 0.3
+  },
+  "campanhas": {
+    "compra": [],
+    "mensagem": [],
+    "engajamento": [],
+    "seguidor": []
+  },
+  "anuncios": [],
+  "migracao": { "situacao": "nao_se_aplica", "campanhas_antigas": [], "vencedores": [] },
+  "pausa": { "ids": [] },
+  "materiais_para_reativar": [],
+  "pagamento": { "forma": "nao_informado", "dias_do_mes": [], "dias_cobertos": 21, "ultimo_valor": 0, "navegador_autorizado": false, "aviso": { "canal": "so_integrante", "destino": "", "envio_autorizado": false }, "ultimo_aviso": null, "rotina": null, "cobranca": null },
+  "rotinas": { "semanal": null },
+  "legenda": { "briefing": {}, "base": "", "aprovada_em": null, "fontes": [] },
+  "sazonalidade_materiais": [],
+  "posts_usados": [],
+  "ultima_subida": null,
+  "ultima_analise": null,
+  "ultima_otimizacao": null,
+  "_formato_da_cobranca": {
+    "_onde": "pagamento.cobranca; regras em operar-meta-ads/references/recarga.md, Ciclo do Pix",
+    "situacao": "aberta",
+    "aberta_em": "AAAA-MM-DD",
+    "valor": 0,
+    "saldo_na_geracao": null,
+    "gerado_em": null,
+    "enviado_em": null,
+    "codigo_vale_ate": null,
+    "conferir_em": null,
+    "nova_data_pendente": null,
+    "cobrancas": [],
+    "fechado_em": null,
+    "fechado_por": null
+  },
+  "_formato_da_rotina_semanal": {
+    "_onde": "rotinas.semanal; regras em operar-meta-ads/references/regras-de-trafego.md, secao 4b",
+    "nome": "",
+    "dia": "segunda",
+    "hora": "07:00",
+    "criada_em": null,
+    "verificada_em": null,
+    "dispensada_em": null
+  },
+  "_formato_da_rotina_de_recarga": {
+    "_onde": "pagamento.rotina; regras em operar-meta-ads/references/recarga.md, Criar a rotina",
+    "nome": "",
+    "criada_em": null,
+    "verificada_em": null,
+    "dispensada_em": null
+  },
+  "_formato_da_sazonalidade": {
+    "_onde": "cada item de sazonalidade_materiais[]",
+    "material": "",
+    "tipo": "sempre",
+    "dia_semana": null,
+    "vale_ate": null,
+    "confirmado_por": "integrante"
+  },
+  "_formato_do_material_para_reativar": {
+    "_onde": "cada item de materiais_para_reativar[]",
+    "material": "",
+    "post_id": "",
+    "creative_id": "",
+    "tipo": "compra",
+    "melhor_periodo": "",
+    "custo_no_periodo": null,
+    "parado_desde": null,
+    "reativado_em": null,
+    "bloqueado_ate": null
+  },
+  "_formato_do_anuncio": {
+    "ad_id": "",
+    "origem": "pacote",
+    "adset_id": "",
+    "campaign_id": "",
+    "leva": "AAAA-MM-DD",
+    "tipo": "compra",
+    "post_id": "",
+    "post_resumo": "",
+    "subido_em": "AAAA-MM-DD",
+    "estado": "teste",
+    "semanas_na_media": 0,
+    "sobrevida_usada": false,
+    "sazonal_ate": null,
+    "ultimo_aumento": null,
+    "diaria_planejada": null,
+    "ultimo_aumento_forma": "null ou {data AAAA-MM-DD, percentual 0.2}; quem grava e a skill de otimizar"
+  }
+}

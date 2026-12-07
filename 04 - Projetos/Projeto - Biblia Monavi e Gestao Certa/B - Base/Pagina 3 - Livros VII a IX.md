@@ -1,7 +1,7 @@
 ---
 tags: projeto, bmgc, pagina-3, livros-7-9
 Data de Criacao: 2026-12-03
-Ultima Atualizacao: 2026-12-03
+Ultima Atualizacao: 2026-12-07
 connects_to:
   - {doc: 'README', why: 'Pertence a base do projeto BMGC'}
   - {doc: 'Indice - Arvore Biblica Monavi', why: 'Indice mestre das paginas'}
@@ -18,7 +18,7 @@ SENAO:
 # Pagina 3 — Livros VII a IX (Pluggy/DRE, Fruta Baixa & Futuro)
 
 - Navegacao: [Indice](Indice%20-%20Arvore%20Biblica%20Monavi.md) · [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) · [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) · **Pagina 3**
-- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`14 [✓]` · `8 [ ]`)**
+- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`18 [✓]` · `4 [ ]`)**
 
 ---
 
@@ -61,9 +61,9 @@ SENAO:
 
 ### Capitulo 1 — Acervo da Mentoria & Inteligencia Proativa (`G07`)
 - `1:1` `[✓]` `8` skills operacionais da Monavi ativas em `.claude/skills/` (`28` skills totais no workspace cobrindo iFood, cardapio, caixa e conciliacao).
-- `1:2` `[✓]` **Concluído (`06/12`):** Importadas para `02 - Recursos/mentoria-dellamarque/aulas/` as transcrições `aula-18` a `aula-23` e instalada a skill `escrever-whatsapp` em `.claude/skills/escrever-whatsapp/` (além da skill `conferir-caixa-diario`).
-- `1:3` `[✓]` **Concluído (`06/12`):** Agendada no T3 Code a rotina semanal **Alerta Semanal Proativo — Margem, CMV e Promoções (Monavi)** (toda segunda-feira às `10:00`, leitura `mode=ro`, sem alterar produção).
+- `1:2` `[✓]` **Concluído (`07/12`):** Acervo completo disponível da Mentoria Dellamarque / FoodGrowth importado para `02 - Recursos/mentoria-dellamarque/` (`27` aulas, FotoRAD/CopyRAD, `11` pacotes + skills instaladas em `.claude/skills/`, `MAPA-GERAL-MENTORIA.md`, `RELATORIO-TRIAGEM-SKILLS.md`) e `7/7` fontes indexadas no NotebookLM (`9971f657-601c-458a-856e-6c7ad45e414f`, interface web oficial).
+- `1:3` `[✓]` **Concluído (`07/12`):** Motor determinístico `02 - Recursos/scripts/alerta_proativo_monavi.py` + skill `alerta-proativo-monavi` validados em 1º ciclo real sobre a VPS (`05 - Trabalho/Inteligencia Proativa Monavi/C - Pronto/Relatorio - Alerta Proativo 2026-12-07.md`), rotina semanal no T3 (`scheduled-task:7e59010c-9455-40e5-a6d4-c5bef44f874b`, segundas `10:00`) atualizada e régua `7/15/30d` (`09/12`, `17/12`, `01/01`) completa.
 
 ### Capitulo 2 — Governanca Continua & Insumos (`Etapa 7`)
-- `2:1` `[ ]` **Falta:** Rotina periodica de atualizacao de custo de insumos nas Fichas Tecnicas quando fornecedor reajustar preco.
-- `2:2` `[ ]` **Falta:** Manter este projeto (`BMGC` — Livros I a IX) como **unica arvore oficial de tarefas** entre threads/sessoes para eliminar numeracoes paralelas.
+- `2:1` `[✓]` **Concluído (`07/12`):** Criada skill `atualizar-insumos-monavi` e integrado o Bloco 2 do motor `alerta_proativo_monavi.py` cruzando idade de cotações (`insumo_precos`), pagamentos a fornecedores (`fin_extrato_movimentos`) e fichas com pressão de CMV (cozinha separada de bebidas).
+- `2:2` `[✓]` **Concluído (`07/12`):** Projeto `BMGC` (Livros I a IX) atualizado com as entregas da Etapa 7 (`G07`) como árvore oficial única de tarefas entre sessões.

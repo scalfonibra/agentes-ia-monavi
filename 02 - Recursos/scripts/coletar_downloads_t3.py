@@ -26,6 +26,77 @@ PASTA_ENTRADA = Path(r"E:\Agentes IA Monavi\Planilhas Monavi Entrada")
 CONSOLIDADOR = Path(r"E:\Agentes IA Monavi\02 - Recursos\scripts\consolidar_planilhas.py")
 
 
+VERIFICADOR = Path(r"E:\Agentes IA Monavi\02 - Recursos\scripts\verificar_consolidacao_dia.py")
+
+
+def _num_br(val: object) -> float:
+    if val is None or isinstance(val, bool):
+        return 0.0
+    if isinstance(val, (int, float)):
+        return float(val)
+    s = str(val).strip().replace("R$", "").replace("%", "").replace(" ", "")
+    if not s or s == "-":
+        return 0.0
+    if "," in s:
+        s = s.replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return 0.0
+
+
+def _pluxee_tem_liquido_apuravel(raw: bytes) -> bool:
+    """Alinha com maquininha_import_service.py: verifica taxa/liquido no resumo ou linhas."""
+    try:
+        import openpyxl
+        wb = openpyxl.load_workbook(io.BytesIO(raw), data_only=True)
+        ws = wb.active
+        total_taxas = 0.0
+        total_liquido = 0.0
+        taxa_col_idx: int | None = None
+        liq_col_idx: int | None = None
+        status_col_idx: int | None = None
+        for row in ws.iter_rows(values_only=True):
+            vals = [str(c or "").strip() for c in row]
+            upper_vals = [v.upper() for v in vals]
+            for i, uv in enumerate(upper_vals):
+                if "TOTAL TAXAS" in uv:
+                    for nxt in row[i + 1 :]:
+                        n = _num_br(nxt)
+                        if n != 0.0:
+                            total_taxas += abs(n)
+                            break
+                if "TOTAL LÍQUIDO" in uv or "TOTAL LIQUIDO" in uv:
+                    for nxt in row[i + 1 :]:
+                        n = _num_br(nxt)
+                        if n != 0.0:
+                            total_liquido += abs(n)
+                            break
+            if taxa_col_idx is None and ("DATA DA TRANSAÇÃO" in upper_vals or "DATA DA TRANSACAO" in upper_vals):
+                for idx, uv in enumerate(upper_vals):
+                    if "TAXA DE ADMIN" in uv:
+                        taxa_col_idx = idx
+                    elif "LIQUIDO" in uv or "LÍQUIDO" in uv:
+                        liq_col_idx = idx
+                    elif uv == "STATUS":
+                        status_col_idx = idx
+                continue
+            if taxa_col_idx is not None and taxa_col_idx < len(row):
+                taxa_v = row[taxa_col_idx]
+                if taxa_v is not None and str(taxa_v).strip() not in ("", "-"):
+                    return True
+            if liq_col_idx is not None and liq_col_idx < len(row):
+                if _num_br(row[liq_col_idx]) > 0:
+                    return True
+            if status_col_idx is not None and status_col_idx < len(row):
+                st = str(row[status_col_idx] or "").strip().upper()
+                if st in ("PAGO", "EM PROCESSAMENTO") and (total_taxas > 0 or total_liquido > 0):
+                    return True
+        return total_taxas > 0 or total_liquido > 0
+    except Exception:
+        return True
+
+
 def _detectar_tipo(raw: bytes) -> tuple[str, str]:
     """Retorna (prefixo_portal, extensao) a partir do conteudo do arquivo."""
     if raw[:4] == b"PK\x03\x04":
@@ -47,19 +118,8 @@ def _detectar_tipo(raw: bytes) -> tuple[str, str]:
                     if "userede" in texto or "taxa mdr" in texto or "extrato para simples confer" in texto:
                         return "rede", ".xlsx"
                     if "pluxee" in texto or "rede captura" in texto:
-                        try:
-                            import openpyxl
-                            wb = openpyxl.load_workbook(io.BytesIO(raw), data_only=True)
-                            ws = wb.active
-                            tem_pago = False
-                            for row in ws.iter_rows(values_only=True):
-                                if any(str(c or "").strip().upper() == "PAGO" for c in row):
-                                    tem_pago = True
-                                    break
-                            if not tem_pago:
-                                return "pluxee_agendado", ".xlsx"
-                        except Exception:
-                            pass
+                        if not _pluxee_tem_liquido_apuravel(raw):
+                            return "pluxee_agendado", ".xlsx"
                         return "pluxee", ".xlsx"
                     return "planilha", ".xlsx"
         except Exception:
@@ -67,6 +127,9 @@ def _detectar_tipo(raw: bytes) -> tuple[str, str]:
         return "arquivo", ".zip"
     if raw[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
         return "planilha", ".xls"
+    amostra_csv = raw[:8192].decode("utf-8", errors="ignore").lower()
+    if "autorizador de pagamento" in amostra_csv or "tuna split" in amostra_csv:
+        return "tuna", ".csv"
     return "planilha", ".csv"
 
 
@@ -130,6 +193,7 @@ def main() -> int:
     parser.add_argument("--url-99", type=str, default=None, help="URL assinada da 99Food para baixar direto sem janela Salvar Como.")
     parser.add_argument("--so-coletar", action="store_true", help="Apenas copia para Planilhas Monavi Entrada sem rodar consolidar_planilhas.py.")
     parser.add_argument("--dry-run", action="store_true", help="Mostra o que seria copiado sem copiar nem consolidar.")
+    parser.add_argument("--verificar", action="store_true", help="Executa verificar_consolidacao_dia.py após consolidar.")
     args = parser.parse_args()
 
     if args.url_99 and not args.dry_run:
@@ -143,7 +207,13 @@ def main() -> int:
 
     print("\n--- Executando consolidar_planilhas.py ---")
     proc = subprocess.run([sys.executable, str(CONSOLIDADOR)], check=False)
-    return proc.returncode
+    rc = proc.returncode
+    if args.verificar and VERIFICADOR.is_file():
+        print("\n--- Executando verificar_consolidacao_dia.py ---")
+        vproc = subprocess.run([sys.executable, str(VERIFICADOR)], check=False)
+        if vproc.returncode != 0:
+            return vproc.returncode
+    return rc
 
 
 if __name__ == "__main__":

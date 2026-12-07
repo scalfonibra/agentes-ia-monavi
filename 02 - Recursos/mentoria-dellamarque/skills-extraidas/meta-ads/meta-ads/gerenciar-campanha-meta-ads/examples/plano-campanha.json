@@ -1,0 +1,75 @@
+{
+  "account": {
+    "id": "act_SUBSTITUA",
+    "currency": "BRL",
+    "timezone": "America/Sao_Paulo"
+  },
+  "intent": "criar",
+  "max_spend_explained": "R$ 20 por dia",
+  "campaign": {
+    "name": "EXEMPLO - Tráfego para o site",
+    "objective": "OUTCOME_TRAFFIC",
+    "status": "PAUSED",
+    "special_ad_categories": [],
+    "daily_budget": 2000,
+    "bid_strategy": "LOWEST_COST_WITHOUT_CAP",
+    "is_adset_budget_sharing_enabled": false
+  },
+  "adset": {
+    "name": "EXEMPLO - Público amplo",
+    "campaign_id": "SUBSTITUA_APOS_CRIAR_CAMPANHA",
+    "status": "PAUSED",
+    "billing_event": "IMPRESSIONS",
+    "optimization_goal": "LANDING_PAGE_VIEWS",
+    "targeting": {
+      "geo_locations": {
+        "countries": [
+          "BR"
+        ]
+      },
+      "age_min": 18,
+      "age_max": 65,
+      "publisher_platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "facebook_positions": [
+        "feed",
+        "story"
+      ],
+      "instagram_positions": [
+        "stream",
+        "story",
+        "reels",
+        "explore"
+      ]
+    }
+  },
+  "creative": {
+    "name": "EXEMPLO - Imagem única",
+    "object_story_spec": {
+      "page_id": "SUBSTITUA_PAGE_ID",
+      "instagram_user_id": "SUBSTITUA_INSTAGRAM_ID",
+      "link_data": {
+        "message": "Texto de exemplo.\n\nTroque antes de executar.",
+        "link": "https://exemplo.com",
+        "image_hash": "SUBSTITUA_IMAGE_HASH",
+        "call_to_action": {
+          "type": "LEARN_MORE",
+          "value": {
+            "link": "https://exemplo.com"
+          }
+        }
+      }
+    },
+    "url_tags": "utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}"
+  },
+  "ad": {
+    "name": "EXEMPLO - Anúncio",
+    "adset_id": "SUBSTITUA_APOS_CRIAR_CONJUNTO",
+    "creative": {
+      "creative_id": "SUBSTITUA_APOS_CRIAR_CRIATIVO"
+    },
+    "status": "PAUSED"
+  }
+}

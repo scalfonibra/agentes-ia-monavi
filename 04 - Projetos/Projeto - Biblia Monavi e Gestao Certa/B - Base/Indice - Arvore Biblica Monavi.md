@@ -1,7 +1,7 @@
 ---
 tags: projeto, bmgc, indice, arvore-biblica
 Data de Criacao: 2026-12-03
-Ultima Atualizacao: 2026-12-03
+Ultima Atualizacao: 2026-12-07
 connects_to:
   - {doc: 'README', why: 'Pertence a base do projeto BMGC'}
   - {doc: '5 - Sequencia da Biblia Monavi e Gestao Certa', why: 'Alinha prioridades dos versiculos pendentes'}
@@ -19,8 +19,8 @@ SENAO:
 
 # Indice — Arvore Biblica Monavi e Gestao Certa
 
-Marco coberto: **importacao inicial (`v0.1` / `32711c5`) ate producao atual (`v2.53.22`)** em `2026-12-04`.
-Total geral: **3 Paginas · 9 Livros · 22 Capitulos · 79 Versiculos (`62 [✓]` concluidos · `17 [ ]` pendentes)**.
+Marco coberto: **importacao inicial (`v0.1` / `32711c5`) ate producao atual (`ff9434d`) e Etapa 7 (`G07`)** em `2026-12-07`.
+Total geral: **3 Paginas · 9 Livros · 22 Capitulos · 79 Versiculos (`66 [✓]` concluidos · `13 [ ]` pendentes)**.
 
 | Pagina | Livros & Assunto | Capitulos | Concluidos `[✓]` | Faltam `[ ]` | Arquivo |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Total geral: **3 Paginas · 9 Livros · 22 Capitulos · 79 Versiculos (`62 [✓]
 | **Pagina 2** | **Livro VI — Reis:** Fechamento de Caixa, Maquininhas & Conciliador | 2 | 5 | 2 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
 | **Pagina 3** | **Livro VII — Proverbios:** Open Finance Pluggy, Extratos & DRE | 3 | 7 | 3 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
 | **Pagina 3** | **Livro VIII — Eclesiastes:** Fruta Baixa & Engenheiro de Cardapio | 2 | 6 | 1 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
-| **Pagina 3** | **Livro IX — Apocalipse:** Mentoria, Retencao & Governanca Continua | 2 | 1 | 4 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
+| **Pagina 3** | **Livro IX — Apocalipse:** Mentoria, Retencao & Governanca Continua | 2 | 5 | 0 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
 
 ## Legenda
 - `[✓]` Feito, testado ou validado em producao/workspace.

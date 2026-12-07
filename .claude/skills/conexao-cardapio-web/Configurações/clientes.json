@@ -1,0 +1,11 @@
+{
+  "_default": null,
+  "_doc": "EXEMPLO/TEMPLATE. Os seus estabelecimentos ficam em ~/.conexao-cardapio-web/clientes.json (no seu computador, fora da skill), junto do .env. Rode 'python configurar.py' pra cadastrar — ou copie o bloco _exemplo, troque os dados e renomeie a chave. Cada cliente tem seu X-API-KEY; a X-PARTNER-KEY (integradora) e a chave do Google são globais, no .env. Selecione com --cliente <nome> ou defina '_default'.",
+  "_exemplo": {
+    "nome": "Restaurante Exemplo",
+    "loja_id": 99999,
+    "cidade": "Porto Alegre",
+    "uf": "RS",
+    "token": "<X-API-KEY do estabelecimento>"
+  }
+}

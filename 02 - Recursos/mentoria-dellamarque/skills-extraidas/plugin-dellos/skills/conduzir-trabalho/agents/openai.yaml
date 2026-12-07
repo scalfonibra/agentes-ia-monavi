@@ -1,0 +1,6 @@
+interface:
+  display_name: "Conduzir Trabalho (TOR)"
+  short_description: "Do querer humano à entrega verificada, com continuidade própria."
+  default_prompt: "Use $conduzir-trabalho para abrir ou retomar este trabalho, recuperar sua casa e estado, conduzir as etapas e verificar a entrega dentro da autorização registrada."
+policy:
+  allow_implicit_invocation: true

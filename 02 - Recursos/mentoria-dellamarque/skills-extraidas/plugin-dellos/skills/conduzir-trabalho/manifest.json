@@ -1,0 +1,33 @@
+{
+  "name": "conduzir-trabalho",
+  "version": "1.0.1",
+  "files": {
+    "SKILL.md": "2d78cf3bdf611ca1db7f94559cd5fa38ea92e6349778272aa3ce1ac83f5d16d2",
+    "agents/openai.yaml": "88221ee3e52832d9ed2d822fe061a478820ae4d8631e65692e1b0f3190658655",
+    "assets/modelos/01-visao.md": "988f14433a6ea25866cda26560a6e9cc45e20a1a3acb2f7621d84fdac5f312c1",
+    "assets/modelos/02-especificacao.md": "6f7c5255c63f19f23dbc6afc209fb5e5a7004f86a80a4255ad3529d25b7b084b",
+    "assets/modelos/03-contrato.md": "e6ab02a2c50a430fa1b76344146ba41d6339d75d127ca85babbee36b0da1a516",
+    "assets/modelos/04-execucao.md": "38d0789e4a95bffe0c1ccbd5550c648aa989c163b6179c6447b8532588981608",
+    "assets/modelos/05-verificacao.md": "b28c830fb763ff6c965cf84e7434175919dfff2ed855ae5c2c5b2225245af863",
+    "assets/modelos/06-automacao.md": "4b233ba981b622f23f149f38f984aece3dbeef3f17c48659977987a7d253a91d",
+    "references/Etapa 00 - Entrada e Retomada.md": "49d81a37160d6a5a9e3da83f70c9c0192c529c8166a460ef60cc697d8c17ae3d",
+    "references/Etapa 01 - Visao do Resultado.md": "51d2c3b0e244e2c0c566cac5216389cf726e8dca83b378c1de6fd8532a181026",
+    "references/Etapa 02 - Especificacao.md": "644db61f1a9fdaee8ce8df91ad7346fc1442998b2fb5abbad4dfeaa52e630a1d",
+    "references/Etapa 03 - Contrato de Trabalho.md": "e4a94447efe489399c8af1db1bab0da067f0d9c70daa79ab6541549d2050269b",
+    "references/Etapa 04 - Execucao.md": "5cd848306b3e044534f6ff7c533897383246e5245c4f48cc87cdc9bb79d1505e",
+    "references/Etapa 05 - Verificacao.md": "6aab89348e51c5b3e95c3faf53c5fcb72490e1a5c5de299e0642fe16716808b7",
+    "references/Etapa 06 - Automacao Opcional.md": "914ea4071d08994807ea896f9ff1a53186d11d02f5a8fc921fe0373c4f23f182",
+    "references/Integracao - DellOS.md": "6aa40e750fb9384d6e48ca61c2f38315deb9d60fc7d4be31012e2f252df67bd6",
+    "references/Principios TOR.md": "bdf915cc8c59077b866207b1a193f3ff8f72d4a9ed78bf71df2acab10358b8d8",
+    "references/Transversal - Ambiente e Portabilidade.md": "86681c9a2ee9c488753bfba7765728ee8c6f7dad597c4966191b59eb4cd311c4",
+    "references/Transversal - Casa do Trabalho.md": "56546f933b4dc95694b86625719bb1301f9164fba9ed3933611c11f430f320db",
+    "references/Transversal - Estado e Continuidade.md": "d851ab3388ba515976afab7defbeeb793c2bc830bff8dbd55203a2bcba20255e",
+    "references/Transversal - Interface e Autonomia.md": "931f655b089b4de7e543dd2802464079e13f94379a3491351d7c14bd91b559ee",
+    "references/Transversal - Posicao e Acompanhamento.md": "bf532dcc44775429ba3b22c1c76320cba82ac819d08c9c523f924bbefaf96243",
+    "scripts/tor.py": "e8cd314ad5f9640f7cc3d8f7d3360bcf078f6e32ab8aa63cf874b540c97a3b89",
+    "scripts/tor_runtime.py": "f42480d563e4034c2d0dfa9191a795d96234c228a61a1205739c5e93d814e08f",
+    "tests/test_tor_flow.py": "c79aa490c54a7654b524a9ab94ba0ecb662b665f7a0c3b8f9117736f5c5a4844",
+    "tests/test_tor_position.py": "0cb6d02627ad4d8bb12b2f2c9a1a4c7bfeb8d6b981170c9c8346d72556fcebd4",
+    "tests/test_tor_runtime.py": "77fcc89ee416f6f53a75d920a0de2b4eaef05136723e8b06a27d718c7d8b19fb"
+  }
+}
