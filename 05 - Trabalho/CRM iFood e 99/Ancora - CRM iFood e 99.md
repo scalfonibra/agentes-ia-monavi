@@ -40,7 +40,7 @@ Separar completamente CRM iFood e CRM 99Food em fluxos independentes, registrar 
 |---|---|---|---|
 | Separacao tecnica CRM iFood e CRM 99Food | Pronto localmente (110/110 testes OK) | Rodando em producao | Arquivos/perfis separados + heartbeat por canal |
 | Lancador inteligente + Topbar unificada | Pronto localmente (revisado por Gemini 4 Neon) | Publicado na VPS | `Instalar_Robo.bat` + `Ligar iFood` / `Ligar 99Food` no topo |
-| Publicacao e instalacao no PC da pizzaria | Publicado na VPS (`a742c61`); aguardando 1a instalacao no PC | No ar em `app.gestaocerta.io` + PC | Deploy VPS OK (`HTTP 200`, backup `app_2026-12-07_151957.db.gz`) + 1a execucao de `Instalar_Robo.bat` |
+| Publicacao e instalacao no PC da pizzaria | Publicado na VPS (`a742c61`) + instalado neste PC (`E:\Banco de Dados Monavi\Robo_Chat_Monavi`, `monavirobo://`) | No ar em `app.gestaocerta.io` + PC | Deploy VPS OK (`HTTP 200`, backup `app_2026-12-07_151957.db.gz`) + protocolo `monavirobo://` registrado e atalho Desktop atualizado |
 | Validacao ao vivo em expediente | Aguardando abertura (08/12 18h) | Turno completo sem erros | 0 falhas de envio/recebimento em iFood e 99Food |
 
 ## Caminho
@@ -68,7 +68,7 @@ Separar completamente CRM iFood e CRM 99Food em fluxos independentes, registrar 
 4. [x] Topbar unificada com `Ligar iFood` e `Ligar 99Food` (`node --check` OK).
 5. [x] Conferencia independente com Gemini 4 Neon (`APROVADO`, `110/110` testes OK).
 6. [x] Publicacao na VPS (`app.gestaocerta.io`, commit `a742c61`, backup `app_2026-12-07_151957.db.gz`).
-7. [ ] Instalacao unica no PC da pizzaria via `⚙ -> Instalar Robô no PC (1ª vez)` (`Instalar_Robo.bat`).
+7. [x] Instalacao unica no PC (`E:\Banco de Dados Monavi\Robo_Chat_Monavi`, dependencias OK, `robo_config.json`, `monavirobo://`, atalho Desktop e tarefa legada `Monavi_Robo_Chat_PlanoA` desabilitada).
 8. [ ] Validacao ao vivo no expediente (0 erros nos dois canais).
 
 ## Fora desta rodada

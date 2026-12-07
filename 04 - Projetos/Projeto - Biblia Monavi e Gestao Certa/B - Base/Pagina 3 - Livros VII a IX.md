@@ -18,7 +18,7 @@ SENAO:
 # Pagina 3 — Livros VII a IX (Pluggy/DRE, Fruta Baixa & Futuro)
 
 - Navegacao: [Indice](Indice%20-%20Arvore%20Biblica%20Monavi.md) · [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) · [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) · **Pagina 3**
-- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`18 [✓]` · `4 [ ]`)**
+- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`19 [✓]` · `3 [ ]`)**
 
 ---
 
@@ -38,7 +38,7 @@ SENAO:
 ### Capitulo 3 — DRE Gerencial Oficial de Pizzaria Delivery (`v1.0–v1.1`, `62cc68c`, `v2.47.2`)
 - `3:1` `[✓]` DRE de 10 degraus + 19 categorias agrupadas, analise vertical (`% s/ Bruta` e `% s/ Liquida`), 5 alertas de benchmark e `Geracao Liquida de Caixa` (`62cc68c`).
 - `3:2` `[✓]` Categorias de **Compras de Estoque / Fornecedores** fora da secao 4 da DRE (entram no Caixa sem duplicar CMV teorico — `v2.47.2`).
-- `3:3` `[ ]` **Falta (`Etapa 6` macro):** Fechar e auditar o **1o mes completo de DRE ponta a ponta** (Novembro/2026), cruzando CMV teorico dos pedidos × Compras reais de estoque (desperdicio/variacao) e provisoes `1/12`.
+- `3:3` `[✓]` **Concluído (`07/12`):** 1ª auditoria mensal ponta a ponta da DRE de **Novembro/2026** concluída (`Receita Bruta R$ 119.045,94`, `Líquida R$ 75.299,87`, `Lucro Líquido R$ 19.746,81` / `16,6%`), com cruzamento `CMV Teórico R$ 34.171,11` × `Compras Reais R$ 30.921,96` (`-9,5%`), mapeamento das despesas/provisões `1/12` ainda zeradas (`DAS`, `GLP`, `Aluguel`, `6.2 Provisões 1/12`, `fin_despesas_recorrentes = 0`) e impacto residual de `R$ 753,88` dos `15` débitos pendentes em [Relatorio - Auditoria DRE Ponta a Ponta 2026-11.md](../../../../05%20-%20Trabalho/Fechamento%20Financeiro%20e%20DRE/C%20-%20Pronto/Relatorio%20-%20Auditoria%20DRE%20Ponta%20a%20Ponta%202026-11.md).
 
 ---
 
