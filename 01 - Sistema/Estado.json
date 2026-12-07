@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-06T15:07:00-03:00",
+  "atualizado_em": "2026-12-07T00:42:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Sessao encerrada em 2026-12-06 15:07: Redesign compacto do ERP publicado em producao (commits 0e83002 e e97c79c, HTTP 200); conciliacao de 05/12 concluida com baixa na Ton Lourdes/Galego, #55, #88 (Rede 4108) e 6 Pix da Tuna (#16,#20,#22,#51,#81,#90).",
-    "proximo_passo": "As 18h (abertura da loja): executar Ligar_Robo.bat e validar o atendimento automatico com os primeiros pedidos reais.",
+    "ultima_acao": "Sessao encerrada em 2026-12-07 00:42: Chat Plano A corrigido ao vivo (iFood e 99Food 1o contato, status separado, loop 1s, prioridade humano, reuso chat), travas Rota Auto (4 pedidos/10min/+1 unico), bloqueio mistura de rotas no Despachar e KDS Cozinha sem alertas de entrega. Tudo publicado na VPS (commit a2af690, HTTP 200).",
+    "proximo_passo": "Na proxima abertura da loja: atualizar o robo no PC da pizzaria via Configuracoes -> Baixar Robo (versao a2af690) e acompanhar o atendimento.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
