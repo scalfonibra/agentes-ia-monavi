@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-07T16:10:00-03:00",
+  "atualizado_em": "2026-12-07T16:58:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Instalado o novo robo CRM iFood/99Food neste PC em E:\\Banco de Dados Monavi\\Robo_Chat_Monavi (13 arquivos, pystray OK, robo_config.json, protocolo monavirobo:// no HKCU, atalho Desktop atualizado e tarefa legada Monavi_Robo_Chat_PlanoA desabilitada), verificada aba da 99Food (ainda em tela de login errno 990003) e concluida a 1a Auditoria Ponta a Ponta da DRE de Novembro/2026 (Livro VII 3:3: Lucro Liquido R$ 19.746,81 antes de DAS/fixas/1-12, Compras Reais R$ 30.921,96 vs CMV Teorico R$ 34.171,11 = -9,5%, mapa dos 108 extratos pendentes e Caixas Out/Nov) com parecer flash APROVADO.",
-    "proximo_passo": "Leonardo: (1) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento para primeiro login no novo perfil isolado (Chrome abre so para login e fecha automatico); (2) logar na aba da 99Food aberta no painel T3 e baixar a tarefa 7001_3747136519936042_69 + avisar '99food ok'/'baixei' para zerar os 48 pedidos de 06/12; (3) autorizar proximo ciclo de codigo do ERP: Cartao Itau 8288 + Rateio (Livro VII 1:3) e Fase 2 Colaboradores (Livro V 2:3).",
+    "ultima_acao": "Concluidas e auditadas com parecer APROVADO (121/121 testes, py_compile 54 arquivos, node --check 11 arquivos) as 3 entregas tecnicas pendentes do BMGC: (1) Cartao Pluggy 8288 + Rateio multi-categoria em Extratos/DRE (Livro VII 1:3); (2) Conciliacao Folha Colaboradores ⇄ Extrato Pluggy + DRE 6.1 + baixa automatica de fiados_baixas + CPF/titular/frequencia (Livro V 2:3); (3) Esteira de Retencao Comercial somente-leitura com ancora, skill e 1o relatorio real (Livro III 3:3). Codigo ERP publicado na VPS em f6a2d31 antes das 18h (HTTP 200 OK e migracoes verificadas em monavi_novo.db). BMGC agora em 70 [✓] · 9 [ ].",
+    "proximo_passo": "Acoes manuais com o Leonardo: (1) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento para primeiro login no novo perfil isolado; (2) logar na aba da 99Food aberta no painel T3 e baixar a tarefa 7001_3747136519936042_69 + avisar para zerar os 48 pedidos de 06/12; (3) no Gestao Certa em horario fora de pico, sincronizar Pluggy no Cartao 8288, limpar os 108 extratos pendentes (Out/Nov/Dez) e conferir a lista de Retencao Comercial em C - Pronto.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -37,14 +37,14 @@
       "status": "vigente",
       "ultima_atualizacao": "2026-12-07",
       "pendencias": [
-        "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 12 versiculos operacionais pendentes no BMGC"
+        "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 9 versiculos operacionais/externos restantes no BMGC"
       ]
     },
     "gaps": {
       "status": "vigente",
       "ultima_atualizacao": "2026-12-07",
       "pendencias": [
-        "G01-G09 100% concluidos em 2026-12-07; restam 12 versiculos operacionais detalhados na Arvore Biblica BMGC"
+        "G01-G09 100% concluidos em 2026-12-07; restam 9 versiculos operacionais/externos detalhados na Arvore Biblica BMGC (70/79 concluidos)"
       ]
     },
     "caminho": {
@@ -72,7 +72,7 @@
       {
         "nome": "Projeto - Biblia Monavi e Gestao Certa",
         "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
-        "status": "em_execucao_paginas_1_a_3_publicadas_67_concluidos_12_pendentes",
+        "status": "em_execucao_paginas_1_a_3_publicadas_70_concluidos_9_pendentes",
         "dono": "Operador Principal T3",
         "devolver_para": "Leonardo",
         "atualizado_em": "2026-12-07"
@@ -104,8 +104,15 @@
       {
         "nome": "Fechamento Financeiro e DRE",
         "pasta": "05 - Trabalho/Fechamento Financeiro e DRE",
-        "status": "dre_nov_2026_auditada_aguardando_proximo_ciclo_codigo",
-        "resumo": "1a DRE ponta a ponta (2026-11) auditada em C - Pronto/Relatorio - Auditoria DRE Ponta a Ponta 2026-11.md; mapa de 108 extratos pendentes e diagnostico Cartao Itau 8288 / Caixas Out-Nov levantados.",
+        "status": "dre_nov_2026_auditada_cartao_8288_rateio_e_folha_publicados",
+        "resumo": "1a DRE ponta a ponta (2026-11) auditada e entregues em f6a2d31 na VPS: sync Cartao Pluggy 8288, modal Rateio multi-categoria com reflexo na DRE sem duplicidade e conciliacao Folha Colaboradores (DRE 6.1 + fiados_baixas). Pendente operacao: limpar 108 extratos e sincronizar cartao.",
+        "atualizado_em": "2026-12-07"
+      },
+      {
+        "nome": "Retencao Comercial Monavi",
+        "pasta": "05 - Trabalho/Retencao Comercial Monavi",
+        "status": "ativo_esteira_manual_assistida",
+        "resumo": "Ancora, skill retencao-comercial-monavi, script read-only radar_retencao_monavi.py (?mode=ro) e 1o relatorio real 2026-12-07 (261 VIPs sumidos, 1648 migracao marketplace->CW, 20 pos-venda 1a compra) entregues para revisao e envio humano assistido.",
         "atualizado_em": "2026-12-07"
       }
     ]

@@ -18,7 +18,7 @@ SENAO:
 # Pagina 3 — Livros VII a IX (Pluggy/DRE, Fruta Baixa & Futuro)
 
 - Navegacao: [Indice](Indice%20-%20Arvore%20Biblica%20Monavi.md) · [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) · [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) · **Pagina 3**
-- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`19 [✓]` · `3 [ ]`)**
+- Totais desta pagina: **3 Livros · 7 Capitulos · 22 Versiculos (`20 [✓]` · `2 [ ]`)**
 
 ---
 
@@ -27,7 +27,7 @@ SENAO:
 ### Capitulo 1 — Conexao Bancaria Pluggy & Saldos Reais (`G09`, `v1.2`, `v2.45`, `v2.47`)
 - `1:1` `[✓]` Open Finance Pluggy ativo (`Stone Empresas`, `Itau Empresas`, `Itau Pessoal`), Connect Widget, webhook e saldo real do banco sem duplicidade (`v2.45.4`).
 - `1:2` `[✓]` Sincronizacao **mes a mes** (`Jan..Dez/2026` + janelas rapidas) e enriquecimento `Para:/De:` + CPF/CNPJ pelo historico (`v2.47.3–v2.47.4`).
-- `1:3` `[ ]` **Falta (descoberto em `03/12`):** Puxar via Pluggy as compras item a item do **Cartao de Credito (`Itau Empresas Visa final 8288`)** e/ou criar **rateio multi-categoria** ao conciliar pagamento unico de fatura (`FATURA Itau Empresas VS Int`).
+- `1:3` `[✓]` **Cartao Pluggy `8288` & Rateio Multi-Categoria (`f6a2d31`, `2026-12-07`):** habilitado sync de contas `CREDIT`/`CREDIT_CARD` em `pluggy_service.py` (auto-vinculo `cartao_credito`), regra anti-duplicidade para pagamento de fatura na DRE e modal **Ratear** (`fin_extrato_rateio_lancamentos`) com reflexo na DRE e reversao limpa em `desfazer`.
 
 ### Capitulo 2 — Conciliacao Inteligente de Extrato & Regras Aprendidas (`v2.45–v2.47`)
 - `2:1` `[✓]` Auto-classificacao de repasses (iFood, 99Food, Rede, Tuna, Pluxee) e transferencias entre contas proprias (`feat(extrato)` `12fab0f`).

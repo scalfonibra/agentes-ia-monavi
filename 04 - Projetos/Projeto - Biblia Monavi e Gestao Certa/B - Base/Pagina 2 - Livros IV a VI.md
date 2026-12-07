@@ -1,7 +1,7 @@
 ---
 tags: projeto, bmgc, pagina-2, livros-4-6
 Data de Criacao: 2026-12-03
-Ultima Atualizacao: 2026-12-03
+Ultima Atualizacao: 2026-12-07
 connects_to:
   - {doc: 'README', why: 'Pertence a base do projeto BMGC'}
   - {doc: 'Indice - Arvore Biblica Monavi', why: 'Indice mestre das paginas'}
@@ -19,7 +19,7 @@ SENAO:
 # Pagina 2 — Livros IV a VI (Entregas, Equipe/Folha & Caixa/Portais)
 
 - Navegacao: [Indice](Indice%20-%20Arvore%20Biblica%20Monavi.md) · [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) · **Pagina 2** · [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md)
-- Totais desta pagina: **3 Livros · 7 Capitulos · 27 Versiculos (`21 [✓]` · `6 [ ]`)**
+- Totais desta pagina: **3 Livros · 7 Capitulos · 27 Versiculos (`22 [✓]` · `5 [ ]`)**
 
 ---
 
@@ -56,7 +56,7 @@ SENAO:
 ### Capitulo 2 — Cruzamento Extrato Pluggy ⇄ Folha & Baixa de Fiados (`v2.53.0`)
 - `2:1` `[✓]` **Fase 1 — Entregadores (`v2.53.0`):** CPF bancario (`6` entregadores), etiquetas `Diarista`/`Semanal`/`Quinzenal`, DRE `6.4`, coluna `Extrato` (`✓`/`!`/`✗`), filtro por entregador no modo *Por dia* e alerta de Pix sem folha.
 - `2:2` `[✓]` Baixa automatica idempotente na aba **Fiados** do Gestao Certa ao pagar folha de entregador com desconto (e estorno se reverter).
-- `2:3` `[ ]` **Falta — Fase 2 (Colaboradores/Cozinha/Atendimento):** Replicar vinculo de CPF + frequencia + coluna `✓ Extrato` (Pluggy ⇄ Folha, DRE `6.1`) e baixa automatica de fiados para **Colaboradores**.
+- `2:3` `[✓]` **Fase 2 — Colaboradores/Cozinha/Atendimento (`f6a2d31`, `2026-12-07`):** replicado vinculo `cpf_pagamento` + `titular_banco` + `frequencia_pagamento`, motor `equipe_extrato_service.py` (`✓ Extrato` na Folha, DRE `6.1` sem duplicidade) e baixa automatica/reversao de `fiados_baixas` para **Colaboradores**.
 - `2:4` `[ ]` **Falta operacional externa:** Baixar no portal CardapioWeb os fiados marcados `status_cw='pendente'` pelo Gestao Certa (API CW e somente leitura para fiado).
 
 ---

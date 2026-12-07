@@ -1,7 +1,7 @@
 ---
 tags: projeto, bmgc, pagina-1, livros-1-3
 Data de Criacao: 2026-12-03
-Ultima Atualizacao: 2026-12-03
+Ultima Atualizacao: 2026-12-07
 connects_to:
   - {doc: 'README', why: 'Pertence a base do projeto BMGC'}
   - {doc: 'Indice - Arvore Biblica Monavi', why: 'Indice mestre das paginas'}
@@ -18,7 +18,7 @@ SENAO:
 # Pagina 1 — Livros I a III (Fundacao, Nucleo ERP & Cardapio/Clientes)
 
 - Navegacao: [Indice](Indice%20-%20Arvore%20Biblica%20Monavi.md) · **Pagina 1** · [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) · [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md)
-- Totais desta pagina: **3 Livros · 8 Capitulos · 30 Versiculos (`27 [✓]` · `3 [ ]`)**
+- Totais desta pagina: **3 Livros · 8 Capitulos · 30 Versiculos (`28 [✓]` · `2 [ ]`)**
 
 ---
 
@@ -76,4 +76,4 @@ SENAO:
 ### Capitulo 3 — Area de Clientes, Multi-Enderecos & Limpeza Proxy (`v2.13`, `v2.17–v2.18`, `v2.21`, `v2.53.3`)
 - `3:1` `[✓]` Area de Clientes, multiplos enderecos, multiplos telefones nomeados e avaliacao 1–5 estrelas (`v2.13`, `v2.17–v2.18`, `v2.21`).
 - `3:2` `[✓]` Bloqueio definitivo de telefones proxy `0800`/`0300`/ramais 99Food e separacao dos cadastros misturados (`v2.53.3`).
-- `3:3` `[ ]` **Falta (`Etapa 5` — Retencao Comercial):** Criar regua de reativacao de clientes sumidos / pos-venda / migracao marketplace -> CW.
+- `3:3` `[✓]` **Etapa 5 — Retencao Comercial (`2026-12-07`):** criadas [Ancora - Retencao Comercial Monavi](../../../05%20-%20Trabalho/Retencao%20Comercial%20Monavi/Ancora%20-%20Retencao%20Comercial%20Monavi.md), skill `retencao-comercial-monavi`, script somente-leitura `02 - Recursos/scripts/radar_retencao_monavi.py` (`?mode=ro`, zero envio automatico) e 1o relatorio real `2026-12-07` (VIPs sumidos >21d, migracao Marketplace → CW e pos-venda 1a compra 7d com textos WhatsApp para envio humano assistido).
