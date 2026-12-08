@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T13:18:00-03:00",
+  "atualizado_em": "2026-12-08T14:32:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,14 +16,15 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Financeiro e Fiados 08/12: 2 PIX QRS conciliados (#6162->#107, #5325->#3); 14 Pix de Leonardo Scalfoni (R$ 4.328,89) reclassificados de transferencia para 6.5 Pro-labore (cat=22, total R$ 4.828,89); aba Fiados sincronizada 100% com Portal CardapioWeb (/fiado/controle), baixando R$ 7.886,61 e atualizando saldo em aberto de R$ 9.537,61 (27 clientes) para R$ 1.651,00 (16 clientes).",
-    "proximo_passo": "Acoes pendentes com o Leonardo: (1) decidir se automatizamos no fiados_service.py a baixa automatica dos descontos de diarias/folha (desconto_cw) e regra para Pix enviado LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no painel Browser do T3 para fechar os 6 pedidos finais da 99Food de 06/12 (+ historico 14/03-30/06) e atualizar liquidos D+2 do iFood; (3) opcional: corrigir falso positivo de fatia duplicada (#88) no inicio_service.py; (4) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN; (5) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento; (6) sincronizar Pluggy no Cartao 8288, zerar os extratos pendentes e revisar o 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Fundacao do Projeto - Atendimento Monavi (PAM) criada em 04 - Projetos/Projeto - Atendimento Monavi/ promovendo CRM iFood e 99, com base no metodo Dellamarque (projeto-agente-atendimento.md) e diretrizes do Leonardo (<= 2 linhas, proatividade pico/55min/KDS, contorno empatico sem cupom e passagem humana); nenhum codigo do ERP ou robos alterado.",
+    "proximo_passo": "Proximo passo imediato (T01 - Projeto - Atendimento Monavi): testar hoje (08/12) a partir das 18h os robos iFood e 99Food no atendimento manual humano (clicando em Ligar iFood e Ligar 99Food no topo de Atendimento) e registrar eventuais erros antes de mexer em codigo. Pendencias gerais anteriores mantidas: (1) decidir automacao de baixa de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no Browser T3 para fechar 6 pedidos finais de 06/12 + historico e liquidos D+2; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
       "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
-      "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)"
+      "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
+      "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom"
     ],
     "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
@@ -67,8 +68,16 @@
     "atingido": true
   },
   "projetos": {
-    "ativo_agora": "Projeto - Biblia Monavi e Gestao Certa",
+    "ativo_agora": "Projeto - Atendimento Monavi",
     "em_andamento": [
+      {
+        "nome": "Projeto - Atendimento Monavi",
+        "pasta": "04 - Projetos/Projeto - Atendimento Monavi",
+        "status": "fundacao_vigente_em_t01_teste_ao_vivo_humano",
+        "dono": "Operador Principal T3",
+        "devolver_para": "Leonardo",
+        "atualizado_em": "2026-12-08"
+      },
       {
         "nome": "Projeto - Biblia Monavi e Gestao Certa",
         "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
@@ -88,13 +97,6 @@
   },
   "trabalhos": {
     "em_andamento": [
-      {
-        "nome": "CRM iFood e 99",
-        "pasta": "05 - Trabalho/CRM iFood e 99",
-        "status": "instalado_no_pc_pronto_para_expediente",
-        "resumo": "Robos iFood/99Food separados publicados na VPS (a742c61) e instalados neste PC em E:\\Banco de Dados Monavi\\Robo_Chat_Monavi (monavirobo://, atalho Desktop e dependencias OK); aguardando login e validacao ao vivo no expediente.",
-        "atualizado_em": "2026-12-07"
-      },
       {
         "nome": "Inteligencia Proativa Monavi",
         "pasta": "05 - Trabalho/Inteligencia Proativa Monavi",
