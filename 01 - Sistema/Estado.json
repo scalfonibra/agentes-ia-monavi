@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T09:17:35-03:00",
+  "atualizado_em": "2026-12-08T09:38:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Implementado tema noite global no Gestao Certa (254 seletores), pagina dedicada de Configuracoes (sem popup), ajustes de layout na sidebar, Integrações (lixeira com confirmacao, campos recolhidos, + Nova chave em popup) e Maquininhas (+ Nova maquininha em popup e grade). Validado e publicado na VPS (commit fa9314c, https://app.gestaocerta.io/ HTTP 200 OK).",
-    "proximo_passo": "Acoes manuais com o Leonardo: (1) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN no ambiente; (2) logar na aba da 99Food aberta no painel T3 e baixar a tarefa 7001_3747136519936042_69 para fechar os 48 pedidos de 06/12; (3) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento para primeiro login do robo neste PC; (4) sincronizar Pluggy no Cartao 8288, zerar os 108 extratos pendentes (Out/Nov/Dez) e lancar despesas fixas zeradas em Nov/26; (5) revisar com o Joao o 1o Radar de Retencao Comercial em 05 - Trabalho/Retencao Comercial Monavi/C - Pronto/Relatorio - Radar Retencao Comercial 2026-12-07.md.",
+    "ultima_acao": "Conferencia de caixa 08/12: Pluxee (Alimentacao + Refeicao) baixada e importada (2 arquivos, 0 erros); auditoria ?mode=ro concluida e 13 pagamentos sem pedido vinculados via API oficial (7 exatos + 4 provaveis + 2 exatos de 30/09); falso positivo visual do #88 (05/12) diagnosticado.",
+    "proximo_passo": "Acoes pendentes com o Leonardo: (1) logar na 99Food/iFood/Rede/Tuna no painel Browser do T3 para fechar os 6 pedidos finais da 99Food de 06/12 (+ historico 14/03-30/06) e atualizar liquidos D+2 do iFood; (2) opcional: corrigir falso positivo de fatia duplicada (#88) no inicio_service.py; (3) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN; (4) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento; (5) sincronizar Pluggy no Cartao 8288, zerar os 108 extratos pendentes e revisar o 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -82,7 +82,7 @@
         "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
         "status": "v2.53.5_em_producao_regua_7_15_30d_agendada",
         "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
-        "atualizado_em": "2026-12-07"
+        "atualizado_em": "2026-12-08"
       }
     ]
   },
