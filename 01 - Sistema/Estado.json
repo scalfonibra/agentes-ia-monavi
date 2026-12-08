@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T01:38:00-03:00",
+  "atualizado_em": "2026-12-08T09:17:35-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,7 +16,7 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Revisadas todas as 6 conversas top-level do T3 Code, versionado no GitHub o pacote portatil do Muse (02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip, 12 arquivos e 0 segredos), criado o Diario - 2026-12-08.md e fechadas (settle) todas as 6 threads. Repositorios do ERP (f6a2d31) e workspace (BMGC 70 [✓] · 9 [ ]) 100% limpos e sincronizados.",
+    "ultima_acao": "Implementado tema noite global no Gestao Certa (254 seletores), pagina dedicada de Configuracoes (sem popup), ajustes de layout na sidebar, Integrações (lixeira com confirmacao, campos recolhidos, + Nova chave em popup) e Maquininhas (+ Nova maquininha em popup e grade). Validado e publicado na VPS (commit fa9314c, https://app.gestaocerta.io/ HTTP 200 OK).",
     "proximo_passo": "Acoes manuais com o Leonardo: (1) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN no ambiente; (2) logar na aba da 99Food aberta no painel T3 e baixar a tarefa 7001_3747136519936042_69 para fechar os 48 pedidos de 06/12; (3) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento para primeiro login do robo neste PC; (4) sincronizar Pluggy no Cartao 8288, zerar os 108 extratos pendentes (Out/Nov/Dez) e lancar despesas fixas zeradas em Nov/26; (5) revisar com o Joao o 1o Radar de Retencao Comercial em 05 - Trabalho/Retencao Comercial Monavi/C - Pronto/Relatorio - Radar Retencao Comercial 2026-12-07.md.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
