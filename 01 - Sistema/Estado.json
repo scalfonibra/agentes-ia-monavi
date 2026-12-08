@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T09:38:00-03:00",
+  "atualizado_em": "2026-12-08T13:18:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Conferencia de caixa 08/12: Pluxee (Alimentacao + Refeicao) baixada e importada (2 arquivos, 0 erros); auditoria ?mode=ro concluida e 13 pagamentos sem pedido vinculados via API oficial (7 exatos + 4 provaveis + 2 exatos de 30/09); falso positivo visual do #88 (05/12) diagnosticado.",
-    "proximo_passo": "Acoes pendentes com o Leonardo: (1) logar na 99Food/iFood/Rede/Tuna no painel Browser do T3 para fechar os 6 pedidos finais da 99Food de 06/12 (+ historico 14/03-30/06) e atualizar liquidos D+2 do iFood; (2) opcional: corrigir falso positivo de fatia duplicada (#88) no inicio_service.py; (3) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN; (4) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento; (5) sincronizar Pluggy no Cartao 8288, zerar os 108 extratos pendentes e revisar o 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Financeiro e Fiados 08/12: 2 PIX QRS conciliados (#6162->#107, #5325->#3); 14 Pix de Leonardo Scalfoni (R$ 4.328,89) reclassificados de transferencia para 6.5 Pro-labore (cat=22, total R$ 4.828,89); aba Fiados sincronizada 100% com Portal CardapioWeb (/fiado/controle), baixando R$ 7.886,61 e atualizando saldo em aberto de R$ 9.537,61 (27 clientes) para R$ 1.651,00 (16 clientes).",
+    "proximo_passo": "Acoes pendentes com o Leonardo: (1) decidir se automatizamos no fiados_service.py a baixa automatica dos descontos de diarias/folha (desconto_cw) e regra para Pix enviado LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no painel Browser do T3 para fechar os 6 pedidos finais da 99Food de 06/12 (+ historico 14/03-30/06) e atualizar liquidos D+2 do iFood; (3) opcional: corrigir falso positivo de fatia duplicada (#88) no inicio_service.py; (4) anexar 02 - Recursos/pacotes-muse/plugin-consolidacao-monavi-v1.1.zip no chat do Muse e configurar GESTAOCERTA_API_TOKEN; (5) clicar em Ligar iFood e Ligar 99Food no topo de Atendimento; (6) sincronizar Pluggy no Cartao 8288, zerar os extratos pendentes e revisar o 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
