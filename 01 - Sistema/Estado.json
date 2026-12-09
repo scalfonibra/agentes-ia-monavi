@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T23:20:00-03:00",
+  "atualizado_em": "2026-12-09T00:51:31-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,7 +16,7 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Validacao e estabilizacao ao vivo do T01 (Projeto - Atendimento Monavi) em 6 deploys na VPS (b68acfb -> be86513, 44/44 testes OK): correcao de troca de chat iFood/99Food, ativacao do Cheguei, pausa 3,5-6s e 5 variacoes nao repetitivas ate 2 linhas, logs automaticos da ponte, filtro operador Sendbird, bloqueio em pedidos ja entregues, checkup 3 camadas na 99Food, e PDF de 3 paginas gerado para a mentoria.",
+    "ultima_acao": "Correcoes em producao no Gestao Certa (d85692b e baba723): somador de bebidas iguais no topo do /entregador (frontend/entregador.js) e prioridade da aba Em entrega no chat mesmo com conversa marcada como resolvida (backend/atendimento_service.py), ambos aplicados na VPS com gestaocerta.service active.",
     "proximo_passo": "Implementar e testar antes das 18h a Opcao A do Chat Bidirecional do Entregador (texto livre + frases rapidas restrito as paradas em rota em entregador.js + despacho_service.py + atendimento_service.py + server.py) e seguir com T02 do Projeto - Atendimento Monavi. Pendencias gerais anteriores mantidas: (1) decidir automacao de baixa de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no Browser T3 para fechar 6 pedidos finais de 06/12 + historico e liquidos D+2; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
