@@ -15,6 +15,7 @@ Uso rápido:
   python atendimento_agente.py resolver 12
   python atendimento_agente.py alertar-entregador 3 "Cliente informou portão azul"
   python atendimento_agente.py confirmar-alerta 45
+  python atendimento_agente.py logs-ponte --canal ifood --limite 20
 """
 
 from __future__ import annotations
@@ -168,6 +169,11 @@ def main(argv: list[str] | None = None) -> int:
     p_conf = sub.add_parser("confirmar-alerta", help="Confirma leitura de alerta enviado pelo entregador")
     p_conf.add_argument("alerta_id", type=int)
 
+    p_logs = sub.add_parser("logs-ponte", help="Lista logs de erro recentes enviados pelo robô da pizzaria")
+    p_logs.add_argument("--canal", choices=["ifood", "food99"], help="Filtra por canal")
+    p_logs.add_argument("--limite", type=int, default=20, help="Quantidade máxima de registros (padrão: 20)")
+    p_logs.add_argument("--json", action="store_true", help="Retorna JSON completo")
+
     args = parser.parse_args(argv)
     base_url, api_key = carregar_config(env_path=args.env, url_arg=args.url)
 
@@ -250,6 +256,29 @@ def main(argv: list[str] | None = None) -> int:
                 {},
             )
             print(json.dumps(res, ensure_ascii=False))
+            return 0
+
+        if args.comando == "logs-ponte":
+            qs: dict[str, str] = {"limite": str(max(1, min(100, int(args.limite or 20))))}
+            if args.canal:
+                qs["canal"] = args.canal
+            _, res = _chamar_api(
+                base_url,
+                api_key,
+                "GET",
+                f"/api/v1/atendimento/agente/ponte-logs?{urllib.parse.urlencode(qs)}",
+            )
+            if args.json:
+                print(json.dumps(res, ensure_ascii=False, indent=2))
+            else:
+                logs = (res or {}).get("logs") or [] if isinstance(res, dict) else []
+                if not logs:
+                    print("Nenhum log de erro registrado para a ponte.")
+                else:
+                    for item in logs:
+                        ped = f" #{item['codigo_pedido_externo']}" if item.get("codigo_pedido_externo") else ""
+                        det = f" | {item['detalhe']}" if item.get("detalhe") else ""
+                        print(f"[{item['id']}] {item['criado_em']} | {item['canal']}{ped} [{item['nivel']}] {item['evento']}{det}")
             return 0
     except Exception as exc:
         print(f"ERRO: {exc}", file=sys.stderr)

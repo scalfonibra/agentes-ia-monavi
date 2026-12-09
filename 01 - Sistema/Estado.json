@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-08T14:32:00-03:00",
+  "atualizado_em": "2026-12-08T23:20:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,15 +16,16 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Fundacao do Projeto - Atendimento Monavi (PAM) criada em 04 - Projetos/Projeto - Atendimento Monavi/ promovendo CRM iFood e 99, com base no metodo Dellamarque (projeto-agente-atendimento.md) e diretrizes do Leonardo (<= 2 linhas, proatividade pico/55min/KDS, contorno empatico sem cupom e passagem humana); nenhum codigo do ERP ou robos alterado.",
-    "proximo_passo": "Proximo passo imediato (T01 - Projeto - Atendimento Monavi): testar hoje (08/12) a partir das 18h os robos iFood e 99Food no atendimento manual humano (clicando em Ligar iFood e Ligar 99Food no topo de Atendimento) e registrar eventuais erros antes de mexer em codigo. Pendencias gerais anteriores mantidas: (1) decidir automacao de baixa de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no Browser T3 para fechar 6 pedidos finais de 06/12 + historico e liquidos D+2; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Validacao e estabilizacao ao vivo do T01 (Projeto - Atendimento Monavi) em 6 deploys na VPS (b68acfb -> be86513, 44/44 testes OK): correcao de troca de chat iFood/99Food, ativacao do Cheguei, pausa 3,5-6s e 5 variacoes nao repetitivas ate 2 linhas, logs automaticos da ponte, filtro operador Sendbird, bloqueio em pedidos ja entregues, checkup 3 camadas na 99Food, e PDF de 3 paginas gerado para a mentoria.",
+    "proximo_passo": "Implementar e testar antes das 18h a Opcao A do Chat Bidirecional do Entregador (texto livre + frases rapidas restrito as paradas em rota em entregador.js + despacho_service.py + atendimento_service.py + server.py) e seguir com T02 do Projeto - Atendimento Monavi. Pendencias gerais anteriores mantidas: (1) decidir automacao de baixa de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no Browser T3 para fechar 6 pedidos finais de 06/12 + historico e liquidos D+2; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
       "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
       "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
-      "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom"
+      "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
+      "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos."
     ],
     "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
@@ -73,7 +74,7 @@
       {
         "nome": "Projeto - Atendimento Monavi",
         "pasta": "04 - Projetos/Projeto - Atendimento Monavi",
-        "status": "fundacao_vigente_em_t01_teste_ao_vivo_humano",
+        "status": "t01_concluido_ao_vivo_em_producao_be86513_proximo_chat_entregador_opcao_a_e_t02",
         "dono": "Operador Principal T3",
         "devolver_para": "Leonardo",
         "atualizado_em": "2026-12-08"

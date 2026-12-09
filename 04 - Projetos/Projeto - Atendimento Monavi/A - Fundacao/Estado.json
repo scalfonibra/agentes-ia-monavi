@@ -11,8 +11,8 @@
     "caminho": "vigente",
     "sequencia": "vigente"
   },
-  "etapa_atual": "T01 — Validacao ao vivo da ponte iFood e 99Food no atendimento humano (teste previsto hoje 2026-12-08 as 18h)",
-  "proximo_passo": "Leonardo testar hoje (08/12) os robos iFood e 99Food no atendimento manual ao vivo e reportar o que funcionou ou falhou antes de qualquer alteracao de codigo.",
+  "etapa_atual": "T01 concluido ao vivo em 2026-12-08 (be86513); preparando T02 e Chat Bidirecional do Entregador (Opcao A)",
+  "proximo_passo": "Implementar e testar fora do horario de pico (antes das 18h) a Opcao A do Chat Bidirecional do Entregador (texto livre + frases rapidas restrito as paradas em rota do entregador) e avancar no playbook T02.",
   "entregas": [
     {
       "nome": "Heranca de CRM iFood e 99 (robos separados, topbar unificada e instalacao PC)",
@@ -25,6 +25,18 @@
       "caminho": "A - Fundacao/",
       "data": "2026-12-08",
       "conteudo": "Promocao de CRM iFood e 99 para 04 - Projetos/Projeto - Atendimento Monavi com fundacao alinhada ao metodo Dellamarque e diretrizes do Leonardo (max. 2 linhas, proatividade pico/55min/KDS, contorno empatico sem cupom e handoff humano)."
+    },
+    {
+      "nome": "Estabilizacao ao vivo da ponte iFood/99Food + Cheguei + Checkup 99Food",
+      "caminho": "E:\\Banco de Dados Monavi\\app",
+      "data": "2026-12-08",
+      "conteudo": "6 deploys ao vivo (b68acfb -> be86513) com 44/44 testes OK: troca de chat iFood/99Food, ativacao do Cheguei, espera 3,5-6s e variacoes nao repetitivas ate 2 linhas, logs em tempo real, bloqueio pos-entrega, filtro operador Sendbird e checkup 3 camadas na 99Food."
+    },
+    {
+      "nome": "PDF explicativo do chat iFood e 99Food para o grupo da mentoria",
+      "caminho": "B - Base/Como_Funciona_Chat_iFood_99Food_Monavi.pdf",
+      "data": "2026-12-08",
+      "conteudo": "Guia visual em PDF (3 paginas A4, sem dados sensiveis) explicando arquitetura, funcionamento no iFood/99Food, ponte com entregador, regras e licoes aprendidas."
     }
   ],
   "trabalhos": [
@@ -32,15 +44,15 @@
       "id": "T01",
       "nome": "Validacao ao vivo da ponte iFood e 99Food (atendimento humano)",
       "gaps": ["G01"],
-      "status": "observando",
-      "proximo_passo": "Rodar turno ao vivo hoje (08/12) conversando manualmente nos dois canais e registrar falhas se houver."
+      "status": "concluido",
+      "proximo_passo": "Concluido e estabilizado ao vivo em 2026-12-08 (be86513)."
     },
     {
       "id": "T02",
       "nome": "Playbook de 2 linhas, rota real, proatividade (Pico / 55 min / KDS) e contorno empatico no iFood/99",
       "gaps": ["G02", "G03", "G04"],
-      "status": "sem comecar",
-      "proximo_passo": "Iniciar somente apos provar T01 ao vivo."
+      "status": "em andamento",
+      "proximo_passo": "Implementar fora do horario de pico (antes das 18h) a Opcao A do Chat Bidirecional do Entregador e avancar no playbook de 2 linhas, rota real, proatividade e contorno empatico."
     },
     {
       "id": "T03",
