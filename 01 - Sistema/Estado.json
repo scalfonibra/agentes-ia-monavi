@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T02:00:59-03:00",
+  "atualizado_em": "2026-12-09T12:12:37-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Implementadas e validadas localmente as Sub-etapas 2.1 (Chat Bidirecional do Entregador - Opcao A) e 2.2 (Raio-X da Rota Real + Playbook 2 linhas + Contorno Empatico) do Projeto - Atendimento Monavi (46/46 testes OK; paridade SHA256 OK com backup-vps/gestaocerta; sem deploy na VPS).",
-    "proximo_passo": "Aguardar aprovacao do Leonardo para publicar Sub-etapas 2.1 e 2.2 na VPS e em seguida avancar para Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min). Pendencias gerais anteriores mantidas: (1) decidir automacao de baixa de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (2) logar na 99Food/iFood/Rede/Tuna no Browser T3 para fechar 6 pedidos finais de 06/12 + historico e liquidos D+2; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Concluida Etapa 4.3 (Reavaliacao 7d do Cardapio Monavi, Marco 02/12 -> 09/12): snapshot snap_2026-12-09_2 capturado na VPS (+35,0% pedidos, +33,6% bruto, +35,3% margem Raio-X), fichas P13/P13P renomeadas para Calabresa c/ Cheddar (G)/(P) no Gestao Certa e ajuste do Kuat 2l (+R$ 4,00 no iFood) registrado no historico do Fruta Baixa.",
+    "proximo_passo": "Conferir se Kuat 2l (1615364) esta ativo no combo da 99Food, importar planilhas pendentes de iFood (50) e 99Food (27) para fechar semaforo conciliado e acompanhar medicao de 15d em 17/12. Mantidas pendencias anteriores: (1) aprovar deploy VPS das Sub-etapas 2.1 e 2.2 do PAM e avancar para 2.3; (2) decidir baixa automatica de fiados via desconto_cw e regra Pix LEONARDO -> Pro-labore; (3) opcional: corrigir falso positivo #88 no inicio_service.py; (4) instalar plugin-consolidacao-monavi-v1.1.zip no Muse; (5) sincronizar Pluggy no Cartao 8288, zerar extratos pendentes e revisar 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -90,9 +90,9 @@
       {
         "nome": "Projeto - Engenheiro de Cardapio Monavi",
         "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
-        "status": "v2.53.5_em_producao_regua_7_15_30d_agendada",
+        "status": "etapa_4_3_7d_concluida_aguardando_15d_em_17_12",
         "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
-        "atualizado_em": "2026-12-08"
+        "atualizado_em": "2026-12-09"
       }
     ]
   },
