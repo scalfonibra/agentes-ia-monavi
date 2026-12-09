@@ -1,0 +1,1523 @@
+[
+  {
+    "step": 0,
+    "dates": [],
+    "entries": []
+  },
+  {
+    "step": 1,
+    "dates": [
+      "2026-12-05"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 82,60, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, VIEIRA & OMENA LTDA, Transferência | Pix, -R$ 50,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-05",
+        "raw": "[text] \"5 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 96,54"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 54,09, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 42,45, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 164,90, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 46,78, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,09, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, CARLOS HENRIQUE SANTOS DE OLIVEIRA, Pix | Maquininha, R$ 10,00, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "dates": [
+      "2026-12-04"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 46,78, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,09, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, CARLOS HENRIQUE SANTOS DE OLIVEIRA, Pix | Maquininha, R$ 10,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,48, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, CARLOS HENRIQUE SANTOS DE OLIVEIRA, Pix | Maquininha, R$ 48,70, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento de vendas, Valor referente à liquidação de suas vendas de cartão., R$ 59,99, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-04",
+        "raw": "[text] \"4 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 225,71, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "dates": [
+      "2026-12-04",
+      "2026-12-03",
+      "2026-12-02"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento de vendas, Valor referente à liquidação de suas vendas de cartão., R$ 59,99, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-04",
+        "raw": "[text] \"4 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 225,71, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-03",
+        "raw": "[text] \"3 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 225,71"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,08, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, JOSE VITOR LIMA DA SILVA, Pix | Maquininha, R$ 9,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,19, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, JOSE VITOR LIMA DA SILVA, Pix | Maquininha, R$ 20,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-02",
+        "raw": "[text] \"2 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 196,98"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "dates": [
+      "2026-12-02",
+      "2026-12-01",
+      "2026-11-29"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade brand stone, JOSE VITOR LIMA DA SILVA, Pix | Maquininha, R$ 9,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,19, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, JOSE VITOR LIMA DA SILVA, Pix | Maquininha, R$ 20,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-02",
+        "raw": "[text] \"2 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 196,98"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 65,89, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 43,27, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-01",
+        "raw": "[text] \"1 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 87,82"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, GB COMERCIO DE CARNES & FRANGOS LTDA, Transferência | Pix, -R$ 342,97, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-29",
+        "raw": "[text] \"29 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 430,79"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 119,97, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "dates": [
+      "2026-12-01",
+      "2026-11-29",
+      "2026-11-28"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-12-01",
+        "raw": "[text] \"1 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 87,82"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, GB COMERCIO DE CARNES & FRANGOS LTDA, Transferência | Pix, -R$ 342,97, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-29",
+        "raw": "[text] \"29 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 430,79"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 119,97, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 52,83, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 71,08, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 45,24, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação | Crédito, R$ 80,68, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-28",
+        "raw": "[text] \"28 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 1,99"
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "dates": [
+      "2026-11-28",
+      "2026-11-27",
+      "2026-11-26"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 71,08, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 45,24, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação | Crédito, R$ 80,68, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-28",
+        "raw": "[text] \"28 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 1,99"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Djair Cavalcanti Da Silva, Transferência | Pix, -R$ 200,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-27",
+        "raw": "[text] \"27 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 201,99"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,56, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, ANDERSON MARINHO DO NASCIMENTO, Pix | Maquininha, R$ 57,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-26",
+        "raw": "[text] \"26 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 145,55"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,94, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "dates": [
+      "2026-11-26",
+      "2026-11-25"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,56, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, ANDERSON MARINHO DO NASCIMENTO, Pix | Maquininha, R$ 57,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-26",
+        "raw": "[text] \"26 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 145,55"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,94, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, LIDIANE VITORIA DA SILVA MARIANO, Pix | Maquininha, R$ 95,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,51, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, HEVILA DE OLIVEIRA SILVA SANTOS, Pix | Maquininha, R$ 52,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-25",
+        "raw": "[text] \"25 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 179,27, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "dates": [
+      "2026-11-25",
+      "2026-11-24",
+      "2026-11-22"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,51, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, HEVILA DE OLIVEIRA SILVA SANTOS, Pix | Maquininha, R$ 52,00, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-25",
+        "raw": "[text] \"25 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 179,27, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-24",
+        "raw": "[text] \"24 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 179,27"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, 69.631.170 NIXON KAUA CORREIA DA SILVA, Transferência | Pix, -R$ 17,19, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-22",
+        "raw": "[text] \"22 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 196,46"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 38,42, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 44,45, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 52,12, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "dates": [
+      "2026-11-22",
+      "2026-11-21"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-11-22",
+        "raw": "[text] \"22 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 196,46"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 38,42, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 44,45, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 52,12, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação | Crédito, R$ 61,47, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-21",
+        "raw": "[text] \"21 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 66,50, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, SENDAS DISTRIBUIDORA S/A, Transferência | Pix, -R$ 339,39, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow curve cycle, SENDAS DISTRIBUIDORA S/A, Devolução | Pix, R$ 339,39, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "dates": [
+      "2026-11-21",
+      "2026-11-20",
+      "2026-11-19"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-11-21",
+        "raw": "[text] \"21 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 66,50, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, SENDAS DISTRIBUIDORA S/A, Transferência | Pix, -R$ 339,39, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow curve cycle, SENDAS DISTRIBUIDORA S/A, Devolução | Pix, R$ 339,39, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, SENDAS DISTRIBUIDORA S/A, Transferência | Pix, -R$ 339,39, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-20",
+        "raw": "[text] \"20 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 405,89"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 54,75, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 74,54, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-19",
+        "raw": "[text] \"19 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 276,60"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, R$ 42,07, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 11,
+    "dates": [
+      "2026-11-20",
+      "2026-11-19",
+      "2026-11-18",
+      "2026-11-17"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-11-20",
+        "raw": "[text] \"20 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 405,89"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 54,75, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 74,54, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-19",
+        "raw": "[text] \"19 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 276,60"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 42,07, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 87,41, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-18",
+        "raw": "[text] \"18 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 147,12"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "dates": [
+      "2026-11-18",
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-11-18",
+        "raw": "[text] \"18 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 147,12"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      }
+    ]
+  },
+  {
+    "step": 13,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 14,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 15,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 17,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 18,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 19,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 20,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 21,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 22,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 23,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 24,
+    "dates": [
+      "2026-11-17",
+      "2026-11-14",
+      "2026-11-11"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 57,63, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 30,49, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-17",
+        "raw": "[text] \"17 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-14",
+        "raw": "[text] \"14 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 51,87"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,87, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 48,03, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-11",
+        "raw": "[text] \"11 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 48,03"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,03, jade chevron right"
+      }
+    ]
+  }
+]

@@ -1,0 +1,652 @@
+[
+  {
+    "step": 0,
+    "dates": [
+      "09/12/2026"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "date": "09/12/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 5.721,68"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 116,18"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 5.837,86"
+      }
+    ]
+  },
+  {
+    "step": 1,
+    "dates": [
+      "03/12/2026",
+      "02/12/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 116,18"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 5.837,86"
+      },
+      {
+        "kind": "date",
+        "date": "03/12/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 1.322,50"
+      },
+      {
+        "kind": "date",
+        "date": "02/12/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 1.322,50"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 61,47"
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "dates": [
+      "27/11/2026",
+      "25/11/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 61,47"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.088,92"
+      },
+      {
+        "kind": "date",
+        "date": "27/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Dock Instituicao De Pagamento S.a., - R$ 1.782,51"
+      },
+      {
+        "kind": "date",
+        "date": "25/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 1.782,51"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 1.500,00"
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "dates": [
+      "18/11/2026"
+    ],
+    "entries": [
+      {
+        "kind": "saldo",
+        "saldo": "R$ 1.782,51"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 1.500,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 66,65"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.349,16"
+      },
+      {
+        "kind": "date",
+        "date": "18/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 102,79"
+      },
+      {
+        "kind": "item",
+        "raw": "Retenção de crédito, Crédito, - R$ 2.876,42"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "dates": [
+      "11/11/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Retenção de crédito, Crédito, - R$ 2.876,42"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 60,49"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.039,70"
+      },
+      {
+        "kind": "date",
+        "date": "11/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix Cartão de Crédito iFood Pago, + R$ 4.000,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Leonardo Evangelista Scalfoni, - R$ 4.000,00"
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "dates": [],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Pix Cartão de Crédito iFood Pago, + R$ 4.000,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Leonardo Evangelista Scalfoni, - R$ 4.000,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 304,86"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, 62.333.400 Jose Carlos Santos De Oliveira Filho, - R$ 755,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Andersson De Andrade Justino, - R$ 2.774,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 77,84"
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "dates": [
+      "04/11/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 2.774,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 77,84"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.911,70"
+      },
+      {
+        "kind": "date",
+        "date": "04/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 2.487,29"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 24,38"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 26,13"
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "dates": [
+      "03/11/2026",
+      "28/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 24,38"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 26,13"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 1.312,81"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 1.224,99"
+      },
+      {
+        "kind": "date",
+        "date": "03/11/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 37,38"
+      },
+      {
+        "kind": "date",
+        "date": "28/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 37,38"
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "dates": [
+      "28/10/2026",
+      "27/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 37,38"
+      },
+      {
+        "kind": "date",
+        "date": "28/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 37,38"
+      },
+      {
+        "kind": "item",
+        "raw": "Retenção - Pagamento fatura cartão, Retenção de Repasse, - R$ 3.285,23"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 67,47"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.390,08"
+      },
+      {
+        "kind": "date",
+        "date": "27/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 924,33"
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "dates": [
+      "21/10/2026",
+      "14/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 924,33"
+      },
+      {
+        "kind": "date",
+        "date": "21/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 924,33"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 77,17"
+      },
+      {
+        "kind": "item",
+        "raw": "Retenção de crédito, Crédito, - R$ 2.876,42"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.877,92"
+      },
+      {
+        "kind": "date",
+        "date": "14/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "dates": [
+      "14/10/2026",
+      "07/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "+ R$ 3.877,92"
+      },
+      {
+        "kind": "date",
+        "date": "14/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 2.556,18"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jose Carlos Santos De Oliveira Filho, - R$ 1.655,50"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 78,82"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.961,03"
+      },
+      {
+        "kind": "date",
+        "date": "07/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 329,47"
+      }
+    ]
+  },
+  {
+    "step": 11,
+    "dates": [
+      "07/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jose Carlos Santos De Oliveira Filho, - R$ 1.655,50"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 78,82"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.961,03"
+      },
+      {
+        "kind": "date",
+        "date": "07/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 329,47"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Humberto Douglas Da Silva, - R$ 465,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jonas Jose Da Silva, - R$ 375,00"
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "dates": [],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 465,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jonas Jose Da Silva, - R$ 375,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Braitnner Kauã Carneiro Rodrigues, - R$ 307,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Suan Caique De Farias Gomes, - R$ 305,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Aps Locacao Ltda, - R$ 1.415,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Cardapio Web Servicos De Tecnologia Ltda, - R$ 279,97"
+      }
+    ]
+  },
+  {
+    "step": 13,
+    "dates": [],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Cardapio Web Servicos De Tecnologia Ltda, - R$ 279,97"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Djair Cavalcanti Da Silva, - R$ 437,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 64,68"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 14,78"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.250,37"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 742,53"
+      }
+    ]
+  },
+  {
+    "step": 14,
+    "dates": [
+      "05/10/2026",
+      "01/10/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 742,53"
+      },
+      {
+        "kind": "date",
+        "date": "05/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 107,01"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, João Everton Albuquerque Feitoza, - R$ 271,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, John Victor De Lima Ferreira, - R$ 145,00"
+      },
+      {
+        "kind": "date",
+        "date": "01/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 523,01"
+      }
+    ]
+  },
+  {
+    "step": 15,
+    "dates": [
+      "01/10/2026",
+      "30/09/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 145,00"
+      },
+      {
+        "kind": "date",
+        "date": "01/10/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 523,01"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, S Vieira Da Silva Eireli, - R$ 245,42"
+      },
+      {
+        "kind": "date",
+        "date": "30/09/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 768,43"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Dock Instituicao De Pagamento S.a., - R$ 2.669,20"
+      },
+      {
+        "kind": "item",
+        "raw": "Taxa de antecipação, Antecipação semanal, - R$ 69,80"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.507,43"
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "dates": [
+      "28/09/2026"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "- R$ 69,80"
+      },
+      {
+        "kind": "item",
+        "raw": "Antecipação semanal, Vendas iFood, + R$ 3.507,43"
+      },
+      {
+        "kind": "date",
+        "date": "28/09/2026"
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 528,56"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Suan Caique De Farias Gomes, - R$ 246,00"
+      },
+      {
+        "kind": "item",
+        "raw": "Pix enviado, Jaciara Dos Santos Scalfoni Ltda, - R$ 774,56"
+      }
+    ]
+  }
+]

@@ -1,0 +1,287 @@
+[
+  {
+    "step": 0,
+    "dates": [
+      "2026-12-09",
+      "2026-12-08",
+      "2026-12-06"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-12-09",
+        "raw": "[text] \"9 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 54,49"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,86, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação | Crédito, R$ 57,35, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-08",
+        "raw": "[text] \"8 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 101,15, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-06",
+        "raw": "[text] \"6 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 101,15"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, ANDRADE FRIOS LTDA, Transferência | Pix, -R$ 39,73, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 1,
+    "dates": [
+      "2026-12-08",
+      "2026-12-06",
+      "2026-12-05"
+    ],
+    "entries": [
+      {
+        "kind": "date",
+        "iso": "2026-12-08",
+        "raw": "[text] \"8 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 101,15, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-06",
+        "raw": "[text] \"6 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 101,15"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, ANDRADE FRIOS LTDA, Transferência | Pix, -R$ 39,73, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-05",
+        "raw": "[text] \"5 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 140,88"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,82, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,56, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, CARLOS EMANUEL CLEMENTINO DA SILVA, Pix | Maquininha, R$ 57,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,25, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 45,12, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "dates": [
+      "2026-12-04"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,56, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade brand stone, CARLOS EMANUEL CLEMENTINO DA SILVA, Pix | Maquininha, R$ 57,00, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,25, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 45,12, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,33, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 46,72, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-04",
+        "raw": "[text] \"4 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 190,80, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 4,65, jade chevron right"
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "dates": [
+      "2026-12-04",
+      "2026-12-01"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 46,72, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-04",
+        "raw": "[text] \"4 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 190,80, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 4,65, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 93,13, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,42, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,51, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,95, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,18, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-01",
+        "raw": "[text] \"1 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "dates": [
+      "2026-12-01",
+      "2026-11-29"
+    ],
+    "entries": [
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 48,51, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,95, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 59,18, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-12-01",
+        "raw": "[text] \"1 dez 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 0,00"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, JACIARA DOS SANTOS SCALFONI LTDA, Transferência | Pix, -R$ 207,41, jade chevron right"
+      },
+      {
+        "kind": "date",
+        "iso": "2026-11-29",
+        "raw": "[text] \"29 nov 2026\""
+      },
+      {
+        "kind": "saldo",
+        "saldo": "R$ 207,41"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 2,58, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade arrow left right, Recebimento vendas, Antecipação, R$ 51,71, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade piggy bank, Dinheiro Guardado, Cartão Mais Limite, -R$ 3,66, jade chevron right"
+      },
+      {
+        "kind": "item",
+        "raw": "jade percent box, Cobrança de tarifa, Tarifa | Pix maquininha, -R$ 0,73, jade chevron right"
+      }
+    ]
+  }
+]
