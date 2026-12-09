@@ -11,8 +11,8 @@
     "caminho": "vigente",
     "sequencia": "vigente"
   },
-  "etapa_atual": "T01 concluido ao vivo em 2026-12-08 (be86513); preparando T02 e Chat Bidirecional do Entregador (Opcao A)",
-  "proximo_passo": "Implementar e testar fora do horario de pico (antes das 18h) a Opcao A do Chat Bidirecional do Entregador (texto livre + frases rapidas restrito as paradas em rota do entregador) e avancar no playbook T02.",
+  "etapa_atual": "T01 concluido ao vivo em 2026-12-08 (be86513); T02 Sub-etapas 2.1 (Chat Bidirecional do Entregador - Opcao A) e 2.2 (Raio-X da Rota Real + Playbook 2 linhas + Contorno Empatico) implementadas e testadas localmente, aguardando aprovacao do Leonardo para publicar na VPS",
+  "proximo_passo": "Aguardar aprovacao do Leonardo para publicar Sub-etapas 2.1 e 2.2 na VPS (fora do horario de pico) e em seguida avancar para Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min).",
   "entregas": [
     {
       "nome": "Heranca de CRM iFood e 99 (robos separados, topbar unificada e instalacao PC)",
@@ -52,7 +52,7 @@
       "nome": "Playbook de 2 linhas, rota real, proatividade (Pico / 55 min / KDS) e contorno empatico no iFood/99",
       "gaps": ["G02", "G03", "G04"],
       "status": "em andamento",
-      "proximo_passo": "Implementar fora do horario de pico (antes das 18h) a Opcao A do Chat Bidirecional do Entregador e avancar no playbook de 2 linhas, rota real, proatividade e contorno empatico."
+      "proximo_passo": "Sub-etapas 2.1 (Chat Bidirecional do Entregador - Opcao A) e 2.2 (Raio-X da Rota Real + Playbook 2 linhas + Contorno Empatico) implementadas e testadas localmente, aguardando aprovacao do Leonardo para publicar na VPS; em seguida vira 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min)."
     },
     {
       "id": "T03",

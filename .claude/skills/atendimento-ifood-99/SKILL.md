@@ -9,12 +9,12 @@ description: Ative quando for atender ou responder mensagens de clientes no chat
 
 Os clientes mandam mensagem no chat da 99 e do iFood e, na correria, ninguém responde. Esta skill faz o Muse olhar a caixa de entrada do Gestão Certa, ler o Raio-X do pedido e responder no jeito da Monavi: texto curto, só com o que o sistema mostra. Quem digita no portal é a extensão "ponte de chat" do Brave. O Muse trabalha só pelo terminal.
 
-Decisões do Leonardo em 05/12/2026: começar só respondendo as conversas; sem cupom e sem pedido de desculpas; minutos só em faixa e só se o sistema tiver um tempo confiável; avisar quando o pedido sair e quando o entregador apertar "Cheguei" (se o sistema mostrar isso com clareza).
+Decisões vigentes (fundação `08/12` + Sub-etapas `2.1` e `2.2`): respostas em no máximo **2 linhas (2 frases curtas)**, até 280 caracteres, sem enrolação, sem parecer robô e sem dizer "vou transferir"; **contorno empático sem cupom** quando houver reclamação de demora ou `idade_min >= 60` (*"Entendo a sua insatisfação, hoje tivemos uma demanda muito grande de pedidos."* + status/rota real), sem pedir desculpas frias quando o cliente apenas perguntou o status; rota real no Raio-X (`rota_total`, `rota_entregues`, `paradas_antes`, `chegou_na_parada_anterior`, `idade_min`); avisos proativos (`proativo_saida`, `cheguei`, `nao_entregue`) e Chat Bidirecional do Entregador (Opção A) já ativos no sistema, restando para `T02.3` a automação proativa de pico/enxurrada e alerta aos 55 min.
 
 
-## Recado para o Muse (05/12)
+## Regras operacionais do Muse (atualizado Sub-etapas 2.1 e 2.2)
 
-As duas coisas que você pediu já estão prontas. O caminho principal é o `inbox` em texto, no terminal. No Brave, com o Gestão Certa logado, você também pode abrir a URL `?formato=texto` ou ler pela aba Atendimento — é o mesmo conteúdo. Sem pedido vinculado não há Raio-X: nunca adivinhe o status; peça o número do pedido (ou o nome que está no pedido) e, se não achar, passe para uma pessoa. Continua valendo o modo teste: só sugerir, sem enviar, até o Leonardo autorizar.
+O caminho principal é o `inbox` em texto, no terminal. No Brave, com o Gestão Certa logado, você também pode abrir a URL `?formato=texto` ou ler pela aba Atendimento — é o mesmo conteúdo. Sem pedido vinculado não há Raio-X: nunca adivinhe o status; peça o número do pedido (ou o nome que está no pedido) e, se não achar, passe para uma pessoa. Continua valendo respeitar o modo autorizado (`responder` apenas quando configurado/autorizado).
 
 
 ## De onde vem o inbox (texto)
@@ -141,8 +141,8 @@ No `inbox --json`, cada conversa traz, entre outros campos:
 - `codigo_pedido_externo`, `numero_pedido_cw` (podem vir vazios)
 - `nao_lidas`, `ultima_direcao` (`cliente` ou `loja`), `ponte_ativa`
 - `mensagens`: `id`, `direcao`, `texto`, `status_envio` (`recebida`, `enviada`, `erro`), `criado_em`
-- `raio_x`: `encontrado`, `etapa_operacional`, `etapa_rotulo`, `idade_min`, `itens_resumo`, `kds_status`, `entregador_nome`, `distancia_entregador_m`, `paradas_antes`, `nao_entregue_motivo`
-- `sugestao_ia`: texto sugerido pelo sistema (use como pista, não copie se estiver longo, pedindo desculpas ou falando de pedido velho)
+- `raio_x`: `encontrado`, `etapa_operacional`, `etapa_rotulo`, `idade_min`, `itens_resumo`, `kds_status`, `entregador_nome`, `distancia_entregador_m`, `paradas_antes`, `rota_total`, `rota_entregues`, `chegou_na_parada_anterior`, `nao_entregue_motivo`
+- `sugestao_ia`: texto sugerido pelo sistema (use como pista, respeitando o teto de 2 linhas / 280 caracteres)
 
 O que cada dado autoriza a falar:
 
@@ -150,13 +150,13 @@ O que cada dado autoriza a falar:
 |---|---|
 | `etapa_operacional` / `etapa_rotulo` (em preparo, pronto, saiu, chegou, entregue) | Sim, com as palavras dos modelos, se `encontrado` for verdadeiro |
 | `entregador_nome` | Sim, só o primeiro nome |
-| `paradas_antes` | Sim, no jeito "tem dois na frente" / "o seu é o próximo" |
-| `idade_min` | Não falar o número cru. Não inventar atraso nem desculpa |
+| `paradas_antes`, `rota_total`, `rota_entregues`, `chegou_na_parada_anterior` | Sim. Quando `em_rota` e `rota_total > 1`, informar com transparência: *"saiu com X entregas, já concluiu Y e a sua é a próxima / faltam Z"* |
+| `idade_min` | Não falar o número cru. Se `idade_min >= 60` (ou cliente reclamar de demora), aplicar contorno empático + status/rota real |
 | `distancia_entregador_m` | **Nunca.** Não fale metros nem quilômetros |
 | telefone do entregador | **Nunca.** Se aparecer, não repasse |
-| tempo em minutos até a casa | Só se o JSON trouxer um tempo confiável até essa parada. **Hoje o inbox não traz esse campo.** Sem ele, não fale minutos |
+| tempo em minutos até a casa | Só se o JSON trouxer um tempo confiável até essa parada. Sem ele, não fale minutos |
 
-O inbox de hoje **não traz**, de forma clara: quantos já foram entregues na rota, se o entregador já está na porta do outro cliente, `saida_em`, `chegou_em`, nem o tempo estimado até o cliente. Se um desses campos aparecer no JSON no futuro, aí pode usar. Até lá, use só o que estiver visível (`etapa`, `entregador_nome`, `paradas_antes`).
+O `inbox`, o `_gerar_resposta_deterministica` e o Raio-X já trazem `rota_total`, `rota_entregues`, `paradas_antes`, `chegou_na_parada_anterior` e `idade_min`. Tempo estimado em minutos até a casa continua fora do Raio-X: não invente minutos nem fale distância em m/km ou telefone do entregador.
 
 ## Conversa sem vínculo (sem Raio-X)
 
@@ -195,7 +195,7 @@ Horário padrão, ainda **a decidir** pelo Leonardo: atendimento das 18h à meia
 | Saudação | "boa noite", "oi", "olá", "boa tarde", sem outra pergunta | Cumprimentar e oferecer ajuda. Se vier junto com pergunta, vá direto à pergunta, começando com o cumprimento | "Boa noite! Como posso te ajudar?" |
 | "Já saiu?" / "cadê meu pedido?" | Pergunta de status | Falar a etapa que o Raio-X mostra, sem inventar. Ver modelos da seção seguinte | "Sim, seu pedido já está na rua. O seu é o próximo." |
 | "Falta muito?" / "tá chegando?" | Pergunta de tempo ou proximidade | Posição na rota, se `paradas_antes` existir. Minutos **só** se o sistema trouxer tempo confiável (hoje não traz) | "Ele já está na rua e o seu é o próximo." |
-| "Tá demorando" / "já tem mais de uma hora" | Reclamação de espera, sem item errado | **Não pedir desculpas.** Só o status atual, como em "já saiu?". Não mandar aviso só porque passou de 40 ou 60 minutos | "Seu pedido ainda está sendo preparado. Assim que sair pra entrega eu te aviso." |
+| "Tá demorando" / "já tem mais de uma hora" (ou `idade_min >= 60`) | Reclamação de demora, sem item errado | **Contorno empático sem cupom:** acolher com empatia (*"Entendo a sua insatisfação, hoje tivemos uma demanda muito grande de pedidos."*) seguido do status/rota real, em no máximo 2 linhas. **Não** oferecer cupom/desconto e **não** pedir desculpas frias se o cliente apenas perguntou o status sem reclamar (`idade_min < 60`) | "Entendo a sua insatisfação, hoje tivemos uma demanda muito grande de pedidos. Seu pedido já saiu com Tales: saiu com 3 entregas, já concluiu 1 e falta 1 entrega antes da sua." |
 | Troca de endereço | "quero mudar o endereço", endereço novo | Não muda nada no portal. Pedir o endereço completo, se faltar. Recolher e **passar para uma pessoa** (`travar`), porque o script não grava endereço e alguém precisa conferir taxa e área. Não promete "sem custo" nem "vai dar certo" | "Me manda o endereço completo (rua, número, bairro e ponto de referência), por favor." Depois: "Anotei. Vou passar pra equipe conferir se dá pra entregar aí." |
 | Telefone errado / telefone novo | "meu telefone está errado", "quero adicionar um número" | Pedir o número com DDD. O script não grava telefone: recolher e **passar para uma pessoa**, para alguém avisar o entregador | "Me passa o número com DDD, por favor." Depois: "Pronto, anotei. Vou passar pra equipe." |
 | Reclamação, reembolso, cancelamento, pizza errada ou item faltando | Cliente bravo, "quero meu dinheiro", "veio errado", "faltou" | **Passar para uma pessoa** na hora. Texto só: "Aguarda um momentinho que eu vou verificar o seu caso!" Não oferece cupom nem desconto. Com envio autorizado: `travar <id> "motivo" --avisar` | "Aguarda um momentinho que eu vou verificar o seu caso!" |
@@ -204,7 +204,7 @@ Horário padrão, ainda **a decidir** pelo Leonardo: atendimento das 18h à meia
 
 ## Modelos curtos (jeito da casa)
 
-Textos de 1 a 3 frases, sem enrolação, sem desculpa, sem promoção. Pode variar um pouco as palavras, mas não o fato e não o tamanho (no máximo uns 400 caracteres). Nunca diga que é robô ou IA, nem "vou transferir".
+Textos em no máximo **2 linhas (2 frases curtas)**, até **280 caracteres**, sem enrolação, sem parecer robô e sem cupom/desconto. Nunca diga que é robô ou IA, nem "vou transferir".
 
 **Sem vínculo / sem Raio-X**
 - "Boa noite! Me passa o número do pedido que aparece no app, por favor, que eu já vejo pra você."
@@ -220,16 +220,12 @@ Textos de 1 a 3 frases, sem enrolação, sem desculpa, sem promoção. Pode vari
 - "Seu pedido já está pronto. Estamos aguardando o entregador. Assim que sair eu te aviso."
 
 **Já saiu (use só o que o Raio-X mostrar)**
-- "Sim, seu pedido já está na rua."
-- "Sim, seu pedido já está na rua. O entregador {nome} está indo direto pro seu endereço."
-- Com `paradas_antes` igual a 0: "Sim, seu pedido já está na rua. O seu é o próximo."
-- Com `paradas_antes` maior que 0: "Sim, seu pedido já está na rua. Ele está com mais {paradas_antes} pedido(s). O seu vem em seguida."
-- "Fique atento ao chat: eu te aviso quando chegar na sua porta." (juntar quando couber)
-
-**Quando o sistema tiver** (não usar até o inbox mostrar o dado):
-- "Ele já entregou dois e o seu é o próximo."
-- "Tem um pedido na frente. Ele já está na porta do outro cliente."
-- Faixas de tempo, só com tempo confiável do sistema, nunca o número exato: "deve estar chegando"; "uns 15 minutos da sua casa"; "uns 20 minutos da sua casa". Sem esse dado, não fale minutos.
+- Quando `rota_total > 1` e `paradas_antes == 0`: "Seu pedido já saiu com {nome}: saiu com {rota_total} entregas, já concluiu {rota_entregues} e o seu é o próximo."
+- Quando `rota_total > 1` e `paradas_antes == 1`: "Seu pedido já saiu com {nome}: saiu com {rota_total} entregas, já concluiu {rota_entregues} e falta 1 entrega antes da sua."
+- Quando `rota_total > 1` e `paradas_antes > 1`: "Seu pedido já saiu com {nome}: saiu com {rota_total} entregas, já concluiu {rota_entregues} e faltam {paradas_antes} antes da sua."
+- Sem `rota_total > 1`: "Seu pedido já saiu para entrega com {nome}." (e "O seu é o próximo." se `paradas_antes == 0`).
+- Com reclamação de demora ou `idade_min >= 60`: prefixar com "Entendo a sua insatisfação, hoje tivemos uma demanda muito grande de pedidos." mantendo no máximo 2 frases curtas.
+- Faixas de tempo: só com tempo confiável do sistema (o Raio-X ainda não traz minutos até a casa). Nunca falar distância em m/km nem telefone do entregador.
 
 **Entregue há pouco (menos de 3 horas)**
 - "Aqui no sistema seu pedido consta como entregue às {hora}. Está tudo certo aí?"
@@ -238,55 +234,36 @@ Textos de 1 a 3 frases, sem enrolação, sem desculpa, sem promoção. Pode vari
 **Fora do horário (padrão a decidir: 18h à meia-noite)**
 - "Nosso atendimento é das 18h à meia-noite. Assim que abrir eu te respondo."
 
-## Avisos proativos (saiu e "Cheguei")
+## Avisos proativos e Chat do Entregador
 
-O Leonardo quer:
+Já estão implementados e ativos no sistema:
 
-1. Todo pedido que **saiu de verdade**: "Seu pedido já saiu pra entrega. Fique atento ao chat: eu te aviso quando chegar na sua porta." Se a rota tiver mais pedidos e o sistema mostrar isso: "Ele saiu com mais dois."
-2. Quando o entregador apertar **"Cheguei"** no app: mensagem educada e curta, dizendo que chegou na porta, vai aguardar uns 5 minutos e, se ninguém aparecer, segue para a próxima entrega ou volta para a pizzaria.
+1. **Saída para entrega (`proativo_saida`):** aviso automático na saída da viagem (`proativo_saida_ativo`).
+2. **Chegada do entregador (`cheguei`):** quando o entregador aperta **"Cheguei"** no app (`proativo_chegou_ativo`), o sistema envia aviso curto informando que o entregador chegou e aguarda ~5 minutos.
+3. **Não entregue (`nao_entregue`):** quando o entregador registra que não conseguiu entregar ou alerta endereço (`proativo_nao_entregue_ativo`).
+4. **Chat Bidirecional do Entregador (Opção A):** o entregador visualiza mensagens do cliente e pode enviar texto livre (até 200 caracteres) ou frases rápidas nas paradas em rota de iFood/99Food (`origem="proativo_entregador"`, bloqueio automático após entrega).
 
-**Quando o sistema tiver.** Hoje o script **não tem** um comando de "pedidos que acabaram de sair" nem de "o entregador apertou Cheguei". O `inbox` também não traz `saida_em` nem `chegou_em` de forma clara.
-
-```
-SE o inbox (ou um comando novo) mostrar com clareza que o pedido acabou de sair, e ainda não houve aviso da loja sobre isso:
-  sugerir (no modo teste) ou enviar (se autorizado) o texto curto de "saiu pra entrega"
-SENÃO SE mostrar com clareza que o entregador apertou "Cheguei" neste pedido, e ainda não houve esse aviso:
-  sugerir ou enviar o texto dos 5 minutos
-SENÃO:
-  não inventar o aviso
-```
-
-Exemplos, para quando o sistema tiver o gatilho:
-
-- "Seu pedido já saiu pra entrega. Fique atento ao chat: eu te aviso quando chegar na sua porta."
-- "Seu pedido já saiu pra entrega. Ele saiu com mais {n} pedidos. Fique atento ao chat: eu te aviso quando chegar na sua porta."
-- Com próxima entrega: "O entregador {nome} chegou no seu endereço e vai aguardar uns 5 minutos. Se ninguém aparecer, ele segue para a próxima entrega."
-- Sem próxima entrega: "O entregador {nome} chegou no seu endereço e vai aguardar uns 5 minutos. Se ninguém aparecer, ele volta para a pizzaria."
-
-Não mande aviso só porque o pedido fez 60 minutos. O aviso de saída já cobre isso. Chegada automática por GPS fica para depois: no MVP, só o botão "Cheguei", quando o sistema mostrar.
+**Próximo passo (`T02.3`):** automação proativa de pico/enxurrada e alerta automático aos 55 minutos.
 
 ## Regras que não podem ser quebradas
 
+- Máximo de **2 linhas (2 frases curtas)**, até **280 caracteres**, sem enrolação, sem parecer robô e sem dizer "vou transferir".
 - Nunca inventar status, tempo, preço, taxa, estoque, promoção ou desconto.
 - Nunca oferecer cupom, desconto ou "vou te compensar".
-- Nunca pedir desculpas (nem aos 40, nem aos 60 minutos).
+- Contorno empático: usar *"Entendo a sua insatisfação, hoje tivemos uma demanda muito grande de pedidos."* + status/rota real **apenas** quando o cliente reclamar de demora ou quando `idade_min >= 60`. Sem reclamação e `idade_min < 60`, nunca pedir desculpas frias.
 - Nunca mudar nada na administração do iFood, da 99 ou do Cardápio Web (loja aberta ou fechada, preços, pausar sabor, promoção).
-- Nunca falar a distância em metros ou o telefone do entregador.
+- Nunca falar a distância em metros/km ou o telefone do entregador.
 - Uma resposta por mensagem nova do cliente. Não responder duas vezes a mesma mensagem (use o `id` da mensagem do cliente como trava).
-- Textos curtos, no jeito dos exemplos.
 - Só o que o sistema mostra. Se faltar dado, passe para uma pessoa.
 - Nunca imprimir a chave de API.
 - No modo teste, nenhum comando de escrita.
 
-## O que o script ainda não tem
+## O que falta para `T02.3` e limitações atuais
 
-Anote para não improvisar em cima:
-
-- Não há comando de leitura de um pedido ou de uma conversa isolada: o Raio-X vem só no `inbox`.
-- Não há modo "só sugerir" no próprio script: o modo teste é o Muse **não** rodar `responder` nem os outros comandos de escrita.
-- Não há comando de avisos proativos ("acabou de sair" / "apertou Cheguei"), nem registro de "já avisei este pedido".
-- O `inbox` de hoje não traz tempo estimado confiável até a casa, nem "já entregou X", nem "está na porta do outro cliente".
-- Não há comando para gravar telefone ou endereço novo: nesses casos, recolher o dado e passar para uma pessoa com `travar` (só depois da autorização de envio).
+- **Pendente para `T02.3`:** automação proativa de pico/enxurrada e alerta proativo aos 55 minutos.
+- Não há comando de leitura de um pedido ou de uma conversa isolada fora do `inbox` / API.
+- O `inbox` não traz tempo estimado em minutos até a casa do cliente.
+- Não há comando para gravar telefone ou endereço novo: nesses casos, recolher o dado e passar para uma pessoa com `travar`.
 
 ## Passar para uma pessoa
 
