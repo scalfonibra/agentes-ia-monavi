@@ -20,12 +20,13 @@ Após rodar `scripts/coletar_downloads_muse.py --verificar` e `scripts/verificar
 4. **Maquininha Ton (`Galego` / `Lourdes`):**
    - Pedido de delivery em cartão (`credit_card` / `debit_card`) ausente na Rede e na Tuna → sinalizar com nome do motoboy e horário exato da entrega para conferência nos comprovantes Ton.
 5. **Duplicidade Pix Rede × Extrato Bancário Itaú:**
-   - Quando um Pix QR passado na maquininha Rede já foi conciliado no pedido via extrato bancário (`PIX QRS ...`), a linha correspondente na Rede fica `sem_pedido` — sinalizar para **não duplicar** receita.
-6. **Dinheiro físico (`money`) e Fiado (`debt_book`):**
-   - Retiradas em dinheiro vão para conferência física no envelope do caixa.
-   - Fiados de colaboradores (`debt_book`, `eh_lanche_equipe = 0`) entram no controle de fiados; lanche interno da equipe (`eh_lanche_equipe = 1`, cliente `Pizzaria Monavi`) **não** entra em receita.
-7. **Vendas avulsas na maquininha (`sem_pedido`):**
-   - Valores pequenos ou sem pedido no CW (ex.: bebida/adicional no balcão) devem ser listados com hora, modalidade, NSU e valor para confirmação do Leonardo.
+   - Quando um Pix QR passado na maquininha Rede já foi conciliado no pedido via extrato bancário (`PIX QRS ...`), a linha correspondente na Rede fica `sem_pedido` — vincular o espelho `maquininha_vendas` ao pedido preservando `[ext:...]` para **não duplicar** receita.
+6. **Dinheiro físico (`money`), Fiado (`debt_book`) e Vendas Negadas/Expiradas:**
+   - Retiradas em dinheiro vão apenas como informativo de gaveta (`dinheiro_gaveta_informativo`).
+   - Fiados (`debt_book`, `eh_lanche_equipe = 0`) já entram sozinhos na folha semanal (`fiados_service.py`) e devem ser marcados `conferido = 1` automaticamente; lanche interno da equipe (`eh_lanche_equipe = 1`, cliente `Pizzaria Monavi`) **não** entra em receita.
+   - Transações da Rede com `status_venda IN ('negada','desfeita','expirado','cancelada','estornada')` nunca foram cobradas e são filtradas fora das vendas soltas.
+7. **Vendas pagas soltas (`sem_pedido`) e Compostos (`1:N` / `N:1` / complementos):**
+   - Toda venda paga/aprovada solta na Rede tem pedido correspondente (inclusive soma de 2 pedidos do mesmo cliente, 2 cobranças seguidas em <= 3 min para 1 pedido, complemento `Rede/Dinheiro + Pix`, 2 Pix separados ou diferença de valor cobrada na entrega). Usar `[SUGESTOES_COMPOSTAS_OU_DIFERENCA]` de `auditar_vinculos_caixa.py`.
 
 ## Segurança
 - Nunca executar escrita direta em `monavi_novo.db` na VPS. Todas as auditorias SQL são estritamente `?mode=ro`.

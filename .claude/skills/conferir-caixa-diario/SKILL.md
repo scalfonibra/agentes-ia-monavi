@@ -2,141 +2,154 @@
 name: conferir-caixa-diario
 description: >-
   Executa o fechamento e a conciliação diária de caixa da Pizzaria Monavi no
-  Gestão Certa: baixa os relatórios de D-1 (+ madrugada de D) nos 5 portais
-  (99Food, iFood, Rede, Pluxee Alimentação/Refeição e Tuna), valida os
-  arquivos em disco, consolida sem gastar tokens via Planilhas Monavi Entrada,
-  valida o gate fail-closed via API/VPS (somente leitura) e cruza pedido a pedido
-  por valor, modalidade e horário real de entrega (detectando trocas de forma
-  de pagamento pelos entregadores e pagamentos divididos). Use sempre que o
-  Leonardo pedir "iniciar consolidação", "iniciar relatórios do dia",
-  "puxar relatório do dia", "conferir caixa", "fechar caixa",
-  "baixar relatórios dos portais" ou "conciliar pagamentos do dia".
+  Gestão Certa em 5 fases (Pré-voo Único de Logins -> Coleta Mobile com
+  Fechamento Imediato de Segurança -> 5 Portais Web Sem Popup -> Subagente flash
+  + Revisão pelo Principal -> Auditoria Independente e Relatório Somente de
+  Exceções). Baixa D-1 (+ madrugada de D) nos 5 portais (99Food, iFood, Rede,
+  Pluxee e Tuna), lê iFood Pago, Ton Lourdes e Ton Galego no celular quando
+  conectado, valida o gate fail-closed via API/VPS e entrega apenas o que exige
+  decisão humana. Use sempre que o Leonardo pedir "iniciar fechamento",
+  "iniciar conferencia", "iniciar consolidação", "iniciar relatórios do dia",
+  "puxar relatório do dia", "conferir caixa" ou "fechar caixa".
 ---
 
-# Conferir Caixa Diário (5 Portais + Gate Fail-Closed + Cruzamento por Entrega)
+# Conferir Caixa Diário — Protocolo Maestro Unificado (5 Fases)
 
 ## Quando usar (e quando não usar)
 
-- **Ativa quando:** o Leonardo pedir **"iniciar consolidação"**, **"iniciar relatórios do dia"**, **"puxar relatório do dia"**, **"conferir caixa"**, **"fechar caixa"** ou conciliar pagamentos do dia.
+- **Ativa quando:** o Leonardo pedir **"iniciar fechamento"**, **"iniciar conferencia"**, **"iniciar consolidação"**, **"iniciar relatórios do dia"**, **"puxar relatório do dia"**, **"conferir caixa"**, **"fechar caixa"** ou conciliar pagamentos do dia.
 - **Não ativa quando:** o pedido for apenas apurar ranking de GPS / folha de entregadores / CMV técnico (usar `fechamento-diario-monavi`) ou auditar estrutura de campos/itens entre CardápioWeb e portais (usar `conciliacao-pedidos-monavi`).
-- **Pluggy fora da automação:** nunca abrir, acessar ou solicitar login no Pluggy nem no Gmail pessoal do Leonardo. Quando precisar cruzar extrato bancário, o próprio Leonardo aciona **Sincronizar** direto em `Financeiro -> Extrato` no Gestão Certa.
+- **Pluggy e Gmail pessoal fora da automação:** nunca abrir, acessar ou solicitar login no Pluggy nem no Gmail pessoal do Leonardo (`*alfoni@gmail.com`). O próprio Leonardo aciona **Sincronizar** direto em `Financeiro -> Extrato` no Gestão Certa quando precisar atualizar Itaú/Stone/Cartão 8288. *(Exceção única para download web do iFood: conta operacional da loja `pizzariamonavi@gmail.com` já logada no perfil `default` do navegador T3.)*
 
-## Regra de Ouro do Corte Operacional (`18:00` às `06:00`)
+---
+
+## Modelo Recomendado e Divisão de Trabalho (Subagentes Baratos + Revisão Principal)
+
+| Etapa | Quem executa | Modelo recomendado | Regra |
+| :--- | :--- | :--- | :--- |
+| **Conversa Principal / Revisão Final** | **Agente Principal (Maestro)** | **`Orchestrator (Argon)`** *(ou `Claude Sonnet 5.5`)* | Revisa todo vínculo financeiro antes de gravar em produção e responde ao Leonardo. |
+| **Navegação Web e Mobile** | Sessão principal compartilhada | Executor do `Orchestrator (Argon)` | Ferramentas `preview_*` e `device_*` pertencem apenas à thread principal. |
+| **Coleta e Cálculos Determinísticos** | Scripts Python (`coletar_mobile_t3.py`, `coletar_downloads_t3.py`, `verificar_consolidacao_dia.py`, `auditar_vinculos_caixa.py`) | **Zero Tokens (Python)** | Exige prova matemática `R$ 0,00` e exit code `0`. |
+| **Triagem de Vínculos & Cruzamento Despacho** | Subagente (`invoke_subagent(TypeName="research", Model="flash")`) | **`flash`** (rápido e barato) | Lê JSONs de divergências e propõe vínculos somente em `?mode=ro`. |
+| **Auditoria Independente Pós-Escrita** | Subagente (`invoke_subagent(TypeName="research", Model="flash")`) | **`flash`** | **"Quem faz não confere":** revalida gate e saldos em `?mode=ro` após escrita. |
+
+---
+
+## Regra de Ouro do Corte Operacional (`18:00` às `06:00`) e Janela D-2 + D-1
 
 A Pizzaria Monavi abre às `18:00` e encerra o `dia_operacional` às **`06:00` da manhã seguinte**. Pedidos feitos às `23:30` frequentemente são entregues e cobrados na maquininha entre `00:00` e `01:30` do dia civil seguinte (`D`).
 
 ```
-SE baixando relatórios de um dia operacional D-1 (ex.: hoje é dia 07, conferindo dia 06):
-  incluir sempre D-2, D-1 e D quando aplicável nos filtros por data civil (99Food, Rede, Pluxee e Tuna)
+SE baixando relatórios ou auditando fechamento no dia D (ex.: hoje é dia 10):
+  executar sempre a janela D-2 e D-1 (revisa D-2 onde caem liquidações D+1/D+2 de Pluxee/iFood e fecha D-1)
+  incluir D nos filtros por data civil (99Food, Rede, Pluxee e Tuna) para cobrir entregas pós-00h
 SENAO:
-  risco de perder vendas passadas na maquininha ou concluídas após meia-noite
+  risco de perder vendas passadas na maquininha ou liquidações D+1/D+2
 ```
 
----
-
-## Rotina Automática Fail-Closed (`"iniciar consolidação"` / `"iniciar relatórios do dia"`)
-
-Ao receber **"iniciar consolidação"** (ou **"iniciar relatórios do dia"** / **"puxar relatório do dia"**), o agente executa **tudo de ponta a ponta** no navegador compartilhado do T3 (`preview_*`, perfil `default`) e pelos scripts locais — nunca pedindo ao Leonardo para clicar em downloads manuais (só pedir ajuda se uma sessão estiver deslogada/com 2FA).
-
-### Regras operacionais obrigatórias do navegador T3
-- **Abas:** verificar `preview_status`. Se alguma aba não existir ou pertencer a outro contexto, abrir com `preview_open(profileId="default", open=false, reuseExistingTab=false)`. **Ao terminar, fechar todas as abas abertas com `t3_preview_close`.**
-- **Iframes e seletores seguros:** sempre usar `preview_snapshot` + `locator="aria-ref=..."` (nunca supor que `document.querySelectorAll` no topo acessa elementos dentro de `<iframe>`).
-- **Retry automático (até 3 tentativas):** se um clique, solicitação de relatório ou download falhar ou não aparecer em disco no tempo esperado, tentar até 3 vezes diagnosticando toast/modal/requisição antes de reportar erro.
-- **Validação em disco antes de consolidar:** todo arquivo baixado deve ser inspecionado com Python (`openpyxl` ou `zipfile` + `openpyxl`) confirmando conteúdo e datas esperadas antes de mover para importação. *(Lembrete: UUIDs em `C:\Users\Home\.t3\userdata\server-browser\downloads\` não têm extensão no nome — ler com `openpyxl.load_workbook(io.BytesIO(open(fp, 'rb').read()), data_only=True)` **sem `read_only=True`**.)*
+### Regras Contábeis do Leonardo para Auditoria Completa (`auditar_vinculos_caixa.py` v2.0)
+1. **Troca de pagamento e divisão no Caixa:** checar sempre `despacho_paradas.forma_pagamento_cobrada`, `despacho_pedido_ajustes.forma_pagamento_cobrada` e `caixa_pedido_pagamentos_override` via `caixa_service._montar_fatias_dia(con, dia)`.
+2. **Fiados (`debt_book`):** o sistema já joga automaticamente para o desconto semanal da folha (`fiados_service.py` / `equipe_service.py`). **Nunca** listar fiado como pendência humana — marcar `conferido = 1` automaticamente.
+3. **Filtro estrito na Rede:** considerar venda solta apenas quando efetivamente paga/aprovada (`LOWER(status_venda) NOT IN ('negada','desfeita','expirado','cancelada','estornada')`). Se foi paga na Rede, existe pedido ou avulsa a investigar; `negada`/`expirado` nunca são cobrados.
+4. **Cruzamento completo de Pix & Compostos:**
+   - Parear `PIX QRS` da conta `#10` com a venda Pix da Rede pelo `DD/MM` (e vincular o espelho em `maquininha_vendas` ao pedido).
+   - Cruzar Pix recebidos nas contas `#9/#10/#11` tanto com fatias abertas (incluindo complementos `idx >= 1` de `dinheiro+pix`/`rede+pix`) quanto com pedidos Pix conferidos manualmente sem `[ext:...]`.
+   - Levantar em `[SUGESTOES_COMPOSTAS_OU_DIFERENCA]`: `1 venda == soma de 2 pedidos` (mesmo cliente), `2 vendas seguidas (<= 3 min) == 1 pedido`, `2 Pix == 1 pedido` e diferenças de valor cobrado na entrega (`<= R$ 5,00`).
 
 ---
 
-## Ordem Otimizada de Coleta nos 5 Portais
+## Execução Mestra Contínua em 5 Fases
 
-### Passo 1 — Enfileirar 99Food PRIMEIRO (`https://merchant.99app.com/pt-BR/manager/report`)
-*(A fila do servidor da 99Food costuma levar **5 a 12 minutos**; enfileirando primeiro, ela processa em paralelo enquanto você baixa os outros 4 portais.)*
-1. Aba **Configuração do relatório** → **Dados do pedido**.
-2. **Selecionar lojas** → marcar `Todas as lojas` (`Pizzaria Monavi`) → **Confirmar**.
-3. **Configuração de métricas de dados** → marcar **Selecionar tudo** em *Métricas personalizadas* (garante `Forma de pagamento`, `Receita de vendas`, `Receita real da loja`, taxas e entregas).
-4. **Selecionar datas (`D-2` a `D-1`) — NÃO usar digitação simples:** o datepicker Vue (`pb-date-range-picker`) limpa valores digitados no `blur`.
-   - Clicar em `.pb-date-editor.pb-range-editor` para abrir `.pb-picker-panel`.
-   - Clicar diretamente nos dias `D-2` e `D-1` válidos (`td.available`, sem `prev-month`/`next-month`/`disabled`) dentro de `.pb-picker-panel__content.is-left`.
-   - Confirmar via DOM que os dois `input.pb-range-input` têm `D-2` e `D-1` e que o botão **Criar tarefa de relatório** está habilitado.
-5. Clicar em **Criar tarefa de relatório** → confirmar modal `"Gerando..."` (clicar em **Ver**).
-- **Pegadinha conhecida:** a 99Food agrupa pedidos pelo `Horário da conclusão` civil e bloqueia a seleção do dia corrente `D`; pedidos entregues após `00:00` entram no fechamento de `D+1`.
+> **Regra de Continuidade:** Após o Leonardo responder `"ok"` no único checkpoint da Fase 0, execute **Fases 1 -> 2 -> 3 -> 4 direto até o fim sem paradas intermediárias** — exceto o aviso rápido obrigatório de encerramento de segurança logo ao concluir o celular na Fase 1.
 
-### Passo 2 — iFood (`https://portal.ifood.com.br/orders` + fallback Gmail da loja)
-1. Abrir `https://portal.ifood.com.br/orders`.
-2. Clicar em **Exportar** (`Relatório personalizado`, janela padrão cobrindo os últimos 30 dias até `D-1`) → clicar em **Gerar relatório**.
-   - Se **Central de Relatórios** (`https://portal.ifood.com.br/reports-for-merchant/?tab=1`) exibir o arquivo pronto, baixar por lá.
-3. **Fallback oficial validado (quando `reports-for-merchant/?tab=1` retorna 403 / tabela vazia):**
-   - Abrir em segundo plano `https://mail.google.com/` no perfil `default` (conta operacional da loja `pizzariamonavi@gmail.com`).
-   - Abrir o e-mail mais recente de `naoresponder@ifood.com.br` com assunto `relatório de pedidos` e extrair o link assinado de **Baixar relatórios** (`relatorios.ifood.com.br/merchant-kpis-export/...`).
-   - **Atenção:** o link assinado do iFood vem com extensão `.zip` na URL, mas os bytes são um `.xlsx` direto (`xl/workbook.xml`, `xl/worksheets/sheet1.xml`). Salvar em `E:\Agentes IA Monavi\Planilhas Monavi Entrada\relatorio-pedidos_ifood_<DATA_INI>_<DATA_FIM>.xlsx` com extensão `.xlsx`.
-4. **Pegadinhas conhecidas:**
-   - O XML do iFood não grava `<dimension>` (`read_only=True` lê só 1 linha; **nunca usar `read_only=True`**).
-   - Pedidos concluídos após ~`21:00` podem vir sem `VALOR LIQUIDO (R$)` em `D+1`; ao reimportar em `D+2`, o Gestão Certa atualiza os líquidos automaticamente.
-   - Pagamentos no app com **Pluxee** aparecem no iFood com líquido negativo (desconto das taxas do canal) e valor bruto na Pluxee com `Rede Captura = MPAL`.
-
-### Passo 3 — Rede (`https://meu.userede.com.br/i/relatorio/vendas/#/`)
-1. Garantir que o período inclua **`D-1` e `D`** (`30 dias` / últimos dias cobrindo até `D` às `06:00`).
-2. Clicar em `a.-Excel` (`Excel`).
-3. **Segundo passo obrigatório no modal `exportar em Excel`:** manter **relatório detalhado** selecionado e clicar em **gerar arquivo para baixar** (dispara `GET /api/fl2/prd/v1/reports/sales?format=xlsx...` e abre a fila inferior).
-4. Aguardar o ícone verde (`green_check.svg`) e o botão `<button id="download-start">baixar</button>`. Se um `.backdrop-target` interceptar cliques por coordenada, acionar `document.querySelector('#download-start').click()` no DOM.
-5. **Pegadinha conhecida:** compras no **Voucher Pluxee** passadas na maquininha Rede vêm com `taxa MDR = 0` na Rede e ficam aguardando o extrato da Pluxee.
-
-### Passo 4 — Pluxee (`https://estabelecimentos.pluxee.com.br/merchant/frontend-portal-merchant/estabelecimentos/area-logada/extratos/extrato-de-pagamentos`)
-1. Aplicação **Flutter Web**: interagir via `aria-ref` (`preview_snapshot` / `preview_act`), começando pelo `flt-semantics-placeholder` se a árvore semântica estiver oculta.
-2. Em **Consultar Extrato**, baixar **OS DOIS produtos** separadamente (período de 30 dias até `D`, ex.: `07/11/2026 - 07/12/2026`):
-   - **PLUXEE ALIMENTACAO**: marcar checkbox do cabeçalho (selecionar todas as linhas) → **Download** → ir para **Arquivos Solicitados** → baixar a linha 1 (`XLSX` de hoje).
-   - Voltar para **Consultar Extrato**, trocar produto para **PLUXEE REFEICAO**: marcar todas as linhas → **Download** → **Arquivos Solicitados** → baixar a linha 1 (`XLSX` de hoje).
-3. **Regra do `coletar_downloads_t3.py`:** planilhas com `TOTAL LÍQUIDO > 0` (mesmo com lançamentos recentes em `EM PROCESSAMENTO`) são enviadas para importação e atualizam linhas já liquidadas no Gestão Certa; apenas arquivos sem nenhum líquido apurável (`100% ANTECIPADO`, HTTP 400 esperado) são movidos automaticamente para `Planilhas Monavi Entrada\Pluxee_Agendados\`.
-
-### Passo 5 — Tuna Pagamentos (`https://console.tuna.uy/cardapio-web/cardapio-web/14642/settings/reports` ou `/transactions`)
-1. Filtrar **`D-1` a `D`** (`Status = Finalizado`) e exportar `.csv` ou `.xlsx`.
-2. Se já importado no mesmo dia operacional e sem novos lançamentos, confirmar `maquininha_importacoes` / `consolidacao.log`. O `coletar_downloads_t3.py` auto-detecta tanto `.csv` (`Autorizador de Pagamento` / `Tuna Split`) quanto `.xlsx`.
-
-### Passo 6 — Voltar à 99Food e baixar `.zip` pronto
-1. Recarregar `https://merchant.99app.com/pt-BR/manager/report` → abrir aba **Baixar relatório** → verificar a linha da tarefa criada no Passo 1 com status **Concluído**.
-2. Clicar em **Baixar** (ou capturar a URL assinada `img1.didiglobal.com/static/soda_private_m/...` via `networkEntries`/`preview_status` e baixar com `coletar_downloads_t3.py --url-99 "<URL>" --so-coletar`).
-3. Validar `.zip` com Python (`zipfile` + `openpyxl`) confirmando pedidos de `D-2` e `D-1`.
-
----
-
-## Etapa 2 — Consolidar e Validar Gate Fail-Closed (Obrigatório)
-
-1. Coletar todos os arquivos baixados (ajustar `--minutos` para cobrir o início da sessão, ex.: `--minutos 180`), mover para `Planilhas Monavi Entrada\`, importar via API e validar:
+### Fase 0 — Checkup Único de Pré-Voo (30 segundos)
+Antes de baixar qualquer coisa, verificar tudo de uma só vez:
+1. Verificar `preview_status` e abrir de uma só vez as 5 abas (`profileId="default"`, `open=false`, `reuseExistingTab=false`):
+   - `99Food`: `https://merchant.99app.com/pt-BR/manager/report`
+   - `iFood`: `https://portal.ifood.com.br/orders`
+   - `Rede`: `https://meu.userede.com.br/i/relatorio/vendas/#/`
+   - `Pluxee`: `https://estabelecimentos.pluxee.com.br/merchant/frontend-portal-merchant/estabelecimentos/area-logada/extratos/extrato-de-pagamentos`
+   - `Tuna`: `https://console.tuna.uy/cardapio-web/cardapio-web/14642/settings/reports`
+2. Rodar em modo `?mode=ro` para checar o último `ultimo_sync_em` do Pluggy:
    ```powershell
-   python "E:\Agentes IA Monavi\02 - Recursos\scripts\coletar_downloads_t3.py" --minutos 180 --verificar
+   python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1>
    ```
-2. Conferir as últimas 30 linhas de `E:\Agentes IA Monavi\Planilhas Monavi Entrada\consolidacao.log` garantindo **`0 erro(s)`** e `[OK]` em todos os portais. Se houver arquivo em `Erro/`, ler o `.erro.txt` e corrigir antes de continuar.
-3. Fechar **todas** as abas abertas com `t3_preview_close`.
-4. Rodar a auditoria completa (estritamente `?mode=ro` na VPS):
+3. Chamar `device_list`: se o celular Android (`Xiaomi LZVOOB7HVSKFZDHU`) estiver conectado, chamar `device_open(hostId="local", deviceId="LZVOOB7HVSKFZDHU")` e checar se **iFood Pago** / **Ton** estão desbloqueados.
+4. Enviar **UMA ÚNICA mensagem** ao Leonardo pedindo somente o que realmente exigir senha/login humano agora (ex.: *"Preciso que você: 1) faça login na aba da Rede/99Food; 2) sincronize o Pluggy se estiver desatualizado; 3) deixe o iFood Pago aberto — e me dê `ok`."*).
+
+### Fase 1 — Coleta Mobile + Fechamento Imediato de Segurança
+*(Executar imediatamente quando o celular estiver conectado, seguindo detalhes de `.claude/skills/extratos-vendas-mobile/SKILL.md`.)*
+1. Usar **`02 - Recursos\scripts\coletar_mobile_t3.py`**:
+   - **`iFood Pago` (`conta #14`):** `python "...\coletar_mobile_t3.py" --app ifood_pago --importar` (lê da tela, valida saldo `R$ 0,00`, trata `"Retenção"` e importa via backup prévio).
+   - **`Ton Lourdes` (`conta #6`, `maquininha #2`):** `python "...\coletar_mobile_t3.py" --app ton_lourdes --importar` + conferir **`Minhas Vendas`** se houver venda pendente em cartão/Pix.
+   - **`Ton Galego` (`conta #5`, `maquininha #3`, Dual App XSpace `user 999`):** pedir rapidamente ao Leonardo para abrir a conta duplicada (`Francisco José da Silva`), validar com `coletar_mobile_t3.py --app ton_galego --importar` (**PROIBIDO** usar `open br.com.stone.ton`) + conferir **`Minhas Vendas`** se aplicável.
+2. **FECHAMENTO IMEDIATO DE SEGURANÇA (ANTES DE CONTINUAR PARA A WEB):**
    ```powershell
-   python "E:\Agentes IA Monavi\02 - Recursos\scripts\verificar_consolidacao_dia.py" --dia-alvo <D-1> --auditar-vps --dias <D-2>,<D-1>
+   python "E:\Agentes IA Monavi\02 - Recursos\scripts\coletar_mobile_t3.py" --fechar-conexao
    ```
-   *(Atalho manual para o Leonardo em 1 clique: `E:\Agentes IA Monavi\02 - Recursos\scripts\Verificar_Consolidacao_Hoje.bat`.)*
-5. **Trava fail-closed:** **NUNCA declarar consolidação concluída** se `verificar_consolidacao_dia.py` retornar código != `0` (`dias_faltantes` não vazio para `ifood`, `food99` ou `rede`).
+   E chamar na mesma hora `device_close(hostId="local", deviceId="LZVOOB7HVSKFZDHU", shutdown=false)`, enviando aviso curto ao Leonardo: **"Conexão com o celular encerrada com segurança — já pode desconectar/desligar o aparelho. Seguindo para os portais web."**
+
+### Fase 2 — Coleta dos 5 Portais Web (Zero Janela "Salvar Como")
+Seguir a ordem otimizada (enfileirar 99Food primeiro por causa da fila de 5–12 min):
+
+1. **99Food (`https://merchant.99app.com/pt-BR/manager/report`) — Passo 1 (Enfileirar):**
+   - Aba **Configuração do relatório** → clicar nas coordenadas do radio card **Dados do pedido** (nunca só no texto!).
+   - **TRAVA OBRIGATÓRIA DOM (`7001_` vs `6001_`):** confirmar via DOM que `(document.body.innerText || '').includes('ID do pedido')` antes de prosseguir! *(Se não aparecer, está em `Dados da loja` `6001_` que falha com HTTP 400.)*
+   - **Selecionar lojas** → marcar `Todas as lojas` (`Pizzaria Monavi`) → **Confirmar**.
+   - **Métricas personalizadas** → **Selecionar tudo**.
+   - **Selecionar datas (`D-2` a `D-1`)** pelo datepicker Vue (`.pb-date-editor.pb-range-editor` → `.pb-picker-panel__content.is-left` → `td.available`), nunca por digitação simples.
+   - Clicar em **Criar tarefa de relatório** → confirmar `"Gerando..."` (**Ver**).
+2. **iFood (`https://portal.ifood.com.br/orders` + fallback `pizzariamonavi@gmail.com`):**
+   - **Exportar** (`Relatório personalizado`, últimos 30 dias até `D-1`) → **Gerar relatório**.
+   - Baixar por `/reports-for-merchant/?tab=1` ou, se retornar `403`/vazio, pegar o link assinado de `naoresponder@ifood.com.br` em `pizzariamonavi@gmail.com` (`relatorios.ifood.com.br/...`) e salvar como **`.xlsx`** *(bytes OOXML diretos; nunca usar `read_only=True` no `openpyxl`)*.
+3. **Rede (`https://meu.userede.com.br/i/relatorio/vendas/#/`):**
+   - Garantir período cobrindo **`D-1` e `D`** → `a.-Excel` → manter **relatório detalhado** → **gerar arquivo para baixar** → aguardar `green_check.svg` → acionar `document.querySelector('#download-start').click()` no DOM.
+4. **Pluxee (`Flutter Web` — Alimentação + Refeição):**
+   - Ativar `flt-semantics-placeholder` se oculto; em **Consultar Extrato**, baixar **PLUXEE ALIMENTACAO** e **PLUXEE REFEICAO** (janela 30 dias até `D` → marcar cabeçalho → **Download** → **Arquivos Solicitados** → linha 1 de hoje).
+   - `coletar_downloads_t3.py` move automaticamente arquivos `100% ANTECIPADO` sem líquido apurável para `Planilhas Monavi Entrada\Pluxee_Agendados\`.
+5. **Tuna Pagamentos (`https://console.tuna.uy/cardapio-web/cardapio-web/14642/settings/reports`):**
+   - Filtrar **`D-1` a `D`** (`Status = Finalizado`) e exportar `.csv` ou `.xlsx`.
+6. **99Food — Passo 6 (Download Silencioso Sem Popup):**
+   - Recarregar `/manager/report` → aba **Baixar relatório** → aguardar status **Concluído** na linha `7001_...`.
+   - **NUNCA chamar `origOpen`:** injetar `window.open = (u) => { window.__url99 = u; return null; };` antes de clicar em **Baixar** na linha `7001_...`. Capturar `window.__url99` (`img1.didiglobal.com/static/soda_private_m/...`) sem abrir nenhuma janela do Windows.
+7. **Coletar, Importar e Fechar Abas:**
+   ```powershell
+   python "E:\Agentes IA Monavi\02 - Recursos\scripts\coletar_downloads_t3.py" --url-99 "<URL_CAPTURADA>" --minutos 180 --verificar
+   ```
+   - Verificar `0 erro(s)` nas últimas 30 linhas de `E:\Agentes IA Monavi\Planilhas Monavi Entrada\consolidacao.log`.
+   - Fechar **todas** as abas abertas com `t3_preview_close`.
+   - Confirmar gate `exit 0`:
+     ```powershell
+     python "E:\Agentes IA Monavi\02 - Recursos\scripts\verificar_consolidacao_dia.py" --dia-alvo <D-1> --auditar-vps --dias <D-2>,<D-1>
+     ```
+
+### Fase 3 — Triagem por Subagente Barato (`flash`) + Revisão e Escrita pelo Agente Principal
+1. Rodar auditoria read-only estruturada:
+   ```powershell
+   python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1> --json
+   ```
+2. Despachar subagente `invoke_subagent(TypeName="research", Model="flash", Role="Auditor Triagem Caixa")` passando a saída JSON + regras de horário real de entrega (`despacho_paradas` / `[chegou_em - 5 min, entregue_em + 15 min]`) para validar se cada par proposto em `auto_seguros_1a1` tem zero ambiguidade e listar possíveis trocas de modalidade em `exige_decisao_humana`.
+3. **Revisão Obrigatória pelo Agente Principal:** o Agente Principal confere item a item os pares `1:1` aprovados na triagem. Somente para os 100% inequívocos (mesmo dia, valor exato, sem dois candidatos), aplica com backup prévio em `/var/backups/gestaocerta/`:
+   ```powershell
+   python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1> --aplicar-seguros --confirmar
+   ```
+
+### Fase 4 — Auditoria Independente ("Quem faz não confere") e Relatório Somente de Exceções
+1. Despachar subagente independente `invoke_subagent(TypeName="research", Model="flash", Role="Conferente Independente")` (somente leitura) para confirmar:
+   - `verificar_consolidacao_dia.py --dia-alvo <D-1> --auditar-vps --dias <D-2>,<D-1>` retornando **código 0**.
+   - Saldos das contas móveis (`#14`, `#6`, `#5`) fechando com **erro `R$ 0,00`** e zero duplicidades.
+2. **Fronteira do que NUNCA automatizar sozinho (apresentar ao Leonardo apenas estes itens no retorno final):**
+   - **Dinheiro vivo** (`money`) apenas como total informativo de gaveta (`dinheiro_gaveta_informativo`). *(Fiados `debt_book` já são auto-conferidos e entram sozinhos na folha semanal.)*
+   - Pedidos em **Cartão** (`credit_card`/`debit_card`/`food_voucher`) ausentes em Rede, Ton Lourdes, Ton Galego, Tuna e Pluxee (informando motoboy, horário e `forma_pagamento_cobrada` do app).
+   - **Vendas pagas soltas** na Rede (`aprovada`/`pago`, nunca negadas/expiradas), sugestões compostas (`1:N`, `N:1`, `2 Pix`) e **pares ambíguos / saídas bancárias novas** sem regra aprendida.
 
 ---
 
-## Etapa 3 — Cruzamento Fino Pedido a Pedido (Horário Real da Entrega)
+## Checklist Final Antes de Entregar ao Leonardo
 
-Para todo pedido de `D-1` (e pendentes de `D-2`) que ficar sem conciliação automática ou com divergência:
-
-1. **Nunca cruzar apenas pelo horário de criação do pedido (`created_at`):**
-   - Um pedido criado às `19:00` ou `20:50` pode sair para entrega às `21:30` e ser cobrado na porta às `21:42`–`22:25`.
-   - Buscar sempre a janela real da entrega em `despacho_paradas` + `despacho_viagens` (`saida_em`, `chegou_em`, `entregue_em`, `entregador_id` e `forma_pagamento_cobrada`).
-2. **Padrões clássicos de divergência para investigar antes de perguntar ao Leonardo:**
-   - **Troca de modalidade pelo entregador (com ou sem marcação no app):** pedido era `Pix` ou `Dinheiro` no CardápioWeb, mas o cliente pagou no `Débito` ou `Crédito` (ou vice-versa). Procurar venda de **mesmo valor** na `maquininha_vendas` (Rede) ou nos comprovantes Ton (`Galego` / `Lourdes`) dentro da janela `[chegou_em - 2 min, entregue_em + 5 min]` daquele entregador, verificando ambiguidade.
-   - **Pagamento dividido / combinado:** ex.: `R$ 48,70 + R$ 10,00`, ou parte Rede + parte Pix/Dinheiro.
-   - **Lanche gratuito da equipe vs. Fiado de colaborador:** `eh_lanche_equipe = 1` (Pizzaria Monavi) não entra em receita; `eh_lanche_equipe = 0` (`debt_book`) entra como fiado de colaborador.
-   - **Reenvios manuais (`#NN-R`, R$ 0,00):** reposição de item faltante no Despacho; validar `total_centavos = 0`.
-   - **Vouchers Pluxee recentes (`EM PROCESSAMENTO`):** conferir `Rede Captura = REDE` vs `MPAL` (app iFood) e número de autorização nos `.xlsx` da Pluxee.
-3. **Segurança e alçada:**
-   - Banco de produção (`monavi_novo.db`) lido **sempre em `?mode=ro`** durante auditorias. Nunca executar `INSERT/UPDATE/DELETE` direto no banco de produção sem solicitação explícita.
-   - Qualquer baixa manual no ERP ou diferença física de dinheiro/Ton/fiado deve ser apresentada objetivamente ao Leonardo para decisão/conferência no painel do Gestão Certa.
-
----
-
-## Verificação antes de entregar
-
-- [ ] Os 5 portais de `D-1` (+ madrugada `D`) foram baixados, validados em disco e consolidados sem erros não explicados (`0 erro(s)` no lote atual).
-- [ ] `verificar_consolidacao_dia.py --dia-alvo <D-1> --auditar-vps --dias <D-2>,<D-1>` retornou **código 0** (`dias_faltantes = []`).
-- [ ] Todas as abas abertas pelo agente foram fechadas (`t3_preview_close`).
-- [ ] Nenhum pedido direto aberto ficou sem cruzamento de valor + janela de entrega (`saida_em` / `chegou_em` / `entregue_em`) e divergências reais foram listadas de forma direta para o Leonardo.
+- [ ] Celular desconectado logo após Fase 1 (`agent-device.cmd close` + `device_close`) com aviso explícito enviado.
+- [ ] Todos os 5 portais de `D-1` (+ madrugada `D`) importados (`0 erro(s)` no lote atual) e abas fechadas (`t3_preview_close`).
+- [ ] `verificar_consolidacao_dia.py --dia-alvo <D-1> --auditar-vps --dias <D-2>,<D-1>` retornou **código 0**.
+- [ ] Vínculos `1:1` seguros revisados pelo Agente Principal e aplicados com backup prévio na VPS.
+- [ ] Subagente independente (`flash`) aprovou a conferência pós-escrita em `?mode=ro`.
+- [ ] Resposta final enxuta mostra **apenas** o resumo validado e os itens que dependem de decisão humana do Leonardo.

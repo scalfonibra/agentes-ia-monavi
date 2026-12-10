@@ -6,7 +6,7 @@
 ## Passo a passo exato na tela `Baixar dados`
 
 1. **Aba:** `Configuração do relatório` (ativa por padrão).
-2. **Tipo de relatório:** marcar o radio **`Dados do pedido`**.
+2. **Tipo de relatório (TRAVA DOM OBRIGATÓRIA):** clicar nas coordenadas do radio card **`Dados do pedido`** (nunca clicar só no texto) e **validar via DOM** que `(document.body.innerText || '').includes('ID do pedido')` em *Métricas padrão* antes de continuar. Isso garante o prefixo **`7001_`** e evita gerar por engano `6001_` (*Dados da loja*, rejeitado com HTTP 400).
 3. **Configuração da loja:**
    - Clicar em **`Selecionar lojas`**.
    - Abre o modal `.pb-dialog` (`dialog "Selecionar lojas"`).
@@ -27,8 +27,7 @@
 7. **Aguardar fila (5 a 12 minutos):**
    - Enquanto processa (`Status = Aguardando`), **siga para os portais 2 a 5** (iFood, Rede, Pluxee, Tuna) para não perder tempo parado.
    - Ao voltar, recarregar a página e clicar na aba **`Baixar relatório`** (`.pb-tabs__item` com texto `Baixar relatório`).
-   - Quando a linha 1 mudar para **`Concluído`**, clicar em **`Baixar`** na linha 1.
-   - Se o navegador abrir diálogo "Salvar como" ou redirecionar, capturar a URL assinada (`img1.didiglobal.com/static/soda_private_m/...`) e baixar via:
+   - Quando a linha 1 (`7001_...`) mudar para **`Concluído`**, **NUNCA chamar `origOpen`** nem abrir janela "Salvar como" do Windows: injetar antes `window.open = (u) => { window.__url99 = u; return null; };`, clicar em **`Baixar`** na linha `7001_...`, ler `window.__url99` (`img1.didiglobal.com/static/soda_private_m/...`) e baixar silenciosamente via:
      `python scripts/coletar_downloads_muse.py --url-99 "<URL>" --so-coletar`
 
 ## Validação em disco e pegadinhas

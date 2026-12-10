@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T01:16:00-03:00",
+  "atualizado_em": "2026-12-10T14:29:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Atendimento Monavi em producao 09/12 (452f24c -> e0f6f0c): Sub-etapas 2.1 e 2.2 publicadas na VPS (chat bidirecional do entregador em tela cheia estilo WhatsApp, Raio-X da rota real, contorno empatico 2 linhas, abas fixas), Card Compacto Modelo A no app do entregador e fix de travamento/foco/voltar no navegador mobile; auditoria do turno fechou com 49/49 mensagens enviadas (11 manuais dos entregadores) e 0 erros.",
-    "proximo_passo": "Atendimento Monavi: confirmar feedback do entregador no navegador mobile (e0f6f0c), traduzir marcadores de midia 99Food ([图片]/[语音]/[位置]) e iniciar Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min). Pendencias de caixa/financeiro em 10/12: (1) puxar 99Food de 09/12 (fecha #61 pos-00h de 08/12) e iFood (fecha 12 liquidos D+2 de 08/12); (2) opcional: vincular MAQ#4233->#66 (R$ 48) e conferir #47 (Pix banco R$ 85,70); (3) decidir automacao de baixa de fiados via desconto_cw e regra Pix enviado LEONARDO -> Pro-labore; (4) opcional: corrigir falso positivo #88 no inicio_service.py; (5) instalar plugin-consolidacao-monavi-v1.1.zip no Muse e revisar 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Conferencia de Caixa 08/12 e 09/12 concluida (5 portais + celular iFood Pago/Ton Lourdes/Ton Galego com desconexao segura), protocolo automatico em 5 fases criado (coletar_mobile_t3.py + auditar_vinculos_caixa.py v2.0 + plugin-consolidacao-monavi-v1.2.zip) e limpeza historica na VPS com backup pre_auditoria_v2_2026-12-10.db (37 fiados, 7 duplicidades Pluggy, 14 PIX QRS, 2 espelhos Rede Pix e 11 creditos Pix 1:1).",
+    "proximo_passo": "Financeiro/Caixa: no proximo turno digitar 'iniciar fechamento' (janela D-2+D-1 automatica); checar excecoes humanas restantes de 08/12-09/12 (#11 R$ 63 credito Ronny/Silvania com Pedro Bueno, #51 R$ 39 Pluxee aguardando liquidacao, Mov#6500 R$ 21, Mov#7526 R$ 6 e 2 compras Ton Galego) e instalar plugin-consolidacao-monavi-v1.2.zip no Muse. Atendimento Monavi: confirmar feedback do entregador (e0f6f0c), traduzir marcadores de midia 99Food e iniciar Sub-etapa 2.3.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -26,7 +26,8 @@
       "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
       "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
       "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
-      "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela 'Visao do Projeto Inteiro' em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno."
+      "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela 'Visao do Projeto Inteiro' em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
+      "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1."
     ],
     "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
