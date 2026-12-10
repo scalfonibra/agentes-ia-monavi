@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-09T15:02:00-03:00",
+  "atualizado_em": "2026-12-10T01:16:00-03:00",
   "estrutura": {
     "versao": "4",
     "pastas": {
@@ -16,8 +16,8 @@
     "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
   },
   "sessao_corrente": {
-    "ultima_acao": "Extratos e Vendas Mobile 09/12: leitura direta da tela do celular Android (0 erro de saldo) e importacao no Gestao Certa — iFood Pago (conta #14, 53 movs 01/10-09/12), Ton Lourdes (conta #6, 18 movs 02/12-09/12 + 7 vendas, #65 R$ 61 conciliado), Ton Galego (conta #5, 54 movs 11/11-08/12 + 9 vendas conferidas); skill permanente .claude/skills/extratos-vendas-mobile/SKILL.md criada.",
-    "proximo_passo": "Aguardar aprovacao do Leonardo para publicar Sub-etapas 2.1 e 2.2 na VPS e avancar para Sub-etapa 2.3 (Projeto - Atendimento Monavi). Pendencias de caixa/financeiro: (1) em 10/12 puxar 99Food de 09/12 (fecha #61 pos-00h de 08/12) e iFood (fecha 12 liquidos D+2 de 08/12); (2) opcional: vincular MAQ#4233->#66 (R$ 48) e conferir #47 (Pix banco R$ 85,70); (3) decidir automacao de baixa de fiados via desconto_cw e regra Pix enviado LEONARDO -> Pro-labore; (4) opcional: corrigir falso positivo #88 no inicio_service.py; (5) instalar plugin-consolidacao-monavi-v1.1.zip no Muse e revisar 1o Radar de Retencao Comercial com o Joao.",
+    "ultima_acao": "Atendimento Monavi em producao 09/12 (452f24c -> e0f6f0c): Sub-etapas 2.1 e 2.2 publicadas na VPS (chat bidirecional do entregador em tela cheia estilo WhatsApp, Raio-X da rota real, contorno empatico 2 linhas, abas fixas), Card Compacto Modelo A no app do entregador e fix de travamento/foco/voltar no navegador mobile; auditoria do turno fechou com 49/49 mensagens enviadas (11 manuais dos entregadores) e 0 erros.",
+    "proximo_passo": "Atendimento Monavi: confirmar feedback do entregador no navegador mobile (e0f6f0c), traduzir marcadores de midia 99Food ([图片]/[语音]/[位置]) e iniciar Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min). Pendencias de caixa/financeiro em 10/12: (1) puxar 99Food de 09/12 (fecha #61 pos-00h de 08/12) e iFood (fecha 12 liquidos D+2 de 08/12); (2) opcional: vincular MAQ#4233->#66 (R$ 48) e conferir #47 (Pix banco R$ 85,70); (3) decidir automacao de baixa de fiados via desconto_cw e regra Pix enviado LEONARDO -> Pro-labore; (4) opcional: corrigir falso positivo #88 no inicio_service.py; (5) instalar plugin-consolidacao-monavi-v1.1.zip no Muse e revisar 1o Radar de Retencao Comercial com o Joao.",
     "decisoes_da_sessao": [
       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -25,7 +25,8 @@
       "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
       "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
       "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
-      "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos."
+      "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
+      "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela 'Visao do Projeto Inteiro' em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno."
     ],
     "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
   },
@@ -74,10 +75,10 @@
       {
         "nome": "Projeto - Atendimento Monavi",
         "pasta": "04 - Projetos/Projeto - Atendimento Monavi",
-        "status": "t02_subetapas_2_1_e_2_2_prontas_localmente_aguardando_aprovacao_vps",
+        "status": "t02_subetapas_2_1_e_2_2_publicadas_e_validadas_ao_vivo_em_producao",
         "dono": "Operador Principal T3",
         "devolver_para": "Leonardo",
-        "atualizado_em": "2026-12-09"
+        "atualizado_em": "2026-12-10"
       },
       {
         "nome": "Projeto - Biblia Monavi e Gestao Certa",
