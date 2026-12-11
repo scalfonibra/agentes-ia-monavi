@@ -1,126 +1,133 @@
-{
-  "atualizado_em": "2026-12-10T14:29:00-03:00",
-  "estrutura": {
-    "versao": "4",
-    "pastas": {
-      "sistema": "01 - Sistema",
-      "recursos": "02 - Recursos",
-      "crescimento": "03 - Crescimento",
-      "projetos": "04 - Projetos",
-      "trabalho": "05 - Trabalho",
-      "arquivados": "06 - Arquivados"
-    }
-  },
-  "personalizacao": {
-    "status": "concluida",
-    "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
-  },
-  "sessao_corrente": {
-    "ultima_acao": "Conferencia de Caixa 08/12 e 09/12 concluida (5 portais + celular iFood Pago/Ton Lourdes/Ton Galego com desconexao segura), protocolo automatico em 5 fases criado (coletar_mobile_t3.py + auditar_vinculos_caixa.py v2.0 + plugin-consolidacao-monavi-v1.2.zip) e limpeza historica na VPS com backup pre_auditoria_v2_2026-12-10.db (37 fiados, 7 duplicidades Pluggy, 14 PIX QRS, 2 espelhos Rede Pix e 11 creditos Pix 1:1).",
-    "proximo_passo": "Financeiro/Caixa: no proximo turno digitar 'iniciar fechamento' (janela D-2+D-1 automatica); checar excecoes humanas restantes de 08/12-09/12 (#11 R$ 63 credito Ronny/Silvania com Pedro Bueno, #51 R$ 39 Pluxee aguardando liquidacao, Mov#6500 R$ 21, Mov#7526 R$ 6 e 2 compras Ton Galego) e instalar plugin-consolidacao-monavi-v1.2.zip no Muse. Atendimento Monavi: confirmar feedback do entregador (e0f6f0c), traduzir marcadores de midia 99Food e iniciar Sub-etapa 2.3.",
-    "decisoes_da_sessao": [
-      "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
-      "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
-      "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
-      "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
-      "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
-      "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
-      "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
-      "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela 'Visao do Projeto Inteiro' em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
-      "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1."
-    ],
-    "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
-  },
-  "fundacao": {
-    "destino_desejado": {
-      "status": "vigente",
-      "ultima_atualizacao": "2026-11-27",
-      "pendencias": []
-    },
-    "situacao_atual": {
-      "status": "vigente",
-      "ultima_atualizacao": "2026-12-07",
-      "pendencias": [
-        "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 9 versiculos operacionais/externos restantes no BMGC"
-      ]
-    },
-    "gaps": {
-      "status": "vigente",
-      "ultima_atualizacao": "2026-12-07",
-      "pendencias": [
-        "G01-G09 100% concluidos em 2026-12-07; restam 9 versiculos operacionais/externos detalhados na Arvore Biblica BMGC (70/79 concluidos)"
-      ]
-    },
-    "caminho": {
-      "status": "vigente",
-      "ultima_atualizacao": "2026-11-28",
-      "pendencias": []
-    },
-    "sequencia": {
-      "status": "vigente",
-      "ultima_atualizacao": "2026-11-28",
-      "pendencias": [
-        "Confirmar primeiro disparo automatico do backup ampliado em 2026-11-29 as 06:15",
-        "Definir prazo da Fase 2 com o Leonardo (se necessario)"
-      ]
-    }
-  },
-  "marco": {
-    "descricao": "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): concluida e publicada em producao (v2.37).",
-    "criterio_binario": "Relatorio datado de batimento (iFood, CardapioWeb, 99Food e Rede) com 0 divergencias criticas sem explicacao ou correcao + 100% dos ajustes de tela (G06) aplicados.",
-    "atingido": true
-  },
-  "projetos": {
-    "ativo_agora": "Projeto - Atendimento Monavi",
-    "em_andamento": [
-      {
-        "nome": "Projeto - Atendimento Monavi",
-        "pasta": "04 - Projetos/Projeto - Atendimento Monavi",
-        "status": "t02_subetapas_2_1_e_2_2_publicadas_e_validadas_ao_vivo_em_producao",
-        "dono": "Operador Principal T3",
-        "devolver_para": "Leonardo",
-        "atualizado_em": "2026-12-10"
-      },
-      {
-        "nome": "Projeto - Biblia Monavi e Gestao Certa",
-        "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
-        "status": "em_execucao_paginas_1_a_3_publicadas_70_concluidos_9_pendentes",
-        "dono": "Operador Principal T3",
-        "devolver_para": "Leonardo",
-        "atualizado_em": "2026-12-07"
-      },
-      {
-        "nome": "Projeto - Engenheiro de Cardapio Monavi",
-        "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
-        "status": "v2.53.5_em_producao_regua_7_15_30d_agendada",
-        "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
-        "atualizado_em": "2026-12-08"
-      }
-    ]
-  },
-  "trabalhos": {
-    "em_andamento": [
-      {
-        "nome": "Inteligencia Proativa Monavi",
-        "pasta": "05 - Trabalho/Inteligencia Proativa Monavi",
-        "status": "ativo_rotina_semanal",
-        "atualizado_em": "2026-12-07"
-      },
-      {
-        "nome": "Fechamento Financeiro e DRE",
-        "pasta": "05 - Trabalho/Fechamento Financeiro e DRE",
-        "status": "dre_nov_2026_auditada_cartao_8288_rateio_e_folha_publicados",
-        "resumo": "1a DRE ponta a ponta (2026-11) auditada e entregues em f6a2d31 na VPS: sync Cartao Pluggy 8288, modal Rateio multi-categoria com reflexo na DRE sem duplicidade e conciliacao Folha Colaboradores (DRE 6.1 + fiados_baixas). Pendente operacao: limpar 108 extratos e sincronizar cartao.",
-        "atualizado_em": "2026-12-07"
-      },
-      {
-        "nome": "Retencao Comercial Monavi",
-        "pasta": "05 - Trabalho/Retencao Comercial Monavi",
-        "status": "ativo_esteira_manual_assistida",
-        "resumo": "Ancora, skill retencao-comercial-monavi, script read-only radar_retencao_monavi.py (?mode=ro) e 1o relatorio real 2026-12-07 (261 VIPs sumidos, 1648 migracao marketplace->CW, 20 pos-venda 1a compra) entregues para revisao e envio humano assistido.",
-        "atualizado_em": "2026-12-07"
-      }
-    ]
-  },
-  "compromissos_avulsos": []
+﻿{
+    "atualizado_em":  "2026-12-11T13:16:35.7554282-03:00",
+    "estrutura":  {
+                      "versao":  "4",
+                      "pastas":  {
+                                     "sistema":  "01 - Sistema",
+                                     "recursos":  "02 - Recursos",
+                                     "crescimento":  "03 - Crescimento",
+                                     "projetos":  "04 - Projetos",
+                                     "trabalho":  "05 - Trabalho",
+                                     "arquivados":  "06 - Arquivados"
+                                 }
+                  },
+    "personalizacao":  {
+                           "status":  "concluida",
+                           "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
+                       },
+    "sessao_corrente":  {
+                            "ultima_acao":  "WhatsApp: 3 camadas, espera 6s/limite 10s e exemplos curados implementados localmente; campo modelo próprio incluído no frontend. Suíte 92/92 OK. Sem deploy.",
+                            "proximo_passo":  "Preparar e abrir ambiente local isolado para Leonardo testar a tela e revisar exemplos. Ainda NÃO foi disponibilizado: só testes automáticos executados. Publicar na VPS somente após aprovação explícita.",
+                            "decisoes_da_sessao":  [
+                                                       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
+                                                       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
+                                                       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
+                                                       "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
+                                                       "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
+                                                       "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1-\u003eV2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (\u003c=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
+                                                       "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
+                                                       "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela \u0027Visao do Projeto Inteiro\u0027 em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
+                                                       "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1.",
+                                                       "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro."
+                                                   ],
+                            "fontes_carregadas_em":  "2026-12-06T02:14:00-03:00"
+                        },
+    "fundacao":  {
+                     "destino_desejado":  {
+                                              "status":  "vigente",
+                                              "ultima_atualizacao":  "2026-11-27",
+                                              "pendencias":  [
+
+                                                             ]
+                                          },
+                     "situacao_atual":  {
+                                            "status":  "vigente",
+                                            "ultima_atualizacao":  "2026-12-07",
+                                            "pendencias":  [
+                                                               "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 9 versiculos operacionais/externos restantes no BMGC"
+                                                           ]
+                                        },
+                     "gaps":  {
+                                  "status":  "vigente",
+                                  "ultima_atualizacao":  "2026-12-07",
+                                  "pendencias":  [
+                                                     "G01-G09 100% concluidos em 2026-12-07; restam 9 versiculos operacionais/externos detalhados na Arvore Biblica BMGC (70/79 concluidos)"
+                                                 ]
+                              },
+                     "caminho":  {
+                                     "status":  "vigente",
+                                     "ultima_atualizacao":  "2026-11-28",
+                                     "pendencias":  [
+
+                                                    ]
+                                 },
+                     "sequencia":  {
+                                       "status":  "vigente",
+                                       "ultima_atualizacao":  "2026-11-28",
+                                       "pendencias":  [
+                                                          "Confirmar primeiro disparo automatico do backup ampliado em 2026-11-29 as 06:15",
+                                                          "Definir prazo da Fase 2 com o Leonardo (se necessario)"
+                                                      ]
+                                   }
+                 },
+    "marco":  {
+                  "descricao":  "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): concluida e publicada em producao (v2.37).",
+                  "criterio_binario":  "Relatorio datado de batimento (iFood, CardapioWeb, 99Food e Rede) com 0 divergencias criticas sem explicacao ou correcao + 100% dos ajustes de tela (G06) aplicados.",
+                  "atingido":  true
+              },
+    "projetos":  {
+                     "ativo_agora":  "Projeto - Atendimento Monavi",
+                     "em_andamento":  [
+                                          {
+                                              "nome":  "Projeto - Atendimento Monavi",
+                                              "pasta":  "04 - Projetos/Projeto - Atendimento Monavi",
+                                              "status":  "t03_fase_3_1_ao_vivo_unificacao_agente_ia_layout_clean_kanban_em_execucao",
+                                              "dono":  "Operador Principal T3",
+                                              "devolver_para":  "Leonardo",
+                                              "atualizado_em":  "2026-12-11"
+                                          },
+                                          {
+                                              "nome":  "Projeto - Biblia Monavi e Gestao Certa",
+                                              "pasta":  "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
+                                              "status":  "em_execucao_paginas_1_a_3_publicadas_70_concluidos_9_pendentes",
+                                              "dono":  "Operador Principal T3",
+                                              "devolver_para":  "Leonardo",
+                                              "atualizado_em":  "2026-12-07"
+                                          },
+                                          {
+                                              "nome":  "Projeto - Engenheiro de Cardapio Monavi",
+                                              "pasta":  "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
+                                              "status":  "v2.53.5_em_producao_regua_7_15_30d_agendada",
+                                              "modo_analise":  "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
+                                              "atualizado_em":  "2026-12-08"
+                                          }
+                                      ]
+                 },
+    "trabalhos":  {
+                      "em_andamento":  [
+                                           {
+                                               "nome":  "Inteligencia Proativa Monavi",
+                                               "pasta":  "05 - Trabalho/Inteligencia Proativa Monavi",
+                                               "status":  "ativo_rotina_semanal",
+                                               "atualizado_em":  "2026-12-07"
+                                           },
+                                           {
+                                               "nome":  "Fechamento Financeiro e DRE",
+                                               "pasta":  "05 - Trabalho/Fechamento Financeiro e DRE",
+                                               "status":  "dre_nov_2026_auditada_cartao_8288_rateio_e_folha_publicados",
+                                               "resumo":  "1a DRE ponta a ponta (2026-11) auditada e entregues em f6a2d31 na VPS: sync Cartao Pluggy 8288, modal Rateio multi-categoria com reflexo na DRE sem duplicidade e conciliacao Folha Colaboradores (DRE 6.1 + fiados_baixas). Pendente operacao: limpar 108 extratos e sincronizar cartao.",
+                                               "atualizado_em":  "2026-12-07"
+                                           },
+                                           {
+                                               "nome":  "Retencao Comercial Monavi",
+                                               "pasta":  "05 - Trabalho/Retencao Comercial Monavi",
+                                               "status":  "ativo_esteira_manual_assistida",
+                                               "resumo":  "Ancora, skill retencao-comercial-monavi, script read-only radar_retencao_monavi.py (?mode=ro) e 1o relatorio real 2026-12-07 (261 VIPs sumidos, 1648 migracao marketplace-\u003eCW, 20 pos-venda 1a compra) entregues para revisao e envio humano assistido.",
+                                               "atualizado_em":  "2026-12-07"
+                                           }
+                                       ]
+                  },
+    "compromissos_avulsos":  [
+
+                             ]
 }
