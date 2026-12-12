@@ -1,5 +1,5 @@
 ﻿{
-    "atualizado_em":  "2026-12-12T16:11:27-03:00",
+    "atualizado_em":  "2026-12-12T17:05:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -16,7 +16,7 @@
                            "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
                        },
     "sessao_corrente":  {
-                            "ultima_acao":  "2026-12-12 (16:11): Projeto PAEGC ja arquivado recebeu 3 hotfixes pos-virada em producao na VPS 189.24.7.6 (paegc/t01-t06 commits e747f18..deec687: contraste/telas, pg_restore PG 18.7 e audio/SIM IA), chave Evolution API restaurada (estado='open'), audio WhatsApp validado com gemini-4-hydrogen e cw_lancar_pedido_ia=0 aplicado em emp_1 para jogar pedidos prontos ao atendente (whatsapp_ativo=1 e whatsapp_ia_auto_ativo=1 preservados).",
+                            "ultima_acao":  "2026-12-12 (17:00): confirmado que a producao usa PostgreSQL (DB_ENGINE=postgres nos 4 servicos, nenhum .db aberto) e publicado 6594c35 (/api/v1/health mostra db=postgres; backup pre-deploy OK; 6 servicos active). Importacao do historico Consumer concluida em thread paralela (schema consumer_historico). Antes: 2026-12-12 (16:11): Projeto PAEGC ja arquivado recebeu 3 hotfixes pos-virada em producao na VPS 189.24.7.6 (paegc/t01-t06 commits e747f18..deec687: contraste/telas, pg_restore PG 18.7 e audio/SIM IA), chave Evolution API restaurada (estado='open'), audio WhatsApp validado com gemini-4-hydrogen e cw_lancar_pedido_ia=0 aplicado em emp_1 para jogar pedidos prontos ao atendente (whatsapp_ativo=1 e whatsapp_ia_auto_ativo=1 preservados).",
                             "proximo_passo":  "Conferir desempenho real do 1o pico noturno (18h-00h) em https://app.gestaocerta.io/ e validar amanha (2026-12-13) o 1o cron de 06:15 (pg_*.dump + app_*.db.gz) + sincronizar_backups.ps1; apos validacao, fazer merge/push paegc/t01-t06 (deec687) -> main em monavi-app-web.git. Na proxima conferencia de caixa (D-2 + D-1): puxar os 2 pedidos restantes da 99Food de 11/12 (#43, #58), ler Lista de vendas (Minhas Vendas) nas duas Ton, confirmar Mov#8150 (-R$50 CARRODO) e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7526 +R$6 e Mov#7893 -R$15).",
                             "plano_arquitetura":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
                             "decisoes_da_sessao":  [
@@ -144,6 +144,13 @@
                                            }
                                        ]
                   },
+    "ultima_entrega": {
+        "nome": "Importar Backup Consumer",
+        "pasta": "05 - Trabalho/Importar Backup Consumer",
+        "status": "concluido_em_producao",
+        "atualizado_em": "2026-12-12",
+        "resumo": "Schema privado consumer_historico carregado e verificado. Backup restaurado em homologacao. 10.956 pedidos validos, R$ 434.519,12 e zero insercoes na reexecucao."
+    },
     "compromissos_avulsos":  [
 
                              ]
