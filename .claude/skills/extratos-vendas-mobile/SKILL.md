@@ -58,7 +58,7 @@ description: >-
    ```powershell
    python "E:\Agentes IA Monavi\02 - Recursos\scripts\coletar_mobile_t3.py" --app ton_lourdes --importar
    ```
-2. **Vendas (`Minhas Vendas`):** voltar à home (`agent-device.cmd back --settle`), abrir `Minhas Vendas` → `Conferir vendas`, ler as vendas novas do período, conferir totais e cruzar com pedidos diretos abertos em `?mode=ro` (`maquininha_id = 2`, conciliando apenas matches `1:1` revisados pelo Agente Principal).
+2. **Vendas (`Minhas Vendas` — OBRIGATÓRIO para conferir o caixa):** voltar à home (`agent-device.cmd back --settle`), abrir `Minhas Vendas` → `Conferir vendas`, ler sempre as vendas novas do período (o que passou na maquininha antes mesmo de liquidar no extrato), conferir totais e cruzar com pedidos diretos abertos em `?mode=ro` (`maquininha_id = 2`, conciliando apenas matches `1:1` revisados pelo Agente Principal).
 
 ### 3. Ton Galego (`conta_id = 5` + `maquininha_id = 3` — Dual App XSpace)
 1. **TRAVA CRÍTICA ANTI-DUAL-APP:** **NUNCA** chamar `agent-device.cmd open br.com.stone.ton`!
@@ -68,7 +68,7 @@ description: >-
    python "E:\Agentes IA Monavi\02 - Recursos\scripts\coletar_mobile_t3.py" --app ton_galego --importar
    ```
    - O script valida que `"Maria de Lourdes"` **não** está na tela (aborta imediatamente caso contrário), lê o extrato a partir de `MAX(data_movimento)` da VPS, valida saldo `R$ 0,00` e importa na `conta #5`.
-3. **Vendas (`Minhas Vendas`):** usar `back --settle` → `snapshot -i` → `press` em `Minhas Vendas` (se saldo e `Vendas a receber` estiverem `R$ 0,00` e o extrato sem lançamentos novos, registrar que não houve vendas novas; se `Sua sessão expirou`, incluir no aviso se houver pendência de cartão no dia).
+3. **Vendas (`Minhas Vendas` — OBRIGATÓRIO para conferir o caixa):** usar `back --settle` → `snapshot -i` → `press` em `Minhas Vendas` para sempre puxar as vendas passadas na maquininha (se saldo e `Vendas a receber` estiverem `R$ 0,00` e o extrato sem lançamentos novos, registrar que não houve vendas novas; se `Sua sessão expirou`, incluir no aviso se houver pendência de cartão no dia).
 
 ### 4. Encerramento Imediato de Segurança (Obrigatório!)
 Assim que terminar a leitura dos apps móveis (antes mesmo de seguir para os portais web):

@@ -134,6 +134,7 @@ Seguir a ordem otimizada (enfileirar 99Food primeiro por causa da fila de 5–12
    python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1> --aplicar-seguros --confirmar
    ```
    - **Regra `[2_maq_1_pedido]` (Aprovada pelo Leonardo em `11/12`):** quando `2` vendas seguidas na mesma maquininha (`<= 3 min`) somarem exatamente o valor total de `1` pedido na mesma janela de entrega/entregador, **dividir o pedido (`caixa_pedido_pagamentos_override`) e conciliar automaticamente nas duas vendas** após revisão do Principal — a Rede nunca pode ficar com recebimento em aberto.
+   - **Regra `[ton_1a1_direto]` (Aprovada pelo Leonardo em `12/12`):** quando uma venda na **Ton Lourdes** ou **Ton Galego** (`Lista de vendas` / `Extrato`) bater exatamente em data, valor e janela de entrega/entregador com `1` pedido direto em aberto, **dar baixa/conciliar automaticamente sem perguntar** após revisão do Principal.
 
 ### Fase 4 — Auditoria Independente ("Quem faz não confere") e Relatório Somente de Exceções
 1. Despachar subagente independente `invoke_subagent(TypeName="research", Model="flash", Role="Conferente Independente")` (somente leitura) para confirmar:
