@@ -25,9 +25,11 @@ SENAO:
 ## Regras especificas da Pizzaria Monavi
 
 ```
-SE executando ou delegando tarefas com provedores Google/Gmail:
-  operar apenas com as 2 contas dedicadas conectadas no T3 (`grupoalagoas` e `pizzariamonavi`) de forma sequencial (1 agente Google por vez, sem disparos simultaneos)
+SE executando ou delegando tarefas com provedores Google/Antigravity:
+  operar apenas com as contas dedicadas conectadas no T3 (limite maximo de 2 subagentes Google/Antigravity simultaneos, sem cargas abusivas)
   nunca exigir a conexao do e-mail principal do Leonardo (mantido desconectado por seguranca)
+SENAO SE delegando para subagentes Codex (`delegate_task`):
+  pode usar varios subagentes Codex simultaneos, desde que a tarefa tenha escopo claro e executavel pelo Codex, com conferencia final pelo operador principal
 SENAO:
   seguir normalmente
 
@@ -162,7 +164,7 @@ SENAO:
 Skill e processo. Agente e veiculo.
 
 SE houver subagentes disponiveis e o trabalho for executavel, pesado ou paralelizavel:
-  delegar com briefing completo (respeitando sempre 1 agente Google por vez):
+  delegar com briefing completo (ate 2 subagentes Google/Antigravity por vez; varios Codex simultaneos permitidos quando a tarefa for bem especificada):
     - objetivo
     - contexto
     - arquivos relevantes

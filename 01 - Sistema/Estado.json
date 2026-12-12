@@ -1,5 +1,5 @@
 ﻿{
-    "atualizado_em":  "2026-12-11T13:16:35.7554282-03:00",
+    "atualizado_em":  "2026-12-12T00:54:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -16,8 +16,9 @@
                            "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
                        },
     "sessao_corrente":  {
-                            "ultima_acao":  "WhatsApp: 3 camadas, espera 6s/limite 10s e exemplos curados implementados localmente; campo modelo próprio incluído no frontend. Suíte 92/92 OK. Sem deploy.",
-                            "proximo_passo":  "Preparar e abrir ambiente local isolado para Leonardo testar a tela e revisar exemplos. Ainda NÃO foi disponibilizado: só testes automáticos executados. Publicar na VPS somente após aprovação explícita.",
+                            "ultima_acao":  "2026-12-11/12: Conferência de caixa 09/12–10/12 concluída (5 portais + 3 apps mobile + split #31 R$68+R$46 na Rede + regra salva em conferir-caixa-diario/SKILL.md). Sessão anterior da noite manteve diagnóstico 'database is locked' e plano consolidado sem alterações na VPS.",
+                            "proximo_passo":  "No próximo fechamento: puxar 99Food de 10/12 pós-23:30 (#41, #44, #45); checar com Pedro Bueno o #11 (09/12 R$63) e 3 extratos (Mov#6500, #7526, #7893). Em paralelo, pendências abertas do plano consolidado (tarefa 0/0B) e ambiente local WhatsApp para teste manual.",
+                            "plano_arquitetura":  "C:/Users/Home/.t3/userdata/providers/antigravity/990949d568e25957c690c7221700a4ff22423e3ee423440be165ade4957b58fe/antigravity-acp/brain/e994623d-bd4e-4f0f-91c7-38293d3b01b8/plano_consolidado_gestaocerta.md",
                             "decisoes_da_sessao":  [
                                                        "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
                                                        "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",

@@ -1,7 +1,7 @@
 ---
 tags: usuario, sistema
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-11-28
+Ultima Atualizacao: 2026-12-10
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
   - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
@@ -39,8 +39,10 @@ SENAO:
 ## Nao negociaveis pessoais
 
 ```
-SE executando ou delegando tarefas que usam provedores Google/Gmail (2 contas dedicadas conectadas no T3: `grupoalagoas` e `pizzariamonavi`):
-  operar sem disparos simultaneos de multiplos agentes Google e sem cargas que firam as diretrizes do Google/Gmail; nunca exigir a conexao do e-mail principal do Leonardo (mantido desconectado por seguranca)
+SE executando ou delegando tarefas que usam provedores Google/Antigravity (2 contas dedicadas conectadas no T3: `grupoalagoas` e `pizzariamonavi`):
+  operar no maximo ate 2 subagentes Google/Antigravity simultaneos, sem cargas abusivas que firam as diretrizes do Google/Gmail; nunca exigir a conexao do e-mail principal do Leonardo (mantido desconectado por seguranca)
+SENAO SE usando subagentes Codex (`delegate_task`):
+  pode operar varios subagentes Codex simultaneos sem restricao de quantidade (`[usuario, 2026-12-10]`), desde que o briefing seja claro e dentro de escopo executavel pelo Codex, mantendo conferencia pelo operador principal
 SENAO:
   seguir normalmente
 

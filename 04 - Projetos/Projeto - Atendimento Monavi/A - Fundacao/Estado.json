@@ -11,8 +11,8 @@
     "caminho": "vigente",
     "sequencia": "vigente"
   },
-  "etapa_atual": "T01 concluido ao vivo (2026-12-08); T02 Sub-etapas 2.1 (Chat Bidirecional do Entregador tela cheia WhatsApp + fix mobile web) e 2.2 (Raio-X da Rota Real + Playbook 2 linhas + Contorno Empatico + Card Entregador Modelo A) publicadas e validadas ao vivo em producao na VPS em 2026-12-09 (49/49 mensagens entregues, 0 erros)",
-  "proximo_passo": "Confirmar feedback do entregador apos fix mobile web (e0f6f0c), traduzir marcadores chineses de midia 99Food ([图片]/[语音]/[位置]) e avancar para Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min).",
+  "etapa_atual": "T01 concluido ao vivo (2026-12-08, be86513); T02 (2.1 Chat Entregador WhatsApp + fix mobile e0f6f0c e 2.2 Raio-X rota real + Card Modelo A) e T03 Fase 3.1 (WhatsApp Evolution + audio/foto + regra 12h + aba Historico, c18379c..9a6aa2c) em producao na VPS. T02.3 unificado em T03 (Agente IA Humanizado unico para iFood, 99Food e WhatsApp: boas-vindas com estimativa + 50 min anti-spam + historico) + Layout Clean e Aba Kanban no #atendimento; T04 congelado para o futuro.",
+  "proximo_passo": "Validar Agente IA unificado (entrada positiva + 50 min anti-spam + historico), layout clean e aba Kanban ao vivo; em seguida concluir catalogo/preco V1 no WhatsApp e definir Painel Cardapinho / substituicao CardapioWeb.",
   "entregas": [
     {
       "nome": "Heranca de CRM iFood e 99 (robos separados, topbar unificada e instalacao PC)",
@@ -39,10 +39,10 @@
       "conteudo": "Guia visual em PDF (3 paginas A4, sem dados sensiveis) explicando arquitetura, funcionamento no iFood/99Food, ponte com entregador, regras e licoes aprendidas."
     },
     {
-      "nome": "Sub-etapas 2.1 + 2.2 em producao + Chat Entregador WhatsApp + Card Modelo A + Fix Mobile Web",
+      "nome": "T03 Fase 3.1 + Organizacao do Atendimento (WhatsApp Evolution, Midia, Regra 12h e Aba Historico)",
       "caminho": "E:\\Banco de Dados Monavi\\app",
-      "data": "2026-12-09",
-      "conteudo": "Publicados na VPS (452f24c -> e0f6f0c): chat bidirecional do entregador em tela cheia estilo WhatsApp, card compacto Modelo A, Raio-X com rota real + contorno empatico 2 linhas, layout amplo com abas fixas e correcao de travamento/foco/voltar no navegador mobile. Validado no turno de 09/12 com 49/49 mensagens enviadas (11 manuais de entregadores) e 0 erros."
+      "data": "2026-12-10",
+      "conteudo": "Publicados na VPS (c18379c -> 9a6aa2c): conector WhatsApp modular (Evolution API v1.8.7 em Docker + stub Meta Cloud), audio/foto envio e recebimento (15d retencao), resolucao @lid/senderPn, traducao de marcadores 99Food, unificacao de nomes abreviados, passagem automatica para Historico ao concluir pedido ou apos 12h sem atividade."
     }
   ],
   "trabalhos": [
@@ -55,24 +55,24 @@
     },
     {
       "id": "T02",
-      "nome": "Playbook de 2 linhas, rota real, proatividade (Pico / 55 min / KDS) e contorno empatico no iFood/99",
-      "gaps": ["G02", "G03", "G04"],
+      "nome": "Playbook de 2 linhas, rota real, Chat Entregador, contorno empatico e Layout Clean + Aba Kanban no #atendimento",
+      "gaps": ["G02", "G04"],
       "status": "em andamento",
-      "proximo_passo": "Sub-etapas 2.1 e 2.2 validadas ao vivo em 09/12 (49/49 enviadas, 0 erros; e0f6f0c); backlog pos-turno: traduzir marcadores de midia 99Food ([图片]/[语音]/[位置]) e iniciar Sub-etapa 2.3 (automacao proativa de pico/enxurrada e alerta aos 55 min)."
+      "proximo_passo": "Sub-etapas 2.1 e 2.2 ao vivo (49/49 enviadas, 0 erros; e0f6f0c) e marcadores 99Food traduzidos; finalizando Layout Clean + Aba Kanban (avisos proativos unificados no Agente IA de T03)."
     },
     {
       "id": "T03",
-      "nome": "Agente de Atendimento WhatsApp V1 (catalogo, preco, status e handoff humano pelo metodo Dellamarque)",
-      "gaps": ["G05"],
-      "status": "sem comecar",
-      "proximo_passo": "Escolher conector WhatsApp e montar laboratorio V1 apos estabilizar T02."
+      "nome": "Agente IA Humanizado Unificado (iFood, 99Food e WhatsApp: boas-vindas com estimativa, 50 min anti-spam, historico, catalogo V1 e handoff)",
+      "gaps": ["G03", "G05"],
+      "status": "em andamento",
+      "proximo_passo": "Fase 3.1 ao vivo (9a6aa2c); implementando avisos proativos unificados (entrada + 50 min anti-spam) e respostas humanizadas com historico nos 3 canais; na sequencia, catalogo/preco diario no WhatsApp V1."
     },
     {
       "id": "T04",
       "nome": "Recuperacao de cancelados e melhoria supervisionada (V2)",
       "gaps": ["G06"],
-      "status": "sem comecar",
-      "proximo_passo": "Estruturar abordagem de cancelados e revisao supervisionada apos T02/T03 em operacao."
+      "status": "congelado_futuro",
+      "proximo_passo": "Congelado por decisao do Leonardo em 2026-12-11: foco total em atender quem chega sem perder vendas e contornar queixas."
     }
   ]
 }

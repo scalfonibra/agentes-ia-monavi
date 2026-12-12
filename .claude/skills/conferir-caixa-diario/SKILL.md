@@ -64,7 +64,7 @@ SENAO:
 
 ### Fase 0 — Checkup Único de Pré-Voo (30 segundos)
 Antes de baixar qualquer coisa, verificar tudo de uma só vez:
-1. Verificar `preview_status` e abrir de uma só vez as 5 abas (`profileId="default"`, `open=false`, `reuseExistingTab=false`):
+1. Verificar `preview_status` e abrir de uma só vez as 5 abas (`profileId="default"`, `reuseExistingTab=false`), checando imediatamente o login de cada uma via `preview_evaluate` e deixando **em foco (`open=true`) a primeira aba que precisar de login** (para o Leonardo alternar e logar sem precisar pedir):
    - `99Food`: `https://merchant.99app.com/pt-BR/manager/report`
    - `iFood`: `https://portal.ifood.com.br/orders`
    - `Rede`: `https://meu.userede.com.br/i/relatorio/vendas/#/`
@@ -133,6 +133,7 @@ Seguir a ordem otimizada (enfileirar 99Food primeiro por causa da fila de 5–12
    ```powershell
    python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1> --aplicar-seguros --confirmar
    ```
+   - **Regra `[2_maq_1_pedido]` (Aprovada pelo Leonardo em `11/12`):** quando `2` vendas seguidas na mesma maquininha (`<= 3 min`) somarem exatamente o valor total de `1` pedido na mesma janela de entrega/entregador, **dividir o pedido (`caixa_pedido_pagamentos_override`) e conciliar automaticamente nas duas vendas** após revisão do Principal — a Rede nunca pode ficar com recebimento em aberto.
 
 ### Fase 4 — Auditoria Independente ("Quem faz não confere") e Relatório Somente de Exceções
 1. Despachar subagente independente `invoke_subagent(TypeName="research", Model="flash", Role="Conferente Independente")` (somente leitura) para confirmar:

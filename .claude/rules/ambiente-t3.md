@@ -27,7 +27,8 @@ SENAO:
 | `agente-sonnet` (padrao) | pesquisa, analise, escrita, verificacao | `invoke_subagent` tipo `self` ou `research`, com briefing completo |
 | `agente-haiku` (trivial) | varredura e troca mecanica | `invoke_subagent` com modelo `flash` ou `flash_lite` |
 | `agente-opus` (profundo) | decisao estrutural, auditoria adversarial; so se o humano pedir | `invoke_subagent` com modelo `pro` |
-| Conferencia por outro provedor | "quem fez nao confere" | `delegate_task` com outro modelo (Gemini, Grok ou GPT), apos `orchestrator_capabilities` |
+| Conferencia ou execucao em paralelo via Codex | varios subagentes simultaneos ou "quem fez nao confere" | `delegate_task` com Codex (apos `orchestrator_capabilities`), podendo rodar varios Codex simultaneos desde que o briefing seja claro e executavel e o operador confira o resultado |
+| Paralelismo com contas Google/Antigravity | subagentes nativos Google | `invoke_subagent`, respeitando o teto de ate **2 subagentes Google/Antigravity simultaneos** |
 
 SE o provedor ou o modelo pedido nao estiver disponivel:
   dizer ao humano e nao trocar por conta propria
