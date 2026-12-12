@@ -1,0 +1,3 @@
+cw sync produtos=4 opcoes=0 pedidos=0 pendentes=0 api_ok=True
+cw detalhes 20/20
+cw sync produtos=6 opcoes=0 pedidos=22 pendentes=22 api_ok=True

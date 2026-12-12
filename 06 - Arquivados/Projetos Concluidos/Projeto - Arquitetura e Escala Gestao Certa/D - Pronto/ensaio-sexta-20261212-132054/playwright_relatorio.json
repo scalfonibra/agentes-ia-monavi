@@ -1,0 +1,13 @@
+{
+  "erros_pagina": [],
+  "erros_console": [],
+  "respostas_5xx": [],
+  "trocas_indevidas": [],
+  "max_raf_gap_ms": 33.2,
+  "congelamentos_acima_500ms": 0,
+  "ciclos_concluidos": 38,
+  "aberturas_ok": 38,
+  "trocas_rapidas_ok": 37,
+  "saidas_aba_ok": 18,
+  "raf_frames": 7840
+}

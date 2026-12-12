@@ -110,7 +110,7 @@ def _rodar_ssh_python(script: str) -> tuple[int, str, str]:
             "-o",
             "StrictHostKeyChecking=no",
             VPS_HOST,
-            "python3 -",
+            f"{VENV_PY} -",
         ],
         input=script,
         text=True,
@@ -156,17 +156,31 @@ def run_ad(cmd_path: Path, *args: str, timeout: int = 35) -> tuple[int, str]:
 
 
 def consultar_ultimas_datas_vps() -> dict[int, str | None]:
-    """Consulta MAX(data_movimento) em ?mode=ro na VPS para contas 14, 6 e 5."""
+    """Consulta MAX(data_movimento) em leitura no banco ativo da VPS para contas 14, 6 e 5."""
     script = f'''
-import json, sqlite3
-con = sqlite3.connect("file:{DB_PATH}?mode=ro", uri=True)
+import json, os, sys
+from pathlib import Path
+env_p = Path(os.environ.get("ENV_FILE", "/etc/gestaocerta/app.env"))
+if env_p.is_file():
+    for ln in env_p.read_text(encoding="utf-8", errors="replace").splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#") or "=" not in ln:
+            continue
+        k, _, v = ln.partition("=")
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+sys.path.insert(0, "{BACKEND_DIR}")
+os.environ.setdefault("DB_PATH", "{DB_PATH}")
+import db
 res = {{}}
-for cid in (14, 6, 5):
-    row = con.execute(
-        "SELECT MAX(data_movimento) FROM fin_extrato_movimentos WHERE conta_id = ? AND COALESCE(eh_teste,0) = 0",
-        (cid,),
-    ).fetchone()
-    res[cid] = row[0] if row and row[0] else None
+with db.leitura() as con:
+    for cid in (14, 6, 5):
+        row = con.execute(
+            "SELECT MAX(data_movimento) FROM fin_extrato_movimentos WHERE conta_id = ? AND COALESCE(eh_teste,0) = 0",
+            (cid,),
+        ).fetchone()
+        res[cid] = row[0] if row and row[0] else None
 print(json.dumps(res))
 '''
     rc, out, err = _rodar_ssh_python(script)
@@ -463,15 +477,33 @@ def importar_csv_vps(conta_id: int, csv_path: Path, backup_feito: bool) -> dict:
     raw_csv = csv_path.read_text(encoding="utf-8")
     stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     script = f'''
-import json, os, shutil, sys
+import json, os, shutil, subprocess, sys
+from pathlib import Path
+env_p = Path(os.environ.get("ENV_FILE", "/etc/gestaocerta/app.env"))
+if env_p.is_file():
+    for ln in env_p.read_text(encoding="utf-8", errors="replace").splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#") or "=" not in ln:
+            continue
+        k, _, v = ln.partition("=")
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
 sys.path.insert(0, "{BACKEND_DIR}")
-os.environ["DB_PATH"] = "{DB_PATH}"
+os.environ.setdefault("DB_PATH", "{DB_PATH}")
+
+import db, extrato_service
 
 if not {str(backup_feito)}:
     os.makedirs("{BACKUP_DIR}", exist_ok=True)
-    shutil.copy2("{DB_PATH}", "{BACKUP_DIR}/pre_mobile_{stamp}.db")
+    if db.eh_postgres():
+        subprocess.run(
+            ["pg_dump", "-Fc", "--no-owner", "--no-acl", db.pg_dsn(), "-f", "{BACKUP_DIR}/pre_mobile_{stamp}.dump"],
+            check=True,
+        )
+    else:
+        shutil.copy2(os.environ["DB_PATH"], "{BACKUP_DIR}/pre_mobile_{stamp}.db")
 
-import extrato_service
 csv_bytes = {json.dumps(raw_csv)}.encode("utf-8")
 res_imp = extrato_service.importar_extrato({int(conta_id)}, csv_bytes, {json.dumps(csv_path.name)}, "csv")
 res_cls = extrato_service.auto_classificar_pendentes({{"conta_id": {int(conta_id)}}})
@@ -485,7 +517,7 @@ print(json.dumps({{"importacao": res_imp, "auto_classificacao": res_cls}}, ensur
             "-o",
             "StrictHostKeyChecking=no",
             VPS_HOST,
-            f"sudo -u gestaocerta DB_PATH={DB_PATH} {VENV_PY} -",
+            f"sudo -u gestaocerta {VENV_PY} -",
         ],
         input=script,
         text=True,

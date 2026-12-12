@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cola de Comandos — T3 Code e DellOS (Monavi)</title>
+<style>
+  @page { size: A4; margin: 14mm 13mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; font-size: 10.5pt; color: #1b1f24; line-height: 1.38; }
+  h1 { font-size: 20pt; margin: 0 0 2mm; color: #c2410c; }
+  .sub { color: #555; margin-bottom: 5mm; }
+  h2 { font-size: 13pt; margin: 6mm 0 2mm; padding: 1.5mm 3mm; background: #1f2937; color: #fff; border-radius: 3px; page-break-after: avoid; }
+  h3 { font-size: 11pt; margin: 3mm 0 1mm; color: #c2410c; page-break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 1mm 0 2mm; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th { background: #f3f4f6; text-align: left; font-size: 9.5pt; }
+  th, td { border: 1px solid #d1d5db; padding: 1.4mm 2mm; vertical-align: top; }
+  code, .cmd { font-family: Consolas, "Courier New", monospace; background: #fff4ec; border: 1px solid #fed7aa; border-radius: 3px; padding: 0 1.5mm; font-size: 9.5pt; }
+  pre { font-family: Consolas, "Courier New", monospace; font-size: 9pt; background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #c2410c; padding: 2.5mm 3mm; white-space: pre-wrap; margin: 1.5mm 0 3mm; page-break-inside: avoid; }
+  .box { border: 1px solid #fca5a5; background: #fef2f2; padding: 2mm 3mm; border-radius: 3px; margin: 2mm 0; page-break-inside: avoid; }
+  .ok { border-color: #86efac; background: #f0fdf4; }
+  ul { margin: 1mm 0 2mm 5mm; padding: 0; }
+  li { margin-bottom: 0.6mm; }
+  .small { font-size: 9pt; color: #555; }
+</style>
+</head>
+<body>
+
+<h1>Cola de Comandos — T3 Code + DellOS</h1>
+<div class="sub">Pizzaria Monavi · Guia rápido do Leonardo · Gerado em 12/12/2026</div>
+
+<div class="box ok"><b>Como usar este guia:</b> você fala com o agente em português normal. As "frases-gatilho" abaixo são exemplos — o agente lê a descrição de cada skill e reconhece pedidos parecidos. Os comandos com <code>/</code> são atalhos do próprio T3 Code (digitados no campo de mensagem).</div>
+
+<h2>1. Atalhos do T3 Code (comandos com barra)</h2>
+<table>
+<tr><th style="width:24%">Comando</th><th>Para que serve</th><th style="width:32%">Quando usar na Monavi</th></tr>
+<tr><td><code>/plan</code></td><td>Faz o agente montar um plano antes de executar nada.</td><td>Frente nova ou grande (ex.: ligar o WhatsApp no Gestão Certa).</td></tr>
+<tr><td><code>/goal</code></td><td>Tarefa longa: o agente não para até cumprir a meta.</td><td>Trabalho de madrugada/fora do expediente.</td></tr>
+<tr><td><code>/grill-me</code></td><td>O agente te entrevista para fechar decisões.</td><td>Quando você ainda não sabe bem o que quer.</td></tr>
+<tr><td><code>/boost</code></td><td>Modo profundo: planeja, compara visões e verifica.</td><td>Projeto complexo, com risco (código em produção).</td></tr>
+<tr><td><code>/compact</code></td><td>Resume a conversa para liberar memória do chat.</td><td>Conversa ficou longa e lenta.</td></tr>
+<tr><td><code>/schedule</code></td><td>Agenda uma tarefa (uma vez ou recorrente).</td><td>Só com sua autorização (regra do projeto).</td></tr>
+<tr><td><code>/learn</code></td><td>Grava uma correção sua para o agente lembrar.</td><td>Quando você corrigir o mesmo erro duas vezes.</td></tr>
+<tr><td><code>/artifact</code></td><td>Abre para revisão o plano/documento que o agente gerou.</td><td>Para ler o plano antes de aprovar.</td></tr>
+<tr><td><code>/browser</code></td><td>Trabalho em navegador/páginas web.</td><td>Conferir portais (iFood, 99Food, Meta).</td></tr>
+<tr><td><code>/teamwork</code> · <code>/swarm</code></td><td>Vários agentes em equipe.</td><td>Evite: a regra do projeto é 1 agente por vez.</td></tr>
+</table>
+
+<h3>Qual modelo escolher (do mais completo ao mais econômico)</h3>
+<table>
+<tr><th style="width:26%">Modelo</th><th>Use para</th></tr>
+<tr><td><b>Orchestrator (Argon)</b></td><td>Projetos que mexem em várias peças ao mesmo tempo (backend + tela + segurança + testes). Ex.: Agente IA no WhatsApp (T03).</td></tr>
+<tr><td><b>Hydrogen</b></td><td>Execução direta de código com bom rigor. 2ª opção quando o Argon estiver sem cota.</td></tr>
+<tr><td><b>Carbon</b></td><td>Regra simples num código que já existe (ex.: alerta de 55 min).</td></tr>
+<tr><td><b>Neon</b></td><td>Perguntas rápidas, textos, explicações e tarefas simples. Não use para código de produção.</td></tr>
+</table>
+<p class="small">Se aparecer "quota reached", a cota do modelo acabou: espere o prazo informado ou troque de modelo. Nenhum trabalho se perde — o histórico fica nos arquivos do DellOS.</p>
+
+<h3>Conversas (janelas de chat)</h3>
+<ul>
+<li>Uma conversa por frente: <b>Conferência de Caixa</b>, <b>Projeto - Atendimento Monavi</b>, <b>Paralela</b> (só perguntas), etc.</li>
+<li>Rode <b>uma conversa por vez</b> (evita um desfazer o que o outro fez e respeita a regra das contas Google).</li>
+<li><b>settled</b> = conversa concluída/arquivada. Não gasta nada.</li>
+<li>Voltando numa conversa antiga: diga <code>retoma</code> ou <code>lê o estado atual</code>.</li>
+</ul>
+
+<h2>2. Comandos do DellOS (as "skills" do Della)</h2>
+<p class="small">Falar a frase certa faz o agente abrir o SKILL.md correspondente e seguir o processo. Pasta: <code>.claude/skills/</code> (não apagar).</p>
+
+<h3>Abrir e fechar o dia</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Frases-gatilho</th><th style="width:30%">O que faz</th></tr>
+<tr><td>iniciar-sessao</td><td><code>iniciar sessão</code> · <code>retoma</code> · <code>vamos trabalhar</code> · <code>onde paramos</code></td><td>Lê Estado.json, diário e usuário; te situa.</td></tr>
+<tr><td>fechar-sessao</td><td><code>fechar sessão</code> · <code>salva</code> · <code>encerra por hoje</code></td><td>Registra no diário e no Estado.json.</td></tr>
+</table>
+
+<h3>Projetos, trabalhos e decisões</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Frases-gatilho</th><th style="width:30%">O que faz</th></tr>
+<tr><td>criar-projeto</td><td><code>quero criar um projeto…</code></td><td>Funda um projeto com as 5 perguntas.</td></tr>
+<tr><td>conduzir-trabalho</td><td>ideia solta que precisa virar etapas</td><td>Transforma ideia em projeto com etapas até ficar pronto.</td></tr>
+<tr><td>criar-trabalho / concluir-trabalho</td><td><code>fecha o trabalho Y</code> · <code>o trabalho Y está pronto</code></td><td>Abre e fecha trabalhos curtos, com conferência.</td></tr>
+<tr><td>concluir-projeto</td><td><code>projeto concluído</code> · <code>fecha o projeto</code></td><td>Checklist, arquiva e preserva o que serve.</td></tr>
+<tr><td>resolver-definitivo</td><td><code>resolve isso</code> · <code>corrige de vez</code></td><td>Corrige o problema pela raiz.</td></tr>
+<tr><td>tensionar-decisao</td><td><code>pensa direito</code> · <code>qual caminho</code> · <code>decide isso comigo</code></td><td>Compara caminhos, custo e risco.</td></tr>
+<tr><td>alinhar-expectativa</td><td>pedido embolado, direção confusa</td><td>Separa confirmado / inferido / aberto.</td></tr>
+<tr><td>priorizar-tarefas</td><td><code>prioriza</code> · <code>por onde começo</code></td><td>Ordena a fila do que fazer.</td></tr>
+<tr><td>buscar-contexto-profundo</td><td>investigação em vários arquivos</td><td>Pesquisa ampla no histórico/documentos.</td></tr>
+</table>
+
+<h3>Operação da Monavi</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Frases-gatilho</th><th style="width:30%">O que faz</th></tr>
+<tr><td>conferir-caixa-diario</td><td>conferência de caixa do dia</td><td>Roda a conferência diária.</td></tr>
+<tr><td>fechamento-diario-monavi</td><td>fechamento do dia</td><td>Fecha caixa/DRE do dia.</td></tr>
+<tr><td>atendimento-ifood-99</td><td><code>rodar o atendimento</code> · <code>olhar a inbox</code> · <code>conversas pendentes</code></td><td>Atende chat do iFood/99Food pela ponte do Gestão Certa.</td></tr>
+<tr><td>retencao-comercial-monavi</td><td><code>radar de retenção</code></td><td>VIPs sumidos, recorrentes e pós-venda (somente leitura).</td></tr>
+<tr><td>alerta-proativo-monavi</td><td><code>alerta semanal</code> · <code>onde estou perdendo dinheiro</code></td><td>Margem e promoções, em leitura pura.</td></tr>
+<tr><td>analisar-cardapio-monavi</td><td>interpretar relatório de vendas</td><td>Volume × margem e teste de cardápio.</td></tr>
+<tr><td>atualizar-insumos-monavi</td><td><code>revisar preços de insumos</code> · <code>insumo subiu</code></td><td>Simula impacto no CMV antes de salvar.</td></tr>
+<tr><td>conciliacao-pedidos-monavi</td><td>conciliar pedidos</td><td>Cruza CardápioWeb × iFood × 99Food.</td></tr>
+<tr><td>ler-gestao-certa</td><td>consultar dados do ERP</td><td>Leitura do Gestão Certa.</td></tr>
+</table>
+
+<h3>Fruta Baixa (cardápio / iFood)</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Frases-gatilho</th><th style="width:30%">O que faz</th></tr>
+<tr><td>coletar-dados-ifood</td><td><code>coleta meus dados do iFood</code></td><td>Puxa números do Portal do Parceiro.</td></tr>
+<tr><td>analisar-dados-ifood</td><td><code>quais são as frutas baixas</code> · <code>o que faço essa semana</code></td><td>Aponta onde está perdendo venda.</td></tr>
+<tr><td>acompanhar-acoes-ifood</td><td><code>o que mudou depois que eu fiz</code></td><td>Mede resultado de uma ação feita.</td></tr>
+<tr><td>ativar-rotina</td><td><code>ativar a rotina</code></td><td>Liga a Rotina de Fruta Baixa.</td></tr>
+</table>
+
+<h3>Pacotes da mentoria (Dellamarque)</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Para que serve</th></tr>
+<tr><td>executar-fotorad</td><td>Foto comum do prato → foto pronta para cardápio e anúncio.</td></tr>
+<tr><td>escrever-whatsapp</td><td>Textos de WhatsApp no tom da loja.</td></tr>
+<tr><td>conexao-cardapio-web · coletar-relatorio-ifood</td><td>Integração com Cardápio Web e relatórios do iFood.</td></tr>
+<tr><td>operar-notebooklm</td><td>Consultar as fontes da mentoria (uso via web).</td></tr>
+<tr><td>trafego-ia (analisar / otimizar / subir campanha Meta Ads)</td><td>Análise de anúncios. Começar sempre em modo somente leitura.</td></tr>
+<tr><td>programar-execucoes</td><td>Agendar rotinas. <b>Só com sua autorização.</b></td></tr>
+</table>
+
+<h3>Memória do sistema</h3>
+<table>
+<tr><th style="width:24%">Skill</th><th>Frases-gatilho</th></tr>
+<tr><td>registrar-usuario</td><td>Você declara uma preferência: "eu prefiro respostas curtas", "nunca faça X".</td></tr>
+<tr><td>curar-memoria</td><td>Limpar e organizar a memória do agente.</td></tr>
+<tr><td>criar-skill</td><td>"Quero uma skill nova para…"</td></tr>
+</table>
+
+<h2>3. Travas de segurança (valem sempre)</h2>
+<ul>
+<li>Testar local primeiro; <b>só publicar na VPS depois do seu "aprovado"</b>.</li>
+<li>Não mexer em iFood, 99Food e Chat do Entregador sem pedir.</li>
+<li>Rotinas automáticas (cron) e disparos só com autorização explícita.</li>
+<li>Senhas e chaves nunca vão para o chat nem para arquivo: o agente pede por canal seguro.</li>
+<li>Uma conversa de cada vez; um agente Google por vez.</li>
+</ul>
+
+<h2>4. Modelos de pedido prontos (copiar e colar)</h2>
+
+<h3>A) Retomar o Projeto Atendimento Monavi (modelo: Orchestrator Argon)</h3>
+<pre>Iniciar sessão. Retoma o Projeto - Atendimento Monavi. Me mostre onde paramos
+(T01 a T04) e proponha só a próxima etapa, em plano curto, sem alterar nada.
+Regras: não mexer em iFood, 99Food nem Chat do Entregador; testar local e só
+publicar na VPS depois que eu aprovar; respostas curtas.</pre>
+
+<h3>B) Deixar o robô do WhatsApp mais natural (modelo: Orchestrator Argon ou Hydrogen)</h3>
+<pre>Quero deixar o agente de WhatsApp mais natural, seguindo as aulas 21 e 22 do
+Dellamarque. Primeiro só me mostre o plano curto, sem alterar nada, com estes
+3 pontos, em ordem:
+1. Espera de 5 a 10 segundos para juntar mensagens picadas do cliente e
+   responder uma vez só (hoje responde cada balão na hora).
+2. Separar o prompt do WhatsApp em 3 camadas (comportamento/tom, regras, fatos
+   do cardápio), independente do prompt do iFood/99Food.
+3. Trocar os 4 exemplos automáticos de tom por uma lista curada por mim.
+Antes, confira na VPS qual prompt e qual modelo estão realmente configurados
+no WhatsApp. Não mexer em iFood, 99Food nem Chat do Entregador. Só publicar na
+VPS depois que eu aprovar.</pre>
+
+<h3>C) Alerta de 55 min e pico/enxurrada — T02 sub-etapa 2.3 (modelo: Carbon)</h3>
+<pre>Retoma o Projeto - Atendimento Monavi. Quero fechar a sub-etapa 2.3: alerta
+automático aos 55 minutos e aviso de pico/enxurrada, sem "me desculpe" frio,
+sem cupom e sem mensagem duplicada. Mostre o plano curto primeiro. Teste local
+e só publique na VPS depois que eu aprovar.</pre>
+
+<h3>D) Fechar o dia (qualquer conversa)</h3>
+<pre>Fechar sessão. Registre no diário e no Estado.json o que foi feito hoje e o
+que ficou pendente.</pre>
+
+<h3>E) Antes de apagar/arquivar uma conversa</h3>
+<pre>Confirme que tudo o que foi feito nesta conversa já está salvo no diário, no
+Estado.json e no Git. Me diga o que ainda estiver só no chat.</pre>
+
+<p class="small">Fonte: regras do projeto (<code>CLAUDE.md</code>, <code>.claude/rules/ambiente-t3.md</code>), skills em <code>.claude/skills/</code> e a mentoria do Dellamarque (aulas 18–23). As frases-gatilho são exemplos, não comandos exatos.</p>
+
+</body>
+</html>

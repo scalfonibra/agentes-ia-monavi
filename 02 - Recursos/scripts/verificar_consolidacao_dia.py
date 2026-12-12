@@ -30,6 +30,8 @@ ENV_PADRAO = Path(r"E:\Agentes IA Monavi\.env.gestaocerta")
 SSH_KEY = Path(r"C:\Users\Home\.ssh\monavi_vps_ed25519")
 VPS_HOST = "root@189.24.7.6"
 DB_PATH = "/var/lib/gestaocerta/db/monavi_novo.db"
+BACKEND_DIR = "/opt/gestaocerta/app/backend"
+VENV_PY = "/opt/gestaocerta/venv/bin/python"
 
 
 def _configurar_stdout_utf8() -> None:
@@ -74,11 +76,27 @@ def consultar_faltantes(url: str, token: str) -> dict:
 def auditar_vps_somente_leitura(dias: list[str]) -> int:
     dias_json = json.dumps(dias)
     script = f'''
-import json, sqlite3
+import json, os, sys
+from pathlib import Path
+
+env_p = Path(os.environ.get("ENV_FILE", "/etc/gestaocerta/app.env"))
+if env_p.is_file():
+    for ln in env_p.read_text(encoding="utf-8", errors="replace").splitlines():
+        ln = ln.strip()
+        if not ln or ln.startswith("#") or "=" not in ln:
+            continue
+        k, _, v = ln.partition("=")
+        k, v = k.strip(), v.strip().strip('"').strip("'")
+        if k and k not in os.environ:
+            os.environ[k] = v
+sys.path.insert(0, "{BACKEND_DIR}")
+os.environ.setdefault("DB_PATH", "{DB_PATH}")
+import db
 
 dias = {dias_json}
-con = sqlite3.connect("file:{DB_PATH}?mode=ro", uri=True)
-con.row_factory = sqlite3.Row
+_con_ctx = db.leitura()
+con = _con_ctx.__enter__()
+raw_cw, join_cw = db._sql_raw_cw_pedidos(con)
 
 for dia in dias:
     print(f"\\n==================== AUDITORIA VPS (RO) — {{dia}} ====================")
@@ -137,14 +155,14 @@ for dia in dias:
         for s in soltas:
             print(" ", dict(s))
 
-    diretos_pend = con.execute("""
+    diretos_pend = con.execute(f"""
         SELECT p.id, p.cw_order_id, p.display_id, p.sales_channel, p.order_type,
                p.cliente_nome, ROUND(p.total_centavos/100.0, 2) as bruto_rs,
-               p.created_at, p.raw_json,
+               p.created_at, {{raw_cw}} AS raw_json,
                c.conferido, c.modalidade_efetiva, c.maquininha_id, c.observacao,
                dp.chegou_em, dp.entregue_em, dp.forma_pagamento_cobrada,
                dv.saida_em, dv.concluida_em, e.nome as motoboy
-        FROM cw_pedidos p
+        FROM cw_pedidos p{{join_cw}}
         LEFT JOIN caixa_pedido_conferencia c ON c.cw_pedido_id = p.id
         LEFT JOIN despacho_paradas dp ON (CAST(dp.cw_order_id AS TEXT) = CAST(p.cw_order_id AS TEXT) OR CAST(dp.cw_order_id AS TEXT) = CAST(p.id AS TEXT))
         LEFT JOIN despacho_viagens dv ON dv.id = dp.viagem_id
@@ -165,6 +183,7 @@ for dia in dias:
             if abs(float(s['bruto_rs']) - float(d['bruto_rs'])) < 0.02
         ]
         print(f"  #{{d['display_id']}} | {{d['order_type']}} | R$ {{d['bruto_rs']:.2f}} | {{d['cliente_nome']}} | ped={{str(d['created_at'])[11:19]}} | saida={{str(d['saida_em'] or '')[11:19]}} | cheg={{str(d['chegou_em'] or '')[11:19]}} | ent={{str(d['entregue_em'] or d['concluida_em'] or '')[11:19]}} | mot={{d['motoboy']}} | cw={{pgs}} | dp={{d['forma_pagamento_cobrada']}} | obs={{d['observacao']}} | cand={{sugestoes}}")
+_con_ctx.__exit__(None, None, None)
 '''
     proc = subprocess.run(
         [
@@ -174,7 +193,7 @@ for dia in dias:
             "-o",
             "StrictHostKeyChecking=no",
             VPS_HOST,
-            "python3 -",
+            f"{VENV_PY} -",
         ],
         input=script,
         text=True,

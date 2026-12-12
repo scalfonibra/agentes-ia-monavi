@@ -1,0 +1,89 @@
+{
+  "projeto": "Arquitetura e Escala Gestao Certa",
+  "sigla": "PAEGC",
+  "status": "concluido",
+  "concluido_em": "2026-12-12",
+  "arquivado_em": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa",
+  "dono": "Operador Principal T3 (conduz e executa no PC); Leonardo decide direcao e aprova cada publicacao",
+  "devolver_para": "Leonardo",
+  "ancora": "03 - Crescimento/1 - Destino Desejado.md (pilar 2: dados unificados e producao estavel) + decisao arquitetural do Leonardo em 2026-12-12",
+  "fundacao": {
+    "destino_desejado": "vigente",
+    "situacao_atual": "vigente",
+    "gaps": "vigente",
+    "caminho": "vigente",
+    "sequencia": "vigente"
+  },
+  "etapa_atual": "CONCLUIDO e implantado na VPS (189.24.7.6) em 2026-12-12 (14:26): arquitetura Citadel (gc-core:8770, gc-atendimento:8771, gc-worker-ia, gc-worker-integracoes) + Caddyfile.citadel + Swap 2 GB + PostgreSQL 18.7 (public + emp_1..5), direto da branch paegc/t01-t06 (commit 2e3e95b, -SkipGitPush; main mantida em c01589c). Migracao validada com 0 divergencias (public: 57; emp_1: 501.800; emp_2..5: 218 cada), SSE ativo em postgres_listen, 0 tracebacks pos-restart e 0 locks no PG.",
+  "proximo_passo": "Projeto arquivado em 06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa com pendencias pos-virada declaradas.",
+  "entregas_abertas": [],
+  "pendencias_declaradas": [
+    "Validacao do 1o pico noturno real (18h-00h) em https://app.gestaocerta.io/",
+    "Confirmacao do 1o disparo automatico do cron 06:15 em 2026-12-13 (pg_*.dump + app_*.db.gz) e execucao de 02 - Recursos/scripts/sincronizar_backups.ps1",
+    "Merge/fast-forward de paegc/t01-t06 (2e3e95b) para main e push em monavi-app-web.git apos validacao em producao"
+  ],
+  "entregas": [
+    {
+      "nome": "Auditoria tecnica inicial VPS (189.24.7.6) vs PC e inventario SQLite",
+      "caminho": "B - Base/Auditoria Inicial VPS vs PC (2026-12-12).md",
+      "data": "2026-12-12",
+      "conteudo": "Levantamento somente-leitura da VPS (RAM, Caddy, eeed8fd + 16 dirty), inventario SQLite (119 tabelas, 2.954 queries, 51 tabelas sem empresa_id, 6 scripts locais no PC) e mapeamento dos gargalos."
+    },
+    {
+      "nome": "Fundacao completa do Projeto - Arquitetura e Escala Gestao Certa (PAEGC)",
+      "caminho": "A - Fundacao/",
+      "data": "2026-12-12",
+      "conteudo": "Cinco documentos, Como Operar, Lista de Descobertas e README alinhados as decisoes fechadas: 2 web + 2 robos sob Caddy, PostgreSQL 16 Schema-por-Empresa, sem Redis agora e pacote do dia as 06:15."
+    },
+    {
+      "nome": "Plano de Implementacao PAEGC Revisado (v2)",
+      "caminho": "B - Base/Plano - Implementacao PAEGC Revisado.md",
+      "data": "2026-12-12",
+      "conteudo": "Plano tecnico v2 incorporando as 7 blindagens da auditoria read-only (Caddy @atendimento com webhooks WhatsApp + flush_interval -1, BoundedThreadingHTTPServer + 1 listener SSE, reconciliacao completa dirty tree VPS + introspeccao dinamica, contrato /resumo-badge + clique mobile, isolamento dos 4 loops do main(), prevencao de split-brain nos 6 scripts do PC + janela quente 7d raw_json, Swap 2 GB + tuning PostgreSQL)."
+    }
+  ],
+  "trabalhos": [
+    {
+      "id": "T01",
+      "nome": "Reconciliacao VPS -> PC e Simulador de Sexta-Feira no Pico",
+      "gaps": ["G01"],
+      "status": "concluido",
+      "proximo_passo": "Concluido (commit 929ba8e + test_estresse_sexta_pico.py): 363/363 testes OK; baseline http_in_tx=1, p95_gps=3027ms, p95_kds=3177ms, p95_badge=2814ms (delay_s=1.5)."
+    },
+    {
+      "id": "T02",
+      "nome": "Limpeza de Gargalos, Badge 15s, KDS sem Mapas, GPS 1 Tabela e Chat Mobile",
+      "gaps": ["G02"],
+      "status": "concluido",
+      "proximo_passo": "Concluido em 2026-12-12 (branch paegc/t01-t06): http_in_tx=0, locks=0, p95_gps=93.1ms, p95_kds=69.6ms, p95_badge=7.8ms (132/132 revalidacao + 375/375 suite), revisao independente aplicada."
+    },
+    {
+      "id": "T03",
+      "nome": "Desacoplamento por Eventos + Topologia Citadel (gc-core, gc-atendimento, 2 workers)",
+      "gaps": ["G03"],
+      "status": "concluido",
+      "proximo_passo": "Concluido em 2026-12-12 (branch paegc/t01-t06): fila_service + outbox + 2 web + 2 workers + Caddyfile.citadel + teste de queda real OK (395/395 + 39/39 revalidados apos revisao)."
+    },
+    {
+      "id": "T04",
+      "nome": "Camada Dual db.py + Schema PostgreSQL 16 (emp_1..N) + Suite Dual",
+      "gaps": ["G04"],
+      "status": "concluido",
+      "proximo_passo": "Concluido em 2026-12-12 (commit 0f92dcb, branch paegc/t01-t06): PgConnectionCompat + schema emp_1..N + public + cw_pedidos_bruto 7d + 8 achados da revisao paegc-t04-review-v1 corrigidos. PG 16 22/22 + 10/10 suites OK; SQLite 417/417 OK."
+    },
+    {
+      "id": "T05",
+      "nome": "Script de Migracao 100%, Pacote do Dia 06:15 + Espelho .db e Virada VPS",
+      "gaps": ["G04", "G05"],
+      "status": "concluido",
+      "proximo_passo": "Concluido localmente em 2026-12-12 (commit 4172e77) e implantado na VPS em 2026-12-12 (virada PG 18.7 com 0 divergencias em 501.800 linhas de emp_1; pendente apenas confirmar 1o cron 06:15 em 13/12)."
+    },
+    {
+      "id": "T06",
+      "nome": "Tempo Real SSE (LISTEN/NOTIFY campainha) e Base para Loja Web Propria",
+      "gaps": ["G06"],
+      "status": "concluido",
+      "proximo_passo": "Concluido localmente em 2026-12-12 (commit c1db9a9) e ativo em producao na VPS em 2026-12-12 (SSE postgres_listen em 8770/8771 + storefront base em gc-core)."
+    }
+  ]
+}

@@ -49,20 +49,38 @@ def _ssh_key() -> Path:
     raise FileNotFoundError("Nenhuma chave SSH da VPS encontrada em ~/.ssh/ (monavi_vps_ed25519 ou gestaocerta_vps_ed25519).")
 
 
+_ENV_LOADER_REMOTE = '''
+import os as _os
+from pathlib import Path as _Path
+_env_p = _Path(_os.environ.get("ENV_FILE", "/etc/gestaocerta/app.env"))
+if _env_p.is_file():
+    for _ln in _env_p.read_text(encoding="utf-8", errors="replace").splitlines():
+        _ln = _ln.strip()
+        if not _ln or _ln.startswith("#") or "=" not in _ln:
+            continue
+        _k, _, _v = _ln.partition("=")
+        _k, _v = _k.strip(), _v.strip().strip('"').strip("'")
+        if _k and _k not in _os.environ:
+            _os.environ[_k] = _v
+'''
+
+
 def _rodar_auditoria_ro_vps(dias: list[str]) -> dict:
     dias_json = json.dumps(dias)
     remote_script = f'''
-import json, os, re, sqlite3, sys, unicodedata
+{_ENV_LOADER_REMOTE}
+import json, os, re, sys, unicodedata
 from datetime import datetime, timedelta
 
 sys.path.insert(0, "{BACKEND_DIR}")
-os.environ["DB_PATH"] = "{DB_PATH}"
+os.environ.setdefault("DB_PATH", "{DB_PATH}")
+import db
 import caixa_service
 
 dias = sorted({dias_json})
 dias_set = set(dias)
-con = sqlite3.connect("file:{DB_PATH}?mode=ro", uri=True)
-con.row_factory = sqlite3.Row
+_con_ctx = db.leitura()
+con = _con_ctx.__enter__()
 
 def _norm(s):
     s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode("ascii").lower()
@@ -684,6 +702,7 @@ print(json.dumps({{
     "dinheiro_gaveta_informativo": {{"qtd": dinheiro_qtd, "total_rs": round(dinheiro_cent / 100.0, 2)}},
     "exige_decisao_humana": humano,
 }}, ensure_ascii=False))
+_con_ctx.__exit__(None, None, None)
 '''
     proc = subprocess.run(
         [
@@ -715,15 +734,20 @@ def aplicar_vinculos_seguros_vps(acoes: list[dict]) -> dict:
     stamp = datetime.now().strftime("%Y-%m-%d_%H%M%S")
     acoes_json = json.dumps(acoes, ensure_ascii=False)
     remote_apply = f'''
-import json, os, shutil, sys
+{_ENV_LOADER_REMOTE}
+import json, os, shutil, subprocess, sys
 sys.path.insert(0, "{BACKEND_DIR}")
-os.environ["DB_PATH"] = "{DB_PATH}"
-
-os.makedirs("{BACKUP_DIR}", exist_ok=True)
-bkp = "{BACKUP_DIR}/pre_vinculos_{stamp}.db"
-shutil.copy2("{DB_PATH}", bkp)
+os.environ.setdefault("DB_PATH", "{DB_PATH}")
 
 import caixa_service, db, extrato_service, maquininha_import_service
+
+os.makedirs("{BACKUP_DIR}", exist_ok=True)
+if db.eh_postgres():
+    bkp = "{BACKUP_DIR}/pre_vinculos_{stamp}.dump"
+    subprocess.run(["pg_dump", "-Fc", "--no-owner", "--no-acl", db.pg_dsn(), "-f", bkp], check=True)
+else:
+    bkp = "{BACKUP_DIR}/pre_vinculos_{stamp}.db"
+    shutil.copy2(os.environ["DB_PATH"], bkp)
 
 acoes = {acoes_json}
 resultados = []
@@ -819,7 +843,7 @@ print(json.dumps({{"aplicados": len(resultados), "backup": bkp, "resultados": re
             "-o",
             "StrictHostKeyChecking=no",
             VPS_HOST,
-            f"sudo -u gestaocerta DB_PATH={DB_PATH} {VENV_PY} -",
+            f"sudo -u gestaocerta {VENV_PY} -",
         ],
         input=remote_apply,
         text=True,

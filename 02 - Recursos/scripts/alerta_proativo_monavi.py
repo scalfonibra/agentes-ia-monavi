@@ -28,8 +28,27 @@ VPS_HOST = "root@189.24.7.6"
 VPS_DB_PATH = "/var/lib/gestaocerta/db/monavi_novo.db"
 
 REMOTE_BACKUP_STREAM_PY = r"""
-import gzip, os, sqlite3, sys, tempfile
+import glob, gzip, os, shutil, sqlite3, sys, tempfile
+db_engine = ''
+env_path = '/etc/gestaocerta/app.env'
+if os.path.isfile(env_path):
+    with open(env_path, 'r', encoding='utf-8', errors='replace') as f_env:
+        for raw in f_env:
+            line = raw.strip()
+            if not line or line.startswith('#') or '=' not in line:
+                continue
+            k, _, v = line.partition('=')
+            if k.strip() == 'DB_ENGINE':
+                db_engine = v.strip().strip('"').strip("'").lower()
+                break
 src_path = '/var/lib/gestaocerta/db/monavi_novo.db'
+if db_engine in ('postgres', 'postgresql', 'pg') or not os.path.isfile(src_path):
+    espelhos = sorted(glob.glob('/var/lib/gestaocerta/backups/app_*.db.gz'), reverse=True)
+    if not espelhos:
+        raise FileNotFoundError('Nem SQLite ativo nem espelho app_*.db.gz encontrado na VPS.')
+    with open(espelhos[0], 'rb') as f_gz:
+        shutil.copyfileobj(f_gz, sys.stdout.buffer)
+    sys.exit(0)
 tmp_fd, tmp_path = tempfile.mkstemp(prefix='monavi_ro_', suffix='.db')
 os.close(tmp_fd)
 src = None

@@ -1,5 +1,5 @@
 ﻿{
-    "atualizado_em":  "2026-12-12T00:54:00-03:00",
+    "atualizado_em":  "2026-12-12T14:33:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -16,9 +16,9 @@
                            "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
                        },
     "sessao_corrente":  {
-                            "ultima_acao":  "2026-12-11/12: Conferência de caixa 09/12–10/12 concluída (5 portais + 3 apps mobile + split #31 R$68+R$46 na Rede + regra salva em conferir-caixa-diario/SKILL.md). Sessão anterior da noite manteve diagnóstico 'database is locked' e plano consolidado sem alterações na VPS.",
-                            "proximo_passo":  "No próximo fechamento: puxar 99Food de 10/12 pós-23:30 (#41, #44, #45); checar com Pedro Bueno o #11 (09/12 R$63) e 3 extratos (Mov#6500, #7526, #7893). Em paralelo, pendências abertas do plano consolidado (tarefa 0/0B) e ambiente local WhatsApp para teste manual.",
-                            "plano_arquitetura":  "C:/Users/Home/.t3/userdata/providers/antigravity/990949d568e25957c690c7221700a4ff22423e3ee423440be165ade4957b58fe/antigravity-acp/brain/e994623d-bd4e-4f0f-91c7-38293d3b01b8/plano_consolidado_gestaocerta.md",
+                            "ultima_acao":  "2026-12-12 (14:33): Projeto PAEGC concluido, validado em producao na VPS 189.24.7.6 (Citadel gc-core:8770 + gc-atendimento:8771 + 2 workers + PostgreSQL 18.7 + Swap 2 GB + SSE postgres_listen; migracao 0 divergencias; paegc/t01-t06 commit 2e3e95b), auditado como APROVADO pelo conferente independente e arquivado em 06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa. Preview local (8780) e tunel Cloudflare encerrados no PC.",
+                            "proximo_passo":  "Conferir desempenho real do 1o pico noturno (18h-00h) em https://app.gestaocerta.io/ e validar amanha (2026-12-13) o 1o cron de 06:15 (pg_*.dump + app_*.db.gz) + sincronizar_backups.ps1; apos validacao, fazer merge/push paegc/t01-t06 (2e3e95b) -> main em monavi-app-web.git. Seguem abertos do ciclo operacional: no proximo fechamento puxar 99Food 10/12 pos-23:30 (#41, #44, #45), checar #11 (09/12 R$63) com Pedro Bueno e 3 extratos (Mov#6500, #7526, #7893).",
+                            "plano_arquitetura":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
                             "decisoes_da_sessao":  [
                                                        "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
                                                        "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
@@ -29,7 +29,8 @@
                                                        "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
                                                        "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela \u0027Visao do Projeto Inteiro\u0027 em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
                                                        "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1.",
-                                                       "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro."
+                                                       "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro.",
+                                                       "2026-12-12 (madrugada): No Projeto - Arquitetura e Escala Gestao Certa (PAEGC), fechadas as 3 decisoes com o Leonardo: (1) 2 processos web sob Caddy (gc-core:8770 + gc-atendimento:8771) + 2 robos separados (worker-ia e worker-integracoes), (2) PostgreSQL 16 local com Schema-por-Empresa (public + emp_1..N) mantendo as 119 tabelas da Monavi juntas e blindando novas lojas, (3) sem Redis agora (UNLOGGED somente para dados regeneraveis, LISTEN/NOTIFY apenas como campainha sobre tabela duravel e fila SKIP LOCKED com claim curto + poda); exportacao automatica de espelho .db para preservar os 6 scripts locais do PC."
                                                    ],
                             "fontes_carregadas_em":  "2026-12-06T02:14:00-03:00"
                         },
@@ -77,7 +78,20 @@
                   "atingido":  true
               },
     "projetos":  {
-                     "ativo_agora":  "Projeto - Atendimento Monavi",
+                     "ativo_agora":  "",
+                     "concluidos":  [
+                                        {
+                                            "nome":  "Projeto - Arquitetura e Escala Gestao Certa",
+                                            "pasta":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa",
+                                            "status":  "concluido",
+                                            "concluido_em":  "2026-12-12",
+                                            "pendencias_declaradas":  [
+                                                                          "Validacao do 1o pico noturno real (18h-00h)",
+                                                                          "Confirmar 1o cron 06:15 (2026-12-13) + sincronizar_backups.ps1",
+                                                                          "Merge/push paegc/t01-t06 -> main em monavi-app-web.git"
+                                                                      ]
+                                        }
+                                    ],
                      "em_andamento":  [
                                           {
                                               "nome":  "Projeto - Atendimento Monavi",

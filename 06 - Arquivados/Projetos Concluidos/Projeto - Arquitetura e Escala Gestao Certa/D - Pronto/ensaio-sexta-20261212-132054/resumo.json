@@ -1,0 +1,368 @@
+{
+  "executado_em": "2026-12-12T13:23:50-03:00",
+  "duracao_s": 150,
+  "pedidos_alvo": 44,
+  "entregadores_qtd": 4,
+  "totais_banco": {
+    "cw_pedidos": 22,
+    "pedidos_manuais": 22,
+    "viagens": 11,
+    "paradas_entregues": 44,
+    "gps_pontos": 417,
+    "conversas": 47,
+    "mensagens": 190,
+    "eventos_dominio": 446
+  },
+  "caixa_de_saida": {
+    "arquivo": "E:\\Agentes IA Monavi\\04 - Projetos\\Projeto - Arquitetura e Escala Gestao Certa\\C - Em Producao\\ensaio-sexta-20261212-132054\\caixa_de_saida.jsonl",
+    "total_registros": 328,
+    "por_plataforma": {
+      "cardapioweb": 92,
+      "food99_chat": 4,
+      "ia_gemini": 107,
+      "ifood_chat": 9,
+      "mapas_osrm": 57,
+      "whatsapp_evolution": 59
+    }
+  },
+  "egress_bloqueios": {
+    "arquivo": "E:\\Agentes IA Monavi\\04 - Projetos\\Projeto - Arquitetura e Escala Gestao Certa\\C - Em Producao\\ensaio-sexta-20261212-132054\\egress_bloqueios.jsonl",
+    "qtd": 0,
+    "amostra": []
+  },
+  "postgres": {
+    "amostras": 75,
+    "amostras_com_lock_wait": 0,
+    "max_conexoes_ativas": 30,
+    "max_idle_in_tx_gt2s": 0,
+    "locks_observados": [],
+    "deadlocks": 0,
+    "conflicts": 0
+  },
+  "saude_final": {
+    "gc_core": {
+      "ok": true,
+      "modo": "core",
+      "porta": 61680,
+      "db_ok": true,
+      "latencia_db_ms": 1.3009000103920698,
+      "filas": {
+        "ia": {
+          "concluida": 146
+        },
+        "integracoes": {
+          "concluida": 101
+        }
+      },
+      "workers": {
+        "ia": {
+          "ativo": true,
+          "atualizado_em": "2026-12-12T16:23:40.384878+00:00"
+        },
+        "integracoes": {
+          "ativo": true,
+          "atualizado_em": "2026-12-12T16:23:39.813234+00:00"
+        }
+      },
+      "disjuntores": {},
+      "sse": {
+        "ativo": true,
+        "modo_escuta": "postgres_listen",
+        "clientes_ativos": 1,
+        "reconexoes": 0
+      }
+    },
+    "gc_atendimento": {
+      "ok": true,
+      "modo": "atendimento",
+      "porta": 61681,
+      "db_ok": true,
+      "latencia_db_ms": 1.2981999898329377,
+      "filas": {
+        "ia": {
+          "concluida": 146
+        },
+        "integracoes": {
+          "concluida": 101
+        }
+      },
+      "workers": {
+        "ia": {
+          "ativo": true,
+          "atualizado_em": "2026-12-12T16:23:40.384878+00:00"
+        },
+        "integracoes": {
+          "ativo": true,
+          "atualizado_em": "2026-12-12T16:23:39.813234+00:00"
+        }
+      },
+      "disjuntores": {},
+      "sse": {
+        "ativo": true,
+        "modo_escuta": "postgres_listen",
+        "clientes_ativos": 1,
+        "reconexoes": 0
+      }
+    }
+  },
+  "playwright_mobile_4g": {
+    "erros_pagina": [],
+    "erros_console": [],
+    "respostas_5xx": [],
+    "trocas_indevidas": [],
+    "max_raf_gap_ms": 33.2,
+    "congelamentos_acima_500ms": 0,
+    "ciclos_concluidos": 38,
+    "aberturas_ok": 38,
+    "trocas_rapidas_ok": 37,
+    "saidas_aba_ok": 18,
+    "raf_frames": 7840
+  },
+  "logs_processos": {
+    "gc-atendimento.log": {
+      "linhas": 616,
+      "ocorrencias_qtd": 0,
+      "amostra": []
+    },
+    "gc-core.log": {
+      "linhas": 1084,
+      "ocorrencias_qtd": 0,
+      "amostra": []
+    },
+    "worker-ia.log": {
+      "linhas": 1,
+      "ocorrencias_qtd": 0,
+      "amostra": []
+    },
+    "worker-integracoes.log": {
+      "linhas": 3,
+      "ocorrencias_qtd": 0,
+      "amostra": []
+    }
+  },
+  "metricas_http": {
+    "contadores": {
+      "despacho_painel.ok": 72,
+      "despacho_painel.total": 72,
+      "entregador_aceitar.ok": 11,
+      "entregador_aceitar.total": 11,
+      "entregador_checkin.ok": 41,
+      "entregador_checkin.total": 41,
+      "entregador_chegou.ok": 44,
+      "entregador_chegou.total": 44,
+      "entregador_entregue.ok": 44,
+      "entregador_entregue.total": 44,
+      "entregador_estado.ok": 171,
+      "entregador_estado.total": 171,
+      "entregador_sair.ok": 11,
+      "entregador_sair.total": 11,
+      "entregas.concluidas": 44,
+      "gps.ok": 259,
+      "gps.total": 259,
+      "kds_despacho.ok": 72,
+      "kds_despacho.total": 72,
+      "kds_preparo.ok": 88,
+      "kds_preparo.total": 88,
+      "kds_rotas.ok": 72,
+      "kds_rotas.total": 72,
+      "msg_food99.ok": 28,
+      "msg_food99.total": 28,
+      "msg_ifood.ok": 29,
+      "msg_ifood.total": 29,
+      "msg_whatsapp.ok": 57,
+      "msg_whatsapp.total": 57,
+      "pedido_food99.ok": 11,
+      "pedido_food99.total": 11,
+      "pedido_ifood.ok": 11,
+      "pedido_ifood.total": 11,
+      "pedido_pdv.ok": 11,
+      "pedido_pdv.total": 11,
+      "pedido_site.ok": 11,
+      "pedido_site.total": 11,
+      "pedido_site_loc.ok": 11,
+      "pedido_site_loc.total": 11,
+      "playwright.aberturas_ok": 38,
+      "playwright.ciclos": 38,
+      "playwright.req_externa_abortada": 2,
+      "playwright.saidas_aba_ok": 18,
+      "playwright.trocas_rapidas_ok": 37,
+      "ponte_confirmar.ok": 13,
+      "ponte_confirmar.total": 13,
+      "ponte_fila.ok": 98,
+      "ponte_fila.total": 98,
+      "posicoes_ao_vivo.ok": 72,
+      "posicoes_ao_vivo.total": 72,
+      "pw_abrir_conversa_4g.ok": 38,
+      "pw_abrir_conversa_4g.total": 38,
+      "pw_troca_rapida_4g.ok": 37,
+      "pw_troca_rapida_4g.total": 37,
+      "resumo_badge.ok": 34,
+      "resumo_badge.total": 34,
+      "sse_core.eventos": 221,
+      "viagem_criar.ok": 11,
+      "viagem_criar.total": 11,
+      "viagens.criadas": 11
+    },
+    "latencias": {
+      "despacho_painel": {
+        "qtd": 72,
+        "media_ms": 162.86,
+        "p95_ms": 308.94,
+        "max_ms": 638.92
+      },
+      "entregador_aceitar": {
+        "qtd": 11,
+        "media_ms": 107.72,
+        "p95_ms": 124.96,
+        "max_ms": 124.96
+      },
+      "entregador_checkin": {
+        "qtd": 41,
+        "media_ms": 86.61,
+        "p95_ms": 113.62,
+        "max_ms": 140.71
+      },
+      "entregador_chegou": {
+        "qtd": 44,
+        "media_ms": 115.7,
+        "p95_ms": 168.25,
+        "max_ms": 263.07
+      },
+      "entregador_entregue": {
+        "qtd": 44,
+        "media_ms": 160.84,
+        "p95_ms": 242.42,
+        "max_ms": 281.7
+      },
+      "entregador_estado": {
+        "qtd": 171,
+        "media_ms": 95.41,
+        "p95_ms": 132.19,
+        "max_ms": 607.11
+      },
+      "entregador_sair": {
+        "qtd": 11,
+        "media_ms": 135.16,
+        "p95_ms": 167.68,
+        "max_ms": 167.68
+      },
+      "gps": {
+        "qtd": 259,
+        "media_ms": 41.28,
+        "p95_ms": 56.67,
+        "max_ms": 133.06
+      },
+      "kds_despacho": {
+        "qtd": 72,
+        "media_ms": 112.59,
+        "p95_ms": 140.05,
+        "max_ms": 245.88
+      },
+      "kds_preparo": {
+        "qtd": 88,
+        "media_ms": 32.9,
+        "p95_ms": 54.92,
+        "max_ms": 100.73
+      },
+      "kds_rotas": {
+        "qtd": 72,
+        "media_ms": 111.01,
+        "p95_ms": 149.99,
+        "max_ms": 243.45
+      },
+      "msg_food99": {
+        "qtd": 28,
+        "media_ms": 235.84,
+        "p95_ms": 336.95,
+        "max_ms": 345.85
+      },
+      "msg_ifood": {
+        "qtd": 29,
+        "media_ms": 230.08,
+        "p95_ms": 324.17,
+        "max_ms": 335.14
+      },
+      "msg_whatsapp": {
+        "qtd": 57,
+        "media_ms": 51.89,
+        "p95_ms": 71.23,
+        "max_ms": 98.76
+      },
+      "pedido_food99": {
+        "qtd": 11,
+        "media_ms": 104.46,
+        "p95_ms": 515.49,
+        "max_ms": 515.49
+      },
+      "pedido_ifood": {
+        "qtd": 11,
+        "media_ms": 55.15,
+        "p95_ms": 515.55,
+        "max_ms": 515.55
+      },
+      "pedido_pdv": {
+        "qtd": 11,
+        "media_ms": 104.33,
+        "p95_ms": 572.38,
+        "max_ms": 572.38
+      },
+      "pedido_site": {
+        "qtd": 11,
+        "media_ms": 98.5,
+        "p95_ms": 584.64,
+        "max_ms": 584.64
+      },
+      "pedido_site_loc": {
+        "qtd": 11,
+        "media_ms": 49.35,
+        "p95_ms": 83.48,
+        "max_ms": 83.48
+      },
+      "ponte_confirmar": {
+        "qtd": 13,
+        "media_ms": 23.28,
+        "p95_ms": 42.64,
+        "max_ms": 42.64
+      },
+      "ponte_fila": {
+        "qtd": 98,
+        "media_ms": 29.41,
+        "p95_ms": 41.86,
+        "max_ms": 51.42
+      },
+      "posicoes_ao_vivo": {
+        "qtd": 72,
+        "media_ms": 36.12,
+        "p95_ms": 50.05,
+        "max_ms": 57.77
+      },
+      "pw_abrir_conversa_4g": {
+        "qtd": 38,
+        "media_ms": 369.5,
+        "p95_ms": 863.57,
+        "max_ms": 936.78
+      },
+      "pw_troca_rapida_4g": {
+        "qtd": 37,
+        "media_ms": 454.07,
+        "p95_ms": 891.32,
+        "max_ms": 891.34
+      },
+      "resumo_badge": {
+        "qtd": 34,
+        "media_ms": 39.29,
+        "p95_ms": 49.16,
+        "max_ms": 54.06
+      },
+      "viagem_criar": {
+        "qtd": 11,
+        "media_ms": 130.04,
+        "p95_ms": 143.83,
+        "max_ms": 143.83
+      }
+    },
+    "http_5xx_total": 0,
+    "http_5xx_amostra": [],
+    "erros_amostra": []
+  }
+}
