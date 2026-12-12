@@ -1,7 +1,7 @@
 ---
 tags: usuario, sistema
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-12-10
+Ultima Atualizacao: 2026-12-12
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
   - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
@@ -24,6 +24,7 @@ SENAO:
 ## Como prefere conversar
 
 - **Mapa visual obrigatorio ao concluir tarefas:** sempre que concluir uma tarefa ou etapa, exibir o quadro resumido "Visao do Projeto Inteiro (Etapas 1 a 7)" com o estado de cada etapa e, quando houver revisao em curso, detalhar as sub-etapas aninhadas diretamente abaixo da etapa correspondente (nunca em bloco separado no rodape). `[usuario]`
+- **Respostas curtas, objetivas e sem jargão técnico:** evitar textos longos, rodeios e detalhes internos (hashes, nomes de tabelas, rotas ou comandos) quando não forem pedidos; explicar de forma simples e direta o que mudou na prática e qual o próximo passo. `[usuario, 2026-12-12]`
 
 ## Como prefere decidir
 
