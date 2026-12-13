@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "2026-12-13T12:12:00-03:00",
+    "atualizado_em":  "2026-12-13T12:24:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -123,7 +123,7 @@
                                           {
                                               "nome":  "Projeto - Gestao de Pedidos Monavi",
                                               "pasta":  "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
-                                              "status":  "t01_em_execucao_etapa1_base_unificada",
+                                              "status":  "t01_concluida_pronta_para_etapa2",
                                               "dono":  "Operador Principal T3",
                                               "devolver_para":  "Leonardo",
                                               "atualizado_em":  "2026-12-13"

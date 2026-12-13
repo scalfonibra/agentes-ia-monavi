@@ -10,13 +10,21 @@
     "caminho": "vigente",
     "sequencia": "vigente"
   },
-  "entregas": [],
+  "entregas": [
+    {
+      "id": "T01",
+      "nome": "Base Unificada & Correções do Catálogo",
+      "concluido_em": "2026-12-13",
+      "branch_local": "gpm/etapa-1-base-unificada",
+      "evidencia": "20 testes SQLite+PostgreSQL e 37 testes das 7 suítes de regressão passando (OK), sem publicar na VPS."
+    }
+  ],
   "trabalhos": [
     {
       "id": "T01",
       "nome": "Base Unificada & Correções do Catálogo",
       "gaps": ["G01"],
-      "status": "construindo"
+      "status": "fechado"
     },
     {
       "id": "T02",
