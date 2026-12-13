@@ -30,8 +30,13 @@ description: >-
 | App / Instância no Xiaomi (`LZVOOB7HVSKFZDHU`) | Package / Usuário | Conta Bancária (`fin_contas_bancarias`) | Maquininha (`maquininhas`) | Comando `open` permitido? |
 | :--- | :--- | :--- | :--- | :--- |
 | **iFood Pago** | `br.com.movilepay.banking.application` (user `0`) | `conta_id = 14` (`Pizzaria Monavi - Ifood`) | *(somente extrato)* | Sim |
+| **Cartão de Crédito iFood Pago** | `br.com.movilepay.banking.application` → `Meus cartões → Faturas` | `conta_id = 16` (`Cartão de Crédito - iFood Pago`, `cartao_credito`) | *(fatura mensal individual)* | Sim |
 | **Ton Lourdes** (`Maria de Lourdes`) | `br.com.stone.ton` (user `0`) | `conta_id = 6` (`Maria de Lourdes dos Santos Silva`) | `maquininha_id = 2` (`Ton - Lourdes`) | Sim |
 | **Ton Galego** (`Francisco José`) | `br.com.stone.ton` (**Dual App XSpace / user `999`**) | `conta_id = 5` (`Francisco José da Silva`) | `maquininha_id = 3` (`Ton - Galego`) | **PROIBIDO** *(sempre abre `user 0`)* |
+
+> **Regra Anti-Duplicidade de Cartões na DRE (`#12` Itaú 8288 e `#16` iFood Pago):**
+> - Na conta `cartao_credito` entram **somente os lançamentos individuais** da fatura (validados por `Soma(itens) == Valor da fatura`), cada um na sua categoria da DRE.
+> - Na conta corrente (`#10` Itaú / `#14` iFood Pago), o **pagamento da fatura** (`FATURA Itau Empresas VS Int`, `Retenção - Pagamento fatura cartão`, `Dock`) entra **SEMPRE como `transferencia`** (nunca `lancamento`), para não duplicar despesa na DRE.
 
 ---
 

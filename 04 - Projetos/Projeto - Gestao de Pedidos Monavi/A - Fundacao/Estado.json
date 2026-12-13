@@ -17,6 +17,13 @@
       "concluido_em": "2026-12-13",
       "branch_local": "gpm/etapa-1-base-unificada",
       "evidencia": "20 testes SQLite+PostgreSQL e 37 testes das 7 suítes de regressão passando (OK), sem publicar na VPS."
+    },
+    {
+      "id": "T02",
+      "nome": "Gestor de Pedidos ao Vivo + Retirada Balcão + KDS",
+      "concluido_em": "2026-12-13",
+      "branch_local": "gpm/etapa-2-gestor-kds",
+      "evidencia": "18 testes da Etapa 2 (9 SQLite + 9 PostgreSQL real, incluindo SSE para perfil somente Pedidos), 45 testes das suítes de regressão e node --check passando (OK), sem publicar na VPS."
     }
   ],
   "trabalhos": [
@@ -30,13 +37,13 @@
       "id": "T02",
       "nome": "Gestor de Pedidos ao Vivo + Retirada Balcão + KDS",
       "gaps": ["G02"],
-      "status": "sem comecar"
+      "status": "fechado"
     },
     {
       "id": "T03",
       "nome": "Impressão Térmica Epson TM-T20",
       "gaps": ["G03"],
-      "status": "sem comecar"
+      "status": "construindo"
     },
     {
       "id": "T04",

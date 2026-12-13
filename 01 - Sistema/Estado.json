@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "2026-12-13T12:24:00-03:00",
+    "atualizado_em":  "2026-12-13T13:45:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -16,8 +16,8 @@
                            "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
                        },
     "sessao_corrente":  {
-                            "ultima_acao":  "2026-12-13 (12:12): Metodo Monavi de Atendimento v1.0 fechado (Blocos 1-4, 20 regras + cardapio emp_1 + benchmark 706 entregas), implementado nos 4 pacotes (paegc/t01-t06 commits c24afaf e 943d805, reconciliando a aba Atencao Especial/Troco da VPS e corrigindo a migracao SQLite do backup_diario.sh), testado (245+51 -> 133 -> 16 testes, 0 falhas) e publicado via worktree isolada nos 4 servicos Citadel da VPS (189.24.7.6) com backup pg_dump+SQLite OK (134 tabelas, 440.502 linhas) e migracao automatica v4 ao vivo (regras agora com 15.861 chars sem corte em 6000). Antes: 2026-12-12 (17:00): confirmado PostgreSQL na VPS e publicado 6594c35.",
-                            "proximo_passo":  "Acompanhar o pico de hoje (18h-00h) em https://app.gestaocerta.io/ com Metodo Monavi v1.0 + aba Atencao/Troco ao vivo, validar o proximo cron 06:15 + sincronizar_backups.ps1 e coordenar o merge paegc/t01-t06 (943d805) -> main (em paralelo a gpm/etapa-1-base-unificada). Opcional: adicionar link curto oficial do Google Maps da loja. Na proxima conferencia de caixa (D-2 + D-1): puxar os 2 pedidos restantes da 99Food de 11/12 (#43, #58), ler Lista de vendas (Minhas Vendas) nas duas Ton, confirmar Mov#8150 (-R$50 CARRODO) e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7526 +R$6 e Mov#7893 -R$15).",
+                            "ultima_acao":  "2026-12-13 (13:45): Conferencia de caixa 11-12/12 concluida (4 arquivos web 0 erros, 5 pedidos John victor777 baixados na Ton Lourdes, 3 fiados + 2 PIX QRS + Mov#8150 CARRODO conciliados com regra). Criada conta #16 Cartao de Credito - iFood Pago, auditado Cartao Itau #12 e padronizado Mov#195 como transferencia (fora da DRE). Atualizadas skills conferir-caixa-diario e extratos-vendas-mobile. Antes (12:12): Metodo Monavi de Atendimento v1.0 publicado nos 4 servicos Citadel da VPS (943d805).",
+                            "proximo_passo":  "Na proxima conferencia de caixa (D-2 + D-1): puxar pedido #91 da 99Food de 12/12, importar faturas fechadas dos cartoes (#16 iFood Pago fecha 14/12; #12 Itau faltam R$307,88 na fatura aberta de R$605,00), confirmar Mov#7407 (Dock) como transferencia, e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7893 -R$15 Eder Felipe). Tambem acompanhar o pico de hoje (18h-00h) com Metodo Monavi v1.0 + aba Atencao/Troco ao vivo, validar o proximo cron 06:15 + sincronizar_backups.ps1 e coordenar merge paegc/t01-t06 (943d805) -> main.",
                             "plano_arquitetura":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
                             "decisoes_da_sessao":  [
                                                        "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
@@ -32,6 +32,7 @@
                                                        "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro.",
                                                        "2026-12-12 (madrugada): No Projeto - Arquitetura e Escala Gestao Certa (PAEGC), fechadas as 3 decisoes com o Leonardo: (1) 2 processos web sob Caddy (gc-core:8770 + gc-atendimento:8771) + 2 robos separados (worker-ia e worker-integracoes), (2) PostgreSQL 16 local com Schema-por-Empresa (public + emp_1..N) mantendo as 119 tabelas da Monavi juntas e blindando novas lojas, (3) sem Redis agora (UNLOGGED somente para dados regeneraveis, LISTEN/NOTIFY apenas como campainha sobre tabela duravel e fila SKIP LOCKED com claim curto + poda); exportacao automatica de espelho .db para preservar os 6 scripts locais do PC.",
                                                        "2026-12-12 (tarde): Na conferencia de caixa, tornada obrigatoria a leitura de Lista de vendas (Minhas Vendas -> Conferir vendas) na Ton Lourdes e Ton Galego, e aprovada baixa automatica 1:1 da Ton ([ton_1a1_direto]) sem perguntar quando bater data, valor e janela do entregador.",
+                                                       "2026-12-13 (tarde): Ao iniciar conferencia abrir todas as 5 abas visiveis (open=true) com resposta curta; criada conta #16 Cartao de Credito - iFood Pago e firmada regra anti-duplicidade na DRE para #12 (Itau) e #16 (iFood Pago) (compras individuais na conta cartao_credito + pagamento de fatura na conta corrente sempre como transferencia).",
                                                        "2026-12-12 (tarde): Manter pedidos via WhatsApp passando o resumo pronto para o atendente (cw_lancar_pedido_ia=0 na VPS), adiando a solicitacao de X-PARTNER-KEY/OAuth a CardapioWeb.",
                                                        "2026-12-13: Projeto - Gestao de Pedidos Monavi (GPM) aprovado em 6 etapas, com impressora termica Epson TM-T20 confirmada no caixa.",
                                                        "2026-12-13: Metodo Monavi de Atendimento v1.0 fechado (20 regras, matematica 1/2 do cardapio emp_1 e previsao dinamica real com preparo 5-10 min), implementado em paegc/t01-t06 (c24afaf, 943d805) com reconciliacao da aba Atencao/Troco da VPS + correcao do backup SQLite + liberacao do corte de 6000 para 24000 chars em whatsapp_prompt_regras, publicado nos 4 servicos Citadel."
@@ -123,7 +124,7 @@
                                           {
                                               "nome":  "Projeto - Gestao de Pedidos Monavi",
                                               "pasta":  "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
-                                              "status":  "t01_concluida_pronta_para_etapa2",
+                                              "status":  "t02_concluida_pronta_para_etapa3",
                                               "dono":  "Operador Principal T3",
                                               "devolver_para":  "Leonardo",
                                               "atualizado_em":  "2026-12-13"
