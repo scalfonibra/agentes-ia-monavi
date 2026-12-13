@@ -1,0 +1,52 @@
+{
+  "projeto": "Gestao de Pedidos Monavi",
+  "sigla": "GPM",
+  "dono": "Operador Principal T3",
+  "devolver_para": "Leonardo",
+  "fundacao": {
+    "destino_desejado": "vigente",
+    "situacao_atual": "vigente",
+    "gaps": "vigente",
+    "caminho": "vigente",
+    "sequencia": "vigente"
+  },
+  "entregas": [],
+  "trabalhos": [
+    {
+      "id": "T01",
+      "nome": "Base Unificada & Correções do Catálogo",
+      "gaps": ["G01"],
+      "status": "construindo"
+    },
+    {
+      "id": "T02",
+      "nome": "Gestor de Pedidos ao Vivo + Retirada Balcão + KDS",
+      "gaps": ["G02"],
+      "status": "sem comecar"
+    },
+    {
+      "id": "T03",
+      "nome": "Impressão Térmica Epson TM-T20",
+      "gaps": ["G03"],
+      "status": "sem comecar"
+    },
+    {
+      "id": "T04",
+      "nome": "PDV Completo + Polígonos de Entrega",
+      "gaps": ["G04"],
+      "status": "sem comecar"
+    },
+    {
+      "id": "T05",
+      "nome": "Caixa Operacional do Dia",
+      "gaps": ["G05"],
+      "status": "sem comecar"
+    },
+    {
+      "id": "T06",
+      "nome": "Site Próprio + Cupons + Fidelidade",
+      "gaps": ["G06"],
+      "status": "sem comecar"
+    }
+  ]
+}

@@ -23,4 +23,4 @@ Mantenha curto. Se um assunto pedir detalhes, crie um topico em `.claude/memory/
 
 ## Topicos
 
-Nenhum topico criado ainda.
+- [Cardápio e Método Monavi de Atendimento](Topicos/cardapio-e-metodo-monavi.md): v1.0 fechada (13/12/2026) — preços `1/2`, proativo 50 min universal, recado/alerta ao entregador, previsão dinâmica real (preparo 5–10 min, retirada 20 min em `Rua São João, 4A`), pagamentos + pontos do site, follow-up 3 min filtrado e corte 23:59.

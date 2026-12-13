@@ -64,7 +64,7 @@ SENAO:
 
 ### Fase 0 — Checkup Único de Pré-Voo (30 segundos)
 Antes de baixar qualquer coisa, verificar tudo de uma só vez:
-1. Verificar `preview_status` e abrir de uma só vez as 5 abas (`profileId="default"`, `reuseExistingTab=false`), checando imediatamente o login de cada uma via `preview_evaluate` e deixando **em foco (`open=true`) a primeira aba que precisar de login** (para o Leonardo alternar e logar sem precisar pedir):
+1. Verificar `preview_status` e abrir de uma só vez as 5 abas (`profileId="default"`, `reuseExistingTab=false`, **SEMPRE com `open=true`** para o painel Browser aparecer aberto para o Leonardo), checando imediatamente o login de cada uma via `preview_evaluate` e deixando **por último com `open=true` a primeira aba que precisar de login**:
    - `99Food`: `https://merchant.99app.com/pt-BR/manager/report`
    - `iFood`: `https://portal.ifood.com.br/orders`
    - `Rede`: `https://meu.userede.com.br/i/relatorio/vendas/#/`
@@ -75,7 +75,7 @@ Antes de baixar qualquer coisa, verificar tudo de uma só vez:
    python "E:\Agentes IA Monavi\02 - Recursos\scripts\auditar_vinculos_caixa.py" --dias <D-2>,<D-1>
    ```
 3. Chamar `device_list`: se o celular Android (`Xiaomi LZVOOB7HVSKFZDHU`) estiver conectado, chamar `device_open(hostId="local", deviceId="LZVOOB7HVSKFZDHU")` e checar se **iFood Pago** / **Ton** estão desbloqueados.
-4. Enviar **UMA ÚNICA mensagem** ao Leonardo pedindo somente o que realmente exigir senha/login humano agora (ex.: *"Preciso que você: 1) faça login na aba da Rede/99Food; 2) sincronize o Pluggy se estiver desatualizado; 3) deixe o iFood Pago aberto — e me dê `ok`."*).
+4. Enviar **UMA ÚNICA mensagem ultra-curta** (máximo 4 linhas) dizendo apenas o que ele precisa fazer agora (ex.: *"Abri as 5 abas no Browser. Falta você: 1) logar em iFood, Rede e Tuna; 2) sincronizar Pluggy; 3) conectar o celular — e mandar `ok`."*). Sem texto longo.
 
 ### Fase 1 — Coleta Mobile + Fechamento Imediato de Segurança
 *(Executar imediatamente quando o celular estiver conectado, seguindo detalhes de `.claude/skills/extratos-vendas-mobile/SKILL.md`.)*

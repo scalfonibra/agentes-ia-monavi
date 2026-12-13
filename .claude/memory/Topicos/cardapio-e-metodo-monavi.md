@@ -1,0 +1,23 @@
+# Cardápio e Método Monavi de Atendimento
+
+Resumo operacional das regras **v1.0 fechadas, implementadas e publicadas na VPS** em 13/12/2026 (Blocos 1 a 4 — 20 regras; `paegc/t01-t06` commits `c24afaf` e `943d805`, 4 pacotes + aba `Atenção / Troco` reconciliada + migração v4 sem corte em 6000 chars) e da matemática oficial de cardápio (`emp_1`), detalhadas em [Metodo Monavi - Cardapio e Atendimento.md](../../04%20-%20Projetos/Projeto%20-%20Atendimento%20Monavi/B%20-%20Base/Metodo%20Monavi%20-%20Cardapio%20e%20Atendimento.md).
+
+## Lógica Oficial do Cardápio (`emp_1`)
+- **Pizza Pequena (4 fatias):** sempre inteira (`id=15`, base R$ 3,00 + comp `6` `regra_preco=media`, **R$ 29,00 a R$ 44,00**; `id=17` pronta de R$ 30,00 por **R$ 29,00** com `promocao_ativa=1`).
+- **Pizza Grande (8 fatias):** todos os sabores no banco são metades (`1/2 - ...`, `id=16`, base R$ 3,00 + comp `5` com `qtd 2..2`, `regra_preco=soma`, metades R$ 22,00–R$ 36,00, final **R$ 47,00 a R$ 75,00**). Pizza G inteira de 1 sabor escolhe `2x` a mesma metade — logo cada acréscimo dobra na inteira (**Premium = `+R$ 8` por metade / `+R$ 16` na pizza inteira**).
+- **Combos e campeãs (com `_preco_efetivo_centavos` lendo `preco_promocional_centavos` quando `promocao_ativa=1`):**
+  - `id=24` (*1/2 Calabresa + 1/2 Frango c/ Requeijão*): preço normal **R$ 85,60** -> **R$ 47,00** (`promocao_ativa=1`), já lido corretamente em **R$ 47,00** pelo robô (`id=25` Xodó da Casa e `id=26` Dupla Arretada em R$ 47,00 direto no CW).
+  - `id=19` base R$ 45 -> **R$ 41,00** (`promocao_ativa=1`); `id=21` base R$ 8 -> **R$ 3,00** (`promocao_ativa=1`); `id=20` e `id=22` base R$ 15 -> **R$ 5,00** (`promocao_ativa=1`); `id=27` base **R$ 1,00**.
+  - **Doces em 13/12/2026 (`emp_1`):** ativos `Brigadeiro`, `Doce de Leite c/ Paçoca`, `Dois Amores`; ocultos `Ninho com Chocolate Avelã`, `Ouro Branco`.
+
+## 20 Regras Aprovadas do Método Monavi v1.0 (Blocos 1–4)
+- **Proativo de 50 min:** enviar em qualquer etapa e mesmo após humano falar de outro assunto; bloqueia só em reclamação grave/cancelamento ativo ou se a loja já enviou mensagem recente (<20 min) sobre status/rota.
+- **Recado ao entregador:** nunca travar como `alteracao_endereco` grave; responder com simpatia, abrir alerta leve e gravar automaticamente na observação visível no app do entregador.
+- **Cliente na porta / não encontra entregador / endereço incompleto:** acolher e acalmar na hora, colher complemento/referência/contato e enviar **alerta direto para o entregador da rota + equipe**, avisando que o cliente está no local / viu a mensagem (mesmo se IA pausada).
+- **Respostas curtas & contatos internos:** `"ok"`, `"obrigada"`, `"tô na porta"` nunca acionam equipe nem travam; IA é 100% muda para todos os contatos em `atendimento_contatos_internos` (`entregador` e `outros`).
+- **Pendência bloqueante & bairros bloqueados (`Vila Almeida`, `Jardim Petrópolis`, `Santo Amaro`):** nunca citar risco nem responder seco; acolher e encaminhar à equipe sem pressionar o cliente para fechar enquanto aguarda retorno.
+- **Formas de pagamento e troca:** aceitos **Dinheiro, Débito, Crédito, Pluxee (Alimentação/Refeição) e Pix**; demais vales recusar na hora. Troca dentro dos meios aceitos: confirmar tranquilamente + alerta leve (nunca confirmar recebimento de comprovante Pix por conta própria nem inventar chave Pix).
+- **Urgência extrema & reclamação de qualidade:** acolher com empatia (foto só quando necessário em avaria/sabor errado), tentando resolver o mais rápido possível **sem prometer adiantar, reembolso, cupom ou reenvio sozinho**, com alerta imediato/urgente à equipe.
+- **Sabores em falta & pedido de desconto:** sabores em falta dizem direto o que está em falta ou listam só os disponíveis do dia; quando pedir desconto/cupom avulso, recusar com simpatia mostrando os **Combos / Super Desconto** ativos **e o programa de pontos do site (`https://pizzariamonavi.com.br`)** (troca por pizza, refrigerante e cupons dentro do site).
+- **Retirada & previsão dinâmica real com margem:** retirada em **`Rua São João, 4A — Chã da Jaqueira, Maceió - AL`** em **20 min** (inclusive pico). Cozinha prepara em **5–10 min**; entrega calculada dinamicamente por fila + entregadores + ritmo + histórico (`emp_1`, 706 entregas dez/2026: rota média `16,2 min`), exibida sempre como **faixa curta com pequena folga** (ex.: `20 a 30 min`, `45 a 60 min`).
+- **Follow-up 3 min & horário de corte:** manter follow-up automático em **3 min** (`ia_followup_apos_min = 3`) quando cliente pedir cardápio/parar de responder, **proibido** em bairro não atendido/bloqueado, aguardando equipe ou encerrada. Último pedido aceito até **23:59**; a partir de **00:00** já está fechada (fora do horário sem perguntas de venda, ativo em `412b014`).
