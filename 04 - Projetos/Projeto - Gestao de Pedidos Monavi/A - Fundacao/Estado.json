@@ -24,6 +24,20 @@
       "concluido_em": "2026-12-13",
       "branch_local": "gpm/etapa-2-gestor-kds",
       "evidencia": "18 testes da Etapa 2 (9 SQLite + 9 PostgreSQL real, incluindo SSE para perfil somente Pedidos), 45 testes das suítes de regressão e node --check passando (OK), sem publicar na VPS."
+    },
+    {
+      "id": "T03",
+      "nome": "Impressão Térmica Epson TM-T20",
+      "concluido_em": "2026-12-13",
+      "branch_local": "gpm/etapa-3-impressao-termica",
+      "evidencia": "20 testes da Etapa 3 (10 SQLite + 10 PostgreSQL real, incluindo ESC/POS CP860, fila de impressão, agente Windows simulado, ZIP, escopo impressao_ponte e concorrência na numeração diária às 06h), 63 testes de regressão (Etapas 1-2, SSE, KDS/GPS, Trava do Entregador e Mesmo Cliente), py_compile, node --check e balanceamento CSS passando (OK), sem publicar na VPS."
+    },
+    {
+      "id": "T04",
+      "nome": "PDV Completo + Polígonos de Entrega",
+      "concluido_em": "2026-12-13",
+      "branch_local": "gpm/etapa-4-pdv-poligonos",
+      "evidencia": "Commit local 2b75693 sem publicar na VPS. 97 testes pós-edição passando (14/14 Etapa 4 em SQLite+PostgreSQL + 62/62 Etapas 1-3 e SSE + 21/21 KDS/GPS, Trava do Entregador e Mesmo Cliente), além de py_compile, node --check, CSS (4128/4128) e PRAGMA quick_check = ok."
     }
   ],
   "trabalhos": [
@@ -43,19 +57,19 @@
       "id": "T03",
       "nome": "Impressão Térmica Epson TM-T20",
       "gaps": ["G03"],
-      "status": "construindo"
+      "status": "fechado"
     },
     {
       "id": "T04",
       "nome": "PDV Completo + Polígonos de Entrega",
       "gaps": ["G04"],
-      "status": "sem comecar"
+      "status": "fechado"
     },
     {
       "id": "T05",
       "nome": "Caixa Operacional do Dia",
       "gaps": ["G05"],
-      "status": "sem comecar"
+      "status": "construindo"
     },
     {
       "id": "T06",

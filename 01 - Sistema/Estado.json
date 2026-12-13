@@ -1,5 +1,5 @@
 {
-    "atualizado_em":  "2026-12-13T13:45:00-03:00",
+    "atualizado_em":  "2026-12-13T14:47:00-03:00",
     "estrutura":  {
                       "versao":  "4",
                       "pastas":  {
@@ -16,8 +16,8 @@
                            "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
                        },
     "sessao_corrente":  {
-                            "ultima_acao":  "2026-12-13 (13:45): Conferencia de caixa 11-12/12 concluida (4 arquivos web 0 erros, 5 pedidos John victor777 baixados na Ton Lourdes, 3 fiados + 2 PIX QRS + Mov#8150 CARRODO conciliados com regra). Criada conta #16 Cartao de Credito - iFood Pago, auditado Cartao Itau #12 e padronizado Mov#195 como transferencia (fora da DRE). Atualizadas skills conferir-caixa-diario e extratos-vendas-mobile. Antes (12:12): Metodo Monavi de Atendimento v1.0 publicado nos 4 servicos Citadel da VPS (943d805).",
-                            "proximo_passo":  "Na proxima conferencia de caixa (D-2 + D-1): puxar pedido #91 da 99Food de 12/12, importar faturas fechadas dos cartoes (#16 iFood Pago fecha 14/12; #12 Itau faltam R$307,88 na fatura aberta de R$605,00), confirmar Mov#7407 (Dock) como transferencia, e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7893 -R$15 Eder Felipe). Tambem acompanhar o pico de hoje (18h-00h) com Metodo Monavi v1.0 + aba Atencao/Troco ao vivo, validar o proximo cron 06:15 + sincronizar_backups.ps1 e coordenar merge paegc/t01-t06 (943d805) -> main.",
+                            "ultima_acao":  "2026-12-13 (14:47): Publicados em producao (https://app.gestaocerta.io/, feat/comparativo-historico-anual) o Comparativo Historico Ano a Ano (2021-Atual), o Pulso Semanal dos ultimos 6 meses com barras largas em Financeiro -> Resumo & Canais, e o grafico da tela Inicio ampliado para 6 meses ocupando toda a largura com previsao pontilhada de domingo. Carga historica Dez/2024 concluida (211 pedidos) e 2025 em andamento na VPS (PID 644093, trava 17:45).",
+                            "proximo_passo":  "Conferir conclusao da carga historica de 2025 na VPS (/tmp/import_cw_historico_2025.log). Na proxima conferencia de caixa (D-2 + D-1): puxar pedido #91 da 99Food de 12/12, importar faturas fechadas dos cartoes (#16 iFood Pago fecha 14/12; #12 Itau faltam R$307,88 na fatura aberta de R$605,00), confirmar Mov#7407 (Dock) como transferencia, e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7893 -R$15 Eder Felipe). Tambem acompanhar o pico de hoje (18h-00h) com Metodo Monavi v1.0 + aba Atencao/Troco ao vivo, validar o proximo cron 06:15 + sincronizar_backups.ps1 e coordenar merge paegc/t01-t06 (943d805) -> main.",
                             "plano_arquitetura":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
                             "decisoes_da_sessao":  [
                                                        "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
@@ -124,7 +124,7 @@
                                           {
                                               "nome":  "Projeto - Gestao de Pedidos Monavi",
                                               "pasta":  "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
-                                              "status":  "t02_concluida_pronta_para_etapa3",
+                                              "status":  "t04_concluida_pronta_para_etapa5",
                                               "dono":  "Operador Principal T3",
                                               "devolver_para":  "Leonardo",
                                               "atualizado_em":  "2026-12-13"
