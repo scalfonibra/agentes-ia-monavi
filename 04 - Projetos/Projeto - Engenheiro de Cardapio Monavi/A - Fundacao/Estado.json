@@ -1,8 +1,9 @@
 {
   "projeto": "Engenheiro de Cardapio Monavi",
   "sigla": "ECM",
-  "dono": "Codex (conduz); Leonardo decide direcao e confere",
+  "dono": "Operador Principal T3 / Codex (conduz); Leonardo decide direcao e confere",
   "devolver_para": "Leonardo",
+  "atualizado_em": "2026-12-14T02:25:00-03:00",
   "fundacao": {
     "destino_desejado": "ativo",
     "situacao_atual": "ativo",
@@ -16,6 +17,18 @@
       "caminho": "D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip",
       "data": "2026-12-01",
       "conteudo": "22 arquivos: guia de instalacao, motor Python + camada de servico completa (SQLite, Gemini API, Fruta Baixa e agendamento semanal) com 10/10 testes passando, rotina semanal (Etapa 6), especificacao C2, metodo, fundacao e base da Etapa 1."
+    },
+    {
+      "nome": "Modulo C2 + Fruta Baixa Unificado Publicado em Producao no Gestao Certa (v2.52.0 -> v2.53.5+)",
+      "caminho": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa/B - Base/Pagina 3 - Livros VII a IX.md",
+      "data": "2026-12-03",
+      "conteudo": "Etapa 5 concluida e em producao (commits 6c6b48d, 050cd5d e fix e747f18 em 12/12): 3 canais (Cardapio Web, iFood, 99Food), Top 10 Maceio limpo (iFood + 99Food via USB), matriz Kasavana & Smith por Produto e Sabores, observacoes/historico de mudancas (Marco Inicial 02/12) e ciclo de medicao 7/15/30d."
+    },
+    {
+      "nome": "Analise Previa 5 Dias (Marco 02/12) + Diagnosticos #7–#9 e Testes #13–#18 na VPS",
+      "caminho": "D - Pronto/Relatorio - Fruta Baixa Semanal 2026-12-08.md",
+      "data": "2026-12-08",
+      "conteudo": "Comparacao 26/11–01/12 vs 02/12–06/12 (+25,2% pedidos: 322 -> 403; +25,4% bruto: R$ 18.170,09 -> R$ 22.778,31) publicada em Fruta Baixa -> O que Fazer: iFood Diag #7 (Testes #13 P36 e #14 P22), CW Diag #8 (Testes #15 P19 e #16 1556768), 99Food Diag #9 (Testes #17 P25 e #18 5723376)."
     }
   ],
   "trabalhos": [
@@ -24,48 +37,92 @@
       "nome": "Base de Conhecimento Delivery",
       "caminho": "C - Em Producao/01 - Base de Conhecimento Delivery",
       "status": "concluido e apresentado a Leonardo",
-      "proximo_passo": "Usar como base das etapas 2 a 6."
+      "proximo_passo": "Base das etapas 2 a 6."
     },
     {
       "id": "02",
       "nome": "Metodo de Analise",
       "caminho": "C - Em Producao/02 - Metodo de Analise/Metodo - Engenheiro de Cardapio Monavi.md",
       "status": "concluido e revisado",
-      "proximo_passo": "Servir de especificacao para o formato escolhido na Etapa 4."
+      "proximo_passo": "Aplicado no modulo C2 em producao (Kasavana & Smith + 4 Pilares)."
     },
     {
       "id": "03",
       "nome": "Escolha do Formato",
       "caminho": "C - Em Producao/03 - Escolha do Formato/Comparativo - Formatos do Engenheiro de Cardapio.md",
       "status": "concluido",
-      "proximo_passo": "Executar a Etapa 5 com o formato C2 (Tela/Modulo novo dentro do Gestao Certa + IA)."
+      "proximo_passo": "Formato C2 escolhido por Leonardo em 01/12/2026."
     },
     {
       "id": "04",
       "nome": "Pacote Handoff Gestao Certa (C2)",
       "caminho": "C - Em Producao/04 - Pacote Handoff Gestao Certa/Especificacao - Modulo Engenheiro de Cardapio (C2).md",
       "status": "concluido",
-      "proximo_passo": "Consolidado dentro do Pacote Completo ZIP em D - Pronto/."
+      "proximo_passo": "Consolidado e implantado na Etapa 5."
     },
     {
       "id": "05",
-      "nome": "Pacote Completo Instalacao (ZIP + Motor Python + Fruta Baixa)",
+      "nome": "Instalacao do Modulo C2 + Fruta Baixa no Gestao Certa (Etapa 5)",
       "caminho": "D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip",
-      "status": "pronto e revisado para envio ao agente Monavi",
-      "proximo_passo": "Leonardo enviar o ZIP ao agente Monavi para instalar no Gestao Certa e validar os 5 criterios da Etapa 5."
+      "status": "concluido e publicado em producao (v2.52.0 -> v2.53.5+, fix e747f18 em 12/12)",
+      "proximo_passo": "Etapa 5 encerrada; modulo operando em producao em https://app.gestaocerta.io/."
+    },
+    {
+      "id": "06",
+      "nome": "Ciclo Semanal & Regua de Medicao 7/15/30d (Etapa 6)",
+      "caminho": "D - Pronto/Relatorio - Fruta Baixa Semanal 2026-12-08.md",
+      "status": "em andamento (janela 7d de 09/12 pendente/atrasada; proximas janelas: 15d em 17/12/2026 e 30d em 01/01/2027)",
+      "proximo_passo": "Atualizar coleta iFood/99Food (coleta_resumo.json ainda de 28/11), revisar e marcar ✓ Fiz nas acoes aprovadas (acoes_atual.json 11/11 null / decisoes.json {}) e rodar avaliacao acumulada (7d atrasada + 15d) em 17/12/2026."
     }
   ],
-  "etapa_atual": "Etapa 5 de 6: Construir e testar — Pacote ZIP completo (C2 + Fruta Baixa) revisado e pronto para o agente Monavi instalar no Gestao Certa",
-  "proximo_passo": "Leonardo enviar D - Pronto/Pacote-Engenheiro-de-Cardapio-Monavi-Completo.zip ao agente Monavi (comecando por GUIA_INSTALACAO_AGENTE_MONAVI.md); apos a instalacao no Gestao Certa, validar os 5 criterios da Etapa 5 e iniciar a Etapa 6 (rotina semanal).",
+  "etapa_atual": "Etapa 6 de 6: Rodar e aperfeicoar semanalmente — Modulo C2 + Fruta Baixa ja instalado e em producao no Gestao Certa (v2.53.5+, fix e747f18 em 12/12; Etapa 5 concluida). Previa de 5 dias entregue em 08/12 (Diag #7–#9, Testes #13–#18); janela de 7 dias (09/12) sem execucao/relatorio registrado ate 14/12, com proximas janelas em 17/12/2026 (15d) e 01/01/2027 (30d).",
+  "regua_7_15_30d": {
+    "marco_inicial": "2026-12-02",
+    "previa_5d": {
+      "data": "2026-12-08",
+      "status": "concluida",
+      "relatorio": "D - Pronto/Relatorio - Fruta Baixa Semanal 2026-12-08.md",
+      "publicado_vps": "iFood Diag #7 (Testes #13, #14); CW Diag #8 (Testes #15, #16); 99Food Diag #9 (Testes #17, #18)"
+    },
+    "janela_7d": {
+      "data": "2026-12-09",
+      "status": "pendente_atrasada",
+      "observacao": "Nenhum relatorio ou diario registrou a reavaliacao de 7 dias entre 09/12 e 13/12; arquivos locais em fruta_baixa/ seguem com coleta de 28/11, decisoes.json={} e historico_mudancas_cardapio.json parado em 02/12."
+    },
+    "janela_15d": {
+      "data": "2026-12-17",
+      "status": "agendada",
+      "observacao": "Proxima janela oficial da regua (consolida saldo atrasado de 7d + medicao de 15d)."
+    },
+    "janela_30d": {
+      "data": "2027-01-01",
+      "status": "agendada",
+      "observacao": "Fechamento mensal da regua de 30 dias sobre o Marco 02/12."
+    },
+    "estado_arquivos_fruta_baixa": {
+      "coleta_resumo_em": "2026-11-28T18:36-03:00",
+      "acoes_atual_qtd": 11,
+      "acoes_atual_decisao_null": 11,
+      "decisoes_json": "vazio ({}, 02/12/2026)",
+      "historico_mudancas_cardapio_json": "Marco Inicial 02/12/2026 (24 itens no snapshot local; 27 na VPS)"
+    }
+  },
+  "proximo_passo": "Atualizar coleta do portal iFood/99Food, registrar decisoes (✓ Fiz / obs.) nas acoes propostas em Fruta Baixa -> O que Fazer, e executar a proxima janela da regua em 17/12/2026 (15d, acumulando a pendencia de 7d de 09/12) seguida da janela de 30d em 01/01/2027.",
   "decisoes": [
     {
       "id": "D01",
       "decisao": "Escolher o formato do engenheiro somente depois da pesquisa e do inventario de dados — Leonardo escolheu C2 (Tela/Modulo novo dentro do Gestao Certa + IA) em 01/12/2026",
       "por": "Leonardo",
       "estado": "decidida (C2)"
+    },
+    {
+      "id": "D02",
+      "decisao": "Marco Inicial 02/12/2026 (alinhamento 1:1 dos 3 portais) com restricoes ativas: 0 sobremesas, 0 bordas recheadas e 0 mudancas de preco enquanto semaforo estiver provisorio",
+      "por": "Leonardo",
+      "estado": "vigente (08/12/2026)"
     }
   ],
-  "limite_tempo": "sem prazo fixo; avanco por etapas e criterios de pronto",
+  "limite_tempo": "sem prazo fixo; avanco por etapas e janelas 7/15/30d",
   "notebooklm": {
     "titulo": "Engenheiro de Cardápio Monavi — Base de Conhecimento",
     "status": "aberto e autenticado; 13 fontes selecionadas apos incluir dois mapas curados, tres guias Cardapio Web, Cofti e nota de iscas e desmarcar nota de escopo antiga; varias URLs oficiais seguem com erro de importacao direta",

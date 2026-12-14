@@ -1,0 +1,708 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://monavi.local/schemas/storyboard_estado.schema.json",
+  "title": "Storyboard + Estado (checkpoint) de um comercial ou filme feito com IA",
+  "description": "Um único arquivo guarda a estratégia, as fichas de consistência, o roteiro cena a cena, o status de cada cena, as tentativas do QA e o ponto exato onde o trabalho parou. Qualquer agente lê este arquivo e continua de onde parou, sem repetir nada. Regra: o agente atualiza este arquivo ANTES e DEPOIS de cada geração.",
+  "type": "object",
+  "required": [
+    "versao_schema",
+    "projeto",
+    "estrategia",
+    "fichas",
+    "cenas",
+    "montagem",
+    "checkpoint"
+  ],
+  "properties": {
+    "versao_schema": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "projeto": {
+      "type": "object",
+      "required": [
+        "nome",
+        "formato",
+        "fps",
+        "duracao_alvo_s",
+        "idioma"
+      ],
+      "properties": {
+        "nome": {
+          "type": "string",
+          "description": "Nome curto do projeto, sem espaços de preferência (ex.: monavi_borda_sexta_30s)."
+        },
+        "marca": {
+          "type": "string"
+        },
+        "tipo": {
+          "type": "string",
+          "enum": [
+            "comercial",
+            "historia_longa",
+            "serie_mascote"
+          ]
+        },
+        "formato": {
+          "type": "string",
+          "enum": [
+            "9:16",
+            "16:9",
+            "1:1",
+            "4:5"
+          ]
+        },
+        "fps": {
+          "type": "integer",
+          "enum": [
+            24,
+            25,
+            30
+          ]
+        },
+        "duracao_alvo_s": {
+          "type": "number",
+          "minimum": 5,
+          "maximum": 600
+        },
+        "idioma": {
+          "type": "string",
+          "description": "Idioma e sotaque das falas (ex.: pt-BR, sotaque nordestino leve)."
+        },
+        "gerador_imagem": {
+          "type": "string",
+          "description": "Ferramenta de imagem usada (ex.: Nano Banana, Grok Imagine, Midjourney, Flux)."
+        },
+        "gerador_video": {
+          "type": "string",
+          "description": "Ferramenta de vídeo usada (ex.: Veo 3.1, Kling, Sora, Runway, Grok Imagine, Seedance, Wan, Hailuo)."
+        },
+        "duracao_clipe_gerador_s": {
+          "type": "number",
+          "description": "Duração máxima de cada clipe no gerador escolhido (ex.: Veo 8 s, Grok Imagine até 15 s, Kling 5/10 s)."
+        },
+        "pasta": {
+          "type": "string",
+          "description": "Pasta raiz do projeto. Caminhos relativos do arquivo partem do local deste JSON."
+        },
+        "criado_em": {
+          "type": "string"
+        }
+      }
+    },
+    "estrategia": {
+      "type": "object",
+      "required": [
+        "objetivo",
+        "publico",
+        "desejo_central",
+        "estrutura",
+        "gancho_0_3s",
+        "cta"
+      ],
+      "properties": {
+        "objetivo": {
+          "type": "string",
+          "description": "O que o vídeo precisa fazer acontecer (ex.: pedidos de sexta à noite pelo WhatsApp)."
+        },
+        "publico": {
+          "type": "string"
+        },
+        "momento_de_consumo": {
+          "type": "string",
+          "description": "Quando a pessoa vai ver e sentir fome (ex.: sexta 18h–21h, antes do jogo)."
+        },
+        "desejo_central": {
+          "type": "string",
+          "description": "A sensação que o vídeo vende (ex.: recompensa depois de uma semana pesada)."
+        },
+        "estrutura": {
+          "type": "string",
+          "enum": [
+            "gancho-prova-desejo-oferta-cta",
+            "PAS",
+            "AIDA",
+            "story-spine",
+            "story-circle",
+            "antes-depois",
+            "mini-serie"
+          ]
+        },
+        "gancho_0_3s": {
+          "type": "string",
+          "description": "O que aparece e o que se ouve nos 3 primeiros segundos."
+        },
+        "loop_aberto": {
+          "type": "string",
+          "description": "A pergunta que o público quer ver respondida (fica aberta até o final)."
+        },
+        "prova_sensorial": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "oferta": {
+          "type": "string"
+        },
+        "urgencia": {
+          "type": "string"
+        },
+        "cta": {
+          "type": "string"
+        },
+        "canais": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "regras_da_marca": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "fichas": {
+      "type": "object",
+      "required": [
+        "personagens",
+        "produtos",
+        "estilo"
+      ],
+      "properties": {
+        "personagens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "nome",
+              "aparencia_completa"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "nome": {
+                "type": "string",
+                "description": "Só um rótulo. NUNCA vai sozinho no prompt: sempre a descrição completa."
+              },
+              "aparencia_completa": {
+                "type": "string",
+                "description": "Espécie/idade aparente, rosto, cabelo, pele, corpo, roupa, acessórios, cores com nome. Repetida em TODO prompt e em todo close."
+              },
+              "rosto_para_closes": {
+                "type": "string",
+                "description": "Descrição do rosto ultra detalhada para closes (o gerador costuma rejuvenescer ou trocar traços)."
+              },
+              "voz": {
+                "type": "string"
+              },
+              "jeito": {
+                "type": "string",
+                "description": "Personalidade em 1 frase (opinião forte, gesto típico)."
+              },
+              "imagem_referencia": {
+                "type": "string"
+              },
+              "proibido": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        },
+        "produtos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "nome",
+              "descricao_visual",
+              "detalhes_obrigatorios"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "nome": {
+                "type": "string"
+              },
+              "descricao_visual": {
+                "type": "string",
+                "description": "A pizza/produto como ele é DE VERDADE: tamanho, nº de fatias, borda, cobertura, cores, caixa, embalagem."
+              },
+              "detalhes_obrigatorios": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "imagem_referencia": {
+                "type": "string",
+                "description": "Foto real do produto (prioridade) ou imagem aprovada."
+              },
+              "proibido": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Ex.: ingredientes que a pizza não tem, logo errado, texto inventado na caixa."
+              }
+            }
+          }
+        },
+        "estilo": {
+          "type": "object",
+          "required": [
+            "visual",
+            "luz"
+          ],
+          "properties": {
+            "visual": {
+              "type": "string"
+            },
+            "paleta": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "luz": {
+              "type": "string"
+            },
+            "lente_e_camera": {
+              "type": "string"
+            },
+            "textura": {
+              "type": "string"
+            },
+            "sons_ambiente": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "string"
+              },
+              "description": "Um texto fixo de som ambiente por local, repetido igual em toda cena daquele local."
+            },
+            "texto_na_tela": {
+              "type": "string",
+              "description": "Regra: o gerador NÃO escreve texto; letreiros e preço entram na edição."
+            },
+            "proibido": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "cenas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "ordem",
+          "beat",
+          "duracao_s",
+          "tipo_ligacao",
+          "acao",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^c[0-9]{2,3}$"
+          },
+          "ordem": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "beat": {
+            "type": "string",
+            "description": "Função na história: gancho, contexto, virada, prova_sensorial, desejo, oferta, cta, payoff, loop."
+          },
+          "duracao_s": {
+            "type": "number",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "local": {
+            "type": "string"
+          },
+          "objetivo_narrativo": {
+            "type": "string"
+          },
+          "valor_inicio": {
+            "type": "string",
+            "description": "Carga emocional no início (McKee): ex. '− fome, cansaço'."
+          },
+          "valor_fim": {
+            "type": "string",
+            "description": "Carga no fim. Se igual ao início, a cena não vira: reescreva."
+          },
+          "tipo_ligacao": {
+            "type": "string",
+            "enum": [
+              "inicio",
+              "cadeia",
+              "corte",
+              "primeiro_ultimo_frame"
+            ],
+            "description": "inicio = 1ª cena; cadeia = começa no último frame da anterior (só se ela termina calma); corte = novo enquadramento do mesmo momento; primeiro_ultimo_frame = gerador recebe quadro inicial e final."
+          },
+          "camera": {
+            "type": "string",
+            "description": "Plano + movimento + lente (ex.: macro, slow motion 120fps, dolly-in lento, lente 100mm)."
+          },
+          "acao": {
+            "type": "string",
+            "description": "UMA ação principal, descrita de forma visual."
+          },
+          "audio": {
+            "type": "object",
+            "properties": {
+              "ambiente": {
+                "type": "string"
+              },
+              "sfx": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "falas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "quem",
+                    "texto"
+                  ],
+                  "properties": {
+                    "quem": {
+                      "type": "string"
+                    },
+                    "texto": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "locucao": {
+                "type": "string",
+                "description": "Texto da locução em off (gravado à parte e mixado na montagem)."
+              },
+              "musica": {
+                "type": "string"
+              }
+            }
+          },
+          "texto_tela": {
+            "type": "string",
+            "description": "Letreiro adicionado na edição (máx. ~5–10 palavras/segundo visível; fora das zonas de botões)."
+          },
+          "referencias": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Ids das fichas usadas: personagem:..., produto:..., estilo."
+          },
+          "imagem_partida": {
+            "type": "string",
+            "description": "Arquivo do 1º frame desta cena (último frame da anterior ou imagem de corte)."
+          },
+          "prompt_imagem_partida": {
+            "type": "string"
+          },
+          "prompt_video": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pendente",
+              "gerando",
+              "gerada",
+              "aprovada",
+              "reprovada",
+              "bloqueada_limite"
+            ]
+          },
+          "tentativas": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "n",
+                "resultado"
+              ],
+              "properties": {
+                "n": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "arquivo": {
+                  "type": "string"
+                },
+                "ssim_primeiro_frame": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "notas_qa": {
+                  "type": "object",
+                  "additionalProperties": {
+                    "type": "number"
+                  },
+                  "description": "Nota 0–10 por critério (identidade, produto, luz, texto_indevido, fisica, apetite)."
+                },
+                "resultado": {
+                  "type": "string",
+                  "enum": [
+                    "aprovada",
+                    "reprovada"
+                  ]
+                },
+                "motivo": {
+                  "type": "string"
+                },
+                "correcao_aplicada": {
+                  "type": "string"
+                },
+                "data": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "max_tentativas": {
+            "type": "integer",
+            "default": 3
+          },
+          "arquivo_video": {
+            "type": "string",
+            "description": "Arquivo da tentativa APROVADA. É o que o montar_video.py usa."
+          },
+          "ultimo_frame": {
+            "type": "string"
+          },
+          "montagem": {
+            "type": "object",
+            "properties": {
+              "corte_inicio_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "corte_fim_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "auto_aparar": {
+                "type": "boolean"
+              },
+              "transicao_entrada": {
+                "type": "string",
+                "enum": [
+                  "corte",
+                  "fusao"
+                ]
+              },
+              "usar_audio_da_cena": {
+                "type": "boolean"
+              },
+              "volume_db": {
+                "type": "number",
+                "minimum": -30,
+                "maximum": 12
+              }
+            }
+          }
+        }
+      }
+    },
+    "montagem": {
+      "type": "object",
+      "properties": {
+        "transicao_padrao": {
+          "type": "string",
+          "enum": [
+            "corte",
+            "fusao"
+          ]
+        },
+        "duracao_fusao_s": {
+          "type": "number",
+          "minimum": 0.04,
+          "maximum": 1
+        },
+        "auto_aparar": {
+          "type": "boolean"
+        },
+        "enquadramento": {
+          "type": "string",
+          "enum": [
+            "preencher",
+            "caber"
+          ]
+        },
+        "audio": {
+          "type": "object",
+          "properties": {
+            "loudnorm_alvo_lufs": {
+              "type": "number",
+              "minimum": -30,
+              "maximum": -9
+            },
+            "pico_maximo_dbtp": {
+              "type": "number",
+              "maximum": 0
+            },
+            "lra": {
+              "type": "number"
+            },
+            "trilha": {
+              "type": "object",
+              "properties": {
+                "arquivo": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "volume_db": {
+                  "type": "number"
+                },
+                "ducking": {
+                  "type": "boolean"
+                },
+                "licenca": {
+                  "type": "string"
+                }
+              }
+            },
+            "locucao": {
+              "type": "object",
+              "properties": {
+                "arquivo": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "inicio_s": {
+                  "type": "number"
+                },
+                "volume_db": {
+                  "type": "number"
+                }
+              }
+            }
+          }
+        },
+        "saida": {
+          "type": "string"
+        },
+        "versoes_extra": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "formato": {
+                "type": "string",
+                "enum": [
+                  "9:16",
+                  "16:9",
+                  "1:1",
+                  "4:5"
+                ]
+              },
+              "saida": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "resultado": {
+          "type": "object",
+          "description": "Preenchido pelo montar_video.py com --atualizar-estado."
+        }
+      }
+    },
+    "checkpoint": {
+      "type": "object",
+      "required": [
+        "fase_atual",
+        "proxima_acao"
+      ],
+      "properties": {
+        "fase_atual": {
+          "type": "string",
+          "enum": [
+            "1-briefing",
+            "2-roteiro",
+            "3-fichas",
+            "4-geracao",
+            "5-qa",
+            "6-montagem",
+            "concluido"
+          ]
+        },
+        "cena_atual": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proxima_acao": {
+          "type": "string",
+          "description": "Frase imperativa que qualquer agente consegue executar sem contexto (ex.: 'Gerar c03 a partir de frames/c02_ultimo.png')."
+        },
+        "bloqueio": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Ex.: limite diário do gerador atingido; precisa de login; aguardando aprovação do dono."
+        },
+        "atualizado_em": {
+          "type": "string"
+        },
+        "custo_estimado": {
+          "type": "string"
+        },
+        "notas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "historico": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "quando": {
+            "type": "string"
+          },
+          "evento": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -17,7 +17,7 @@ SENAO:
 
 ## 1. Onde paramos
 
-Projeto aprovado em seis etapas em 13/12/2026. T01 está `construindo` e T02 a T06 estão `sem comecar`. O T01 parte dos achados da abertura e das rotas aprovadas. [Estado do projeto](Estado.json) · [4 - Caminho](4%20-%20Caminho%20do%20Gestao%20de%20Pedidos%20Monavi.md)
+Projeto aprovado em seis etapas em 13/12/2026. `T01` a `T05` estão `fechado` e unificados localmente com a versão de produção (`a151be0`) na branch `gpm/release-v1-unificado` (`a425923`), pronta para publicação na segunda-feira (loja fechada). Em 13/12/2026, Leonardo dispensou `T06` para manter o CardápioWeb apenas como vitrine/campanhas e ponte com iFood/99Food. [Estado do projeto](Estado.json) · [4 - Caminho](4%20-%20Caminho%20do%20Gestao%20de%20Pedidos%20Monavi.md)
 
 ## 2. O tamanho real
 
@@ -91,17 +91,11 @@ São seis trabalhos em ordem de dependência. O Subagente GPT (Codex) executa, o
 - **Pronto quando** — o dia de referência fecha em centavos e o dinheiro coletado passa de rota para gaveta uma vez, com Trava Vermelha e corte das 06:00 respeitados.
 - **Risco** — contar duas vezes o dinheiro recebido na rota ou misturar datas operacionais no fechamento.
 
-### T06 — Site Próprio + Cupons + Fidelidade
+### T06 — Site Próprio + Cupons + Fidelidade *(Dispensado em 13/12/2026)*
 
 - **Id** `T06`.
 - **Nome** Site Próprio + Cupons + Fidelidade.
-- **Entrega** — site próprio no domínio `pizzariamonavi.com.br`, entrega e retirada, checkout, cupom, acúmulo e resgate de pontos.
-- **Gaps** `G06`.
-- **Quem faz** Subagente GPT (Codex).
-- **Quem confere** Operador Principal T3.
-- **Depende de** `T05`.
-- **Pronto quando** — entrega e retirada pelo site entram diretamente no ERP, cupom e pontos passam pelos casos aprovados e iFood e 99Food continuam chegando via CardápioWeb.
-- **Risco** — interromper os pedidos do site ou aplicar cupons e pontos de forma divergente na virada.
+- **Status** **Dispensado pelo Leonardo em 13/12/2026** — o domínio `pizzariamonavi.com.br` permanece usando o CardápioWeb como vitrine online, cupons/campanhas e ponte para iFood e 99Food, enquanto todo o PDV e a operação rodam nativamente no ERP Gestão Certa (`T01`–`T05`).
 
 ## 5. Decisões sobre pontos soltos
 

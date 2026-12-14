@@ -1,168 +1,162 @@
 {
-    "atualizado_em":  "2026-12-13T14:47:00-03:00",
-    "estrutura":  {
-                      "versao":  "4",
-                      "pastas":  {
-                                     "sistema":  "01 - Sistema",
-                                     "recursos":  "02 - Recursos",
-                                     "crescimento":  "03 - Crescimento",
-                                     "projetos":  "04 - Projetos",
-                                     "trabalho":  "05 - Trabalho",
-                                     "arquivados":  "06 - Arquivados"
-                                 }
-                  },
-    "personalizacao":  {
-                           "status":  "concluida",
-                           "proximo_passo":  "CLAUDE.md personalizado e fundacao vigente."
-                       },
-    "sessao_corrente":  {
-                            "ultima_acao":  "2026-12-13 (14:47): Publicados em producao (https://app.gestaocerta.io/, feat/comparativo-historico-anual) o Comparativo Historico Ano a Ano (2021-Atual), o Pulso Semanal dos ultimos 6 meses com barras largas em Financeiro -> Resumo & Canais, e o grafico da tela Inicio ampliado para 6 meses ocupando toda a largura com previsao pontilhada de domingo. Carga historica Dez/2024 concluida (211 pedidos) e 2025 em andamento na VPS (PID 644093, trava 17:45).",
-                            "proximo_passo":  "Conferir conclusao da carga historica de 2025 na VPS (/tmp/import_cw_historico_2025.log). Na proxima conferencia de caixa (D-2 + D-1): puxar pedido #91 da 99Food de 12/12, importar faturas fechadas dos cartoes (#16 iFood Pago fecha 14/12; #12 Itau faltam R$307,88 na fatura aberta de R$605,00), confirmar Mov#7407 (Dock) como transferencia, e pendentes humanos (#11 09/12 R$63 Pedro Bueno, Mov#7893 -R$15 Eder Felipe). Tambem acompanhar o pico de hoje (18h-00h) com Metodo Monavi v1.0 + aba Atencao/Troco ao vivo, validar o proximo cron 06:15 + sincronizar_backups.ps1 e coordenar merge paegc/t01-t06 (943d805) -> main.",
-                            "plano_arquitetura":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
-                            "decisoes_da_sessao":  [
-                                                       "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
-                                                       "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
-                                                       "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
-                                                       "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
-                                                       "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
-                                                       "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1-\u003eV2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (\u003c=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
-                                                       "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
-                                                       "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela \u0027Visao do Projeto Inteiro\u0027 em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
-                                                       "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1.",
-                                                       "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro.",
-                                                       "2026-12-12 (madrugada): No Projeto - Arquitetura e Escala Gestao Certa (PAEGC), fechadas as 3 decisoes com o Leonardo: (1) 2 processos web sob Caddy (gc-core:8770 + gc-atendimento:8771) + 2 robos separados (worker-ia e worker-integracoes), (2) PostgreSQL 16 local com Schema-por-Empresa (public + emp_1..N) mantendo as 119 tabelas da Monavi juntas e blindando novas lojas, (3) sem Redis agora (UNLOGGED somente para dados regeneraveis, LISTEN/NOTIFY apenas como campainha sobre tabela duravel e fila SKIP LOCKED com claim curto + poda); exportacao automatica de espelho .db para preservar os 6 scripts locais do PC.",
-                                                       "2026-12-12 (tarde): Na conferencia de caixa, tornada obrigatoria a leitura de Lista de vendas (Minhas Vendas -> Conferir vendas) na Ton Lourdes e Ton Galego, e aprovada baixa automatica 1:1 da Ton ([ton_1a1_direto]) sem perguntar quando bater data, valor e janela do entregador.",
-                                                       "2026-12-13 (tarde): Ao iniciar conferencia abrir todas as 5 abas visiveis (open=true) com resposta curta; criada conta #16 Cartao de Credito - iFood Pago e firmada regra anti-duplicidade na DRE para #12 (Itau) e #16 (iFood Pago) (compras individuais na conta cartao_credito + pagamento de fatura na conta corrente sempre como transferencia).",
-                                                       "2026-12-12 (tarde): Manter pedidos via WhatsApp passando o resumo pronto para o atendente (cw_lancar_pedido_ia=0 na VPS), adiando a solicitacao de X-PARTNER-KEY/OAuth a CardapioWeb.",
-                                                       "2026-12-13: Projeto - Gestao de Pedidos Monavi (GPM) aprovado em 6 etapas, com impressora termica Epson TM-T20 confirmada no caixa.",
-                                                       "2026-12-13: Metodo Monavi de Atendimento v1.0 fechado (20 regras, matematica 1/2 do cardapio emp_1 e previsao dinamica real com preparo 5-10 min), implementado em paegc/t01-t06 (c24afaf, 943d805) com reconciliacao da aba Atencao/Troco da VPS + correcao do backup SQLite + liberacao do corte de 6000 para 24000 chars em whatsapp_prompt_regras, publicado nos 4 servicos Citadel."
-                                                   ],
-                            "fontes_carregadas_em":  "2026-12-06T02:14:00-03:00"
-                        },
-    "fundacao":  {
-                     "destino_desejado":  {
-                                              "status":  "vigente",
-                                              "ultima_atualizacao":  "2026-11-27",
-                                              "pendencias":  [
-
-                                                             ]
-                                          },
-                     "situacao_atual":  {
-                                            "status":  "vigente",
-                                            "ultima_atualizacao":  "2026-12-07",
-                                            "pendencias":  [
-                                                               "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 9 versiculos operacionais/externos restantes no BMGC"
-                                                           ]
-                                        },
-                     "gaps":  {
-                                  "status":  "vigente",
-                                  "ultima_atualizacao":  "2026-12-07",
-                                  "pendencias":  [
-                                                     "G01-G09 100% concluidos em 2026-12-07; restam 9 versiculos operacionais/externos detalhados na Arvore Biblica BMGC (70/79 concluidos)"
-                                                 ]
-                              },
-                     "caminho":  {
-                                     "status":  "vigente",
-                                     "ultima_atualizacao":  "2026-11-28",
-                                     "pendencias":  [
-
-                                                    ]
-                                 },
-                     "sequencia":  {
-                                       "status":  "vigente",
-                                       "ultima_atualizacao":  "2026-11-28",
-                                       "pendencias":  [
-                                                          "Confirmar primeiro disparo automatico do backup ampliado em 2026-11-29 as 06:15",
-                                                          "Definir prazo da Fase 2 com o Leonardo (se necessario)"
-                                                      ]
-                                   }
-                 },
-    "marco":  {
-                  "descricao":  "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): concluida e publicada em producao (v2.37).",
-                  "criterio_binario":  "Relatorio datado de batimento (iFood, CardapioWeb, 99Food e Rede) com 0 divergencias criticas sem explicacao ou correcao + 100% dos ajustes de tela (G06) aplicados.",
-                  "atingido":  true
-              },
-    "projetos":  {
-                     "ativo_agora":  "",
-                     "concluidos":  [
-                                        {
-                                            "nome":  "Projeto - Arquitetura e Escala Gestao Certa",
-                                            "pasta":  "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa",
-                                            "status":  "concluido",
-                                            "concluido_em":  "2026-12-12",
-                                            "pendencias_declaradas":  [
-                                                                          "Validacao do 1o pico noturno real (18h-00h)",
-                                                                          "Confirmar 1o cron 06:15 (2026-12-13) + sincronizar_backups.ps1",
-                                                                          "Merge/push paegc/t01-t06 -> main em monavi-app-web.git"
-                                                                      ]
-                                        }
-                                    ],
-                     "em_andamento":  [
-                                          {
-                                              "nome":  "Projeto - Atendimento Monavi",
-                                              "pasta":  "04 - Projetos/Projeto - Atendimento Monavi",
-                                              "status":  "metodo_monavi_v1_implementado_e_publicado_citadel_paegc",
-                                              "dono":  "Operador Principal T3",
-                                              "devolver_para":  "Leonardo",
-                                              "atualizado_em":  "2026-12-13"
-                                          },
-                                          {
-                                              "nome":  "Projeto - Biblia Monavi e Gestao Certa",
-                                              "pasta":  "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
-                                              "status":  "em_execucao_paginas_1_a_3_publicadas_70_concluidos_9_pendentes",
-                                              "dono":  "Operador Principal T3",
-                                              "devolver_para":  "Leonardo",
-                                              "atualizado_em":  "2026-12-07"
-                                          },
-                                          {
-                                              "nome":  "Projeto - Engenheiro de Cardapio Monavi",
-                                              "pasta":  "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
-                                              "status":  "v2.53.5_em_producao_regua_7_15_30d_agendada",
-                                              "modo_analise":  "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
-                                              "atualizado_em":  "2026-12-08"
-                                          },
-                                          {
-                                              "nome":  "Projeto - Gestao de Pedidos Monavi",
-                                              "pasta":  "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
-                                              "status":  "t04_concluida_pronta_para_etapa5",
-                                              "dono":  "Operador Principal T3",
-                                              "devolver_para":  "Leonardo",
-                                              "atualizado_em":  "2026-12-13"
-                                          }
-                                      ]
-                 },
-    "trabalhos":  {
-                      "em_andamento":  [
-                                           {
-                                               "nome":  "Inteligencia Proativa Monavi",
-                                               "pasta":  "05 - Trabalho/Inteligencia Proativa Monavi",
-                                               "status":  "ativo_rotina_semanal",
-                                               "atualizado_em":  "2026-12-07"
-                                           },
-                                           {
-                                               "nome":  "Fechamento Financeiro e DRE",
-                                               "pasta":  "05 - Trabalho/Fechamento Financeiro e DRE",
-                                               "status":  "dre_nov_2026_auditada_cartao_8288_rateio_e_folha_publicados",
-                                               "resumo":  "1a DRE ponta a ponta (2026-11) auditada e entregues em f6a2d31 na VPS: sync Cartao Pluggy 8288, modal Rateio multi-categoria com reflexo na DRE sem duplicidade e conciliacao Folha Colaboradores (DRE 6.1 + fiados_baixas). Pendente operacao: limpar 108 extratos e sincronizar cartao.",
-                                               "atualizado_em":  "2026-12-07"
-                                           },
-                                           {
-                                               "nome":  "Retencao Comercial Monavi",
-                                               "pasta":  "05 - Trabalho/Retencao Comercial Monavi",
-                                               "status":  "ativo_esteira_manual_assistida",
-                                               "resumo":  "Ancora, skill retencao-comercial-monavi, script read-only radar_retencao_monavi.py (?mode=ro) e 1o relatorio real 2026-12-07 (261 VIPs sumidos, 1648 migracao marketplace-\u003eCW, 20 pos-venda 1a compra) entregues para revisao e envio humano assistido.",
-                                               "atualizado_em":  "2026-12-07"
-                                           }
-                                       ]
-                  },
-    "ultima_entrega": {
-        "nome": "Importar Backup Consumer",
-        "pasta": "05 - Trabalho/Importar Backup Consumer",
-        "status": "fechado",
-        "atualizado_em": "2026-12-13",
-        "resumo": "Schema privado consumer_historico carregado e verificado. Backup restaurado em homologacao. 10.956 pedidos validos, R$ 434.519,12 e zero insercoes na reexecucao."
+    "atualizado_em": "2026-12-14T04:22:00-03:00",
+    "estrutura": {
+        "versao": "4",
+        "pastas": {
+            "sistema": "01 - Sistema",
+            "recursos": "02 - Recursos",
+            "crescimento": "03 - Crescimento",
+            "projetos": "04 - Projetos",
+            "trabalho": "05 - Trabalho",
+            "arquivados": "06 - Arquivados"
+        }
     },
-    "compromissos_avulsos":  [
-
-                             ]
+    "personalizacao": {
+        "status": "concluida",
+        "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
+    },
+    "sessao_corrente": {
+        "ultima_acao": "2026-12-14 (04:22): Concluidas etapas 1 a 6 em sessao orquestrada: (1) Sincronizado f236e28 (5 fixes atendimento chat) + blindagem Pix/CPF pegajosa na ponte/chat/alertas do entregador e lock_timeout 30s na migracao PG (318/318 testes + 21/21 auditoria + 13/13 PG dual + 37/37 compat/despacho + 4/4 Pix PG real OK); (2) GPM v1 (T01-T05, T06 dispensada) publicado na VPS Citadel em ff2cd5a (HTTP 200 OK, 6 servicos active, 8/8 smoke tests emp_1 OK, backup_diario.sh pos-deploy 143 tabelas/474.673 linhas integridade=ok, zero HTTP 500/tracebacks desde 04:12:00) + fast-forward e push origin/main em monavi-app-web.git; (3) Auditoria de 69 duplicados + 3 merges Lote A executados em emp_1 (5968<-1936, 8078<-1742, 5411<-7073), restando 66 grupos Lote B com 426/426 avaliacoes preservadas; (4) Auditoria forense financeiro/cartoes/#91/#11/Mov#7407/Mov#7893/Pluxee e 108->51 extratos pendentes (sem escrita no banco); (5) Carga CW 2025 validada (11.583 registros / R$ 575.978,52), VPS 26% disco, cron 06:15 OK e 79 backups sincronizados via sincronizar_backups.ps1 (829/829 gzip + 24/24 dumps OK); (6) Biblia BMGC atualizada (99 versiculos: 86 concluidos / 13 pendentes), Engenheiro de Cardapio atualizado (janela 7d atrasada, 15d em 17/12) e Radar Retencao 2026-12-14 gerado (?mode=ro: 265 VIPs, 1.712 Mkt->CW, 18 pos-venda).",
+        "proximo_passo": "Acoes humanas pendentes: (1) Instalar e testar agente Windows Impressora_Monavi.zip no PC fisico do caixa com Epson TM-T20; (2) Revisar os 66 grupos Lote B em Clientes -> Duplicados (Auditoria_Clientes_Duplicados_2026-12-14.md); (3) Na proxima conferencia financeira (Auditoria_Financeiro_Cartoes_2026-12-14.md): baixar faturas fechadas #16 iFood Pago (fecha 14/12) e #12 Itau 8288 (delta R$307,88), conferir comprovantes Mov#7407 (Dock) e Mov#7893 (Eder Felipe), puxar #91 da 99Food (12/12), confirmar #11 com Pedro Bueno, demonstrativo Pluxee #22/#53 e tratar os 51 extratos pendentes; (4) Rodar regua 7d/15d do Engenheiro de Cardapio em 17/12 e enviar manualmente o Radar Retencao 2026-12-14.",
+        "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
+        "decisoes_da_sessao": [
+            "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
+            "Operar no menor custo viavel com Gemini e Grok via T3 Code (sem OpenBot e sem assinaturas caras)",
+            "Manter agentes locais no PC e VPS exclusiva para o ERP Gestao Certa",
+            "2026-12-05: Adotar Plano A (Playwright + Sendbird/IMStorageDB com usuario proprio do robo no iFood e na 99Food) como solucao definitiva do Chat e remover a extensao do sistema assim que o Plano A estiver validado nos dois portais",
+            "2026-12-07: Separar CRM iFood e CRM 99Food em robos/perfis independentes com lancador auto-update (robo_launcher.py), Chrome oficial sob demanda e controles unificados na topbar (Ligar iFood / Ligar 99Food)",
+            "2026-12-08: Promover CRM iFood e 99 para Projeto - Atendimento Monavi (PAM) seguindo metodo Dellamarque (V1->V2), testar primeiro iFood/99 manual ao vivo (T01) sem alterar codigo do ERP/robos, e adotar mensagens curtas (<=2 linhas), proatividade pico/55min/KDS e contorno empatico sem cupom",
+            "2026-12-08 (noite): Estabilizado T01 ao vivo (b68acfb..be86513) e decidido implementar a Opcao A do Chat Bidirecional do Entregador (texto livre + botoes rapidos restrito as paradas em rota) fora do horario de pico (antes das 18h) com testes completos.",
+            "2026-12-09 (noite): Adotado Card Modelo A (Tudo em 1 Tela) + Chat Entregador tela cheia estilo WhatsApp; nao enviar tabela 'Visao do Projeto Inteiro' em toda resposta (so sob pedido); traduzir marcadores chineses de midia 99Food no backlog pos-turno.",
+            "2026-12-10 (tarde): Esteira de fechamento unificada em 5 fases (Orchestrator Argon + subagentes flash RO), janela obrigatoria D-2+D-1, fiado (debt_book) auto-conferido, filtro estrito Rede (somente pagas/aprovadas) e desconexao imediata do celular apos Fase 1.",
+            "2026-12-11 (madrugada): No Atendimento Monavi, unificar avisos proativos (entrada com estimativa sem incentivar cancelamento + 50 min anti-spam) dentro do proprio Agente IA humanizado nos 3 canais (iFood, 99Food e WhatsApp) aprendendo com o historico, enxugar layout mantendo filtros/funcoes, criar aba Kanban funcional do chat e congelar T04 (recuperacao de cancelados) para o futuro.",
+            "2026-12-12 (madrugada): No Projeto - Arquitetura e Escala Gestao Certa (PAEGC), fechadas as 3 decisoes com o Leonardo: (1) 2 processos web sob Caddy (gc-core:8770 + gc-atendimento:8771) + 2 robos separados (worker-ia e worker-integracoes), (2) PostgreSQL 16 local com Schema-por-Empresa (public + emp_1..N) mantendo as 119 tabelas da Monavi juntas e blindando novas lojas, (3) sem Redis agora (UNLOGGED somente para dados regeneraveis, LISTEN/NOTIFY apenas como campainha sobre tabela duravel e fila SKIP LOCKED com claim curto + poda); exportacao automatica de espelho .db para preservar os 6 scripts locais do PC.",
+            "2026-12-12 (tarde): Na conferencia de caixa, tornada obrigatoria a leitura de Lista de vendas (Minhas Vendas -> Conferir vendas) na Ton Lourdes e Ton Galego, e aprovada baixa automatica 1:1 da Ton ([ton_1a1_direto]) sem perguntar quando bater data, valor e janela do entregador.",
+            "2026-12-13 (tarde): Ao iniciar conferencia abrir todas as 5 abas visiveis (open=true) com resposta curta; criada conta #16 Cartao de Credito - iFood Pago e firmada regra anti-duplicidade na DRE para #12 (Itau) e #16 (iFood Pago) (compras individuais na conta cartao_credito + pagamento de fatura na conta corrente sempre como transferencia).",
+            "2026-12-12 (tarde): Manter pedidos via WhatsApp passando o resumo pronto para o atendente (cw_lancar_pedido_ia=0 na VPS), adiando a solicitacao de X-PARTNER-KEY/OAuth a CardapioWeb.",
+            "2026-12-13: Projeto - Gestao de Pedidos Monavi (GPM) aprovado em 6 etapas, com impressora termica Epson TM-T20 confirmada no caixa.",
+            "2026-12-13: Metodo Monavi de Atendimento v1.0 fechado (20 regras, matematica 1/2 do cardapio emp_1 e previsao dinamica real com preparo 5-10 min), implementado em paegc/t01-t06 (c24afaf, 943d805) com reconciliacao da aba Atencao/Troco da VPS + correcao do backup SQLite + liberacao do corte de 6000 para 24000 chars em whatsapp_prompt_regras, publicado nos 4 servicos Citadel.",
+            "2026-12-13 (tarde): Etapa 6 do GPM (Site Proprio) dispensada pelo Leonardo — CardapioWeb continua como vitrine/cupons e ponte para iFood/99Food, enquanto todo o PDV e a operacao central migram para o ERP Gestao Certa. Merge local (Etapas 1-5 + producao a151be0) consolidado em gpm/release-v1-unificado (a425923) para publicacao segura na VPS na segunda-feira, com previa local isolada em 127.0.0.1:8770.",
+            "2026-12-14 (madrugada): Publicado GPM v1 (T01-T05) + f236e28 + protecao Pix/CPF pegajosa + lock_timeout 30s PG na VPS Citadel (ff2cd5a) e unificada/enviada a branch main no GitHub; executados 3 merges Lote A (5968<-1936, 8078<-1742, 5411<-7073) mantendo 66 Lote B e todas as pendencias financeiras (51 extratos atuais, cartoes #12/#16, #91, #11, Mov#7407, Mov#7893) sob revisao humana."
+        ],
+        "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
+    },
+    "fundacao": {
+        "destino_desejado": {
+            "status": "vigente",
+            "ultima_atualizacao": "2026-11-27",
+            "pendencias": []
+        },
+        "situacao_atual": {
+            "status": "vigente",
+            "ultima_atualizacao": "2026-12-07",
+            "pendencias": [
+                "G01-G09 concluidos (Etapa 7 fechada em 2026-12-07); acompanhar regua 7/15/30d (09/12, 17/12, 01/01) e 9 versiculos operacionais/externos restantes no BMGC"
+            ]
+        },
+        "gaps": {
+            "status": "vigente",
+            "ultima_atualizacao": "2026-12-07",
+            "pendencias": [
+                "G01-G09 100% concluidos em 2026-12-07; restam 9 versiculos operacionais/externos detalhados na Arvore Biblica BMGC (70/79 concluidos)"
+            ]
+        },
+        "caminho": {
+            "status": "vigente",
+            "ultima_atualizacao": "2026-11-28",
+            "pendencias": []
+        },
+        "sequencia": {
+            "status": "vigente",
+            "ultima_atualizacao": "2026-11-28",
+            "pendencias": [
+                "Confirmar primeiro disparo automatico do backup ampliado em 2026-11-29 as 06:15",
+                "Definir prazo da Fase 2 com o Leonardo (se necessario)"
+            ]
+        }
+    },
+    "marco": {
+        "descricao": "Fase 2 (Etapas 5 e 6 - Conferir e Ajustar o Gestao Certa): concluida e publicada em producao (v2.37).",
+        "criterio_binario": "Relatorio datado de batimento (iFood, CardapioWeb, 99Food e Rede) com 0 divergencias criticas sem explicacao ou correcao + 100% dos ajustes de tela (G06) aplicados.",
+        "atingido": true
+    },
+    "projetos": {
+        "ativo_agora": "",
+        "concluidos": [
+            {
+                "nome": "Projeto - Arquitetura e Escala Gestao Certa",
+                "pasta": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa",
+                "status": "concluido",
+                "concluido_em": "2026-12-12",
+                "pendencias_declaradas": [
+                    "Todas as pendencias iniciais de PAEGC foram validadas ate 2026-12-14 (pico noturno, cron 06:15 + sincronizar_backups.ps1 e merge/push para main em ff2cd5a)."
+                ]
+            }
+        ],
+        "em_andamento": [
+            {
+                "nome": "Projeto - Atendimento Monavi",
+                "pasta": "04 - Projetos/Projeto - Atendimento Monavi",
+                "status": "metodo_monavi_v1_f236e28_e_sanitizacao_pix_em_producao_vps",
+                "dono": "Operador Principal T3",
+                "devolver_para": "Leonardo",
+                "atualizado_em": "2026-12-14"
+            },
+            {
+                "nome": "Projeto - Biblia Monavi e Gestao Certa",
+                "pasta": "04 - Projetos/Projeto - Biblia Monavi e Gestao Certa",
+                "status": "em_execucao_paginas_1_a_3_atualizadas_86_concluidos_13_pendentes",
+                "dono": "Operador Principal T3",
+                "devolver_para": "Leonardo",
+                "atualizado_em": "2026-12-14"
+            },
+            {
+                "nome": "Projeto - Engenheiro de Cardapio Monavi",
+                "pasta": "04 - Projetos/Projeto - Engenheiro de Cardapio Monavi",
+                "status": "etapa_6_em_andamento_janela_7d_atrasada_15d_em_2026_12_17",
+                "modo_analise": "agente_dedicado_fruta_baixa_publica_via_importar_diagnostico",
+                "atualizado_em": "2026-12-14"
+            },
+            {
+                "nome": "Projeto - Gestao de Pedidos Monavi",
+                "pasta": "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
+                "status": "publicado_em_producao_vps_ff2cd5a_aguardando_epson_caixa",
+                "dono": "Operador Principal T3",
+                "devolver_para": "Leonardo",
+                "atualizado_em": "2026-12-14"
+            }
+        ]
+    },
+    "trabalhos": {
+        "em_andamento": [
+            {
+                "nome": "Inteligencia Proativa Monavi",
+                "pasta": "05 - Trabalho/Inteligencia Proativa Monavi",
+                "status": "ativo_rotina_semanal",
+                "atualizado_em": "2026-12-07"
+            },
+            {
+                "nome": "Fechamento Financeiro e DRE",
+                "pasta": "05 - Trabalho/Fechamento Financeiro e DRE",
+                "status": "auditoria_forense_2026_12_14_concluida_aguardando_faturas_e_comprovantes",
+                "resumo": "Auditoria forense em 05 - Trabalho/Auditoria_Financeiro_Cartoes_2026-12-14.md: 70 dos 108 historicos ja conciliados; restam 51 pendentes atuais (34 Out, 12 Nov, 5 Dez), mais #91 99Food (12/12), cartoes #12 (faltam R$307,88) e #16 (fecha 14/12), Mov#7407 (Dock), #11 (Pedro Bueno), Mov#7893 (Eder Felipe) e Pluxee #22/#53.",
+                "atualizado_em": "2026-12-14"
+            },
+            {
+                "nome": "Retencao Comercial Monavi",
+                "pasta": "05 - Trabalho/Retencao Comercial Monavi",
+                "status": "radar_2026_12_14_gerado_aguardando_envio_manual",
+                "resumo": "2o ciclo (Relatorio - Radar Retencao Comercial 2026-12-14.md, ?mode=ro sobre app_2026-12-14_020309.db.gz): 265 VIPs sumidos (25 exibidos), 1.712 migracao marketplace->CW (25 exibidos) e 18 pos-venda 1a compra (18 exibidos), sem envio automatico.",
+                "atualizado_em": "2026-12-14"
+            }
+        ]
+    },
+    "ultima_entrega": {
+        "nome": "Deploy GPM v1 (T01-T05) + Merge main + Lote A Clientes + Auditorias 2026-12-14",
+        "pasta": "01 - Sistema/Diario/Diario - 2026-12-14.md",
+        "status": "publicado_e_auditado",
+        "atualizado_em": "2026-12-14",
+        "resumo": "GPM v1 + f236e28 + protecao Pix/CPF e lock_timeout 30s PG publicados na VPS Citadel e sincronizados na main (ff2cd5a); 3 merges Lote A clientes (69->66, 426/426 avaliacoes); auditoria financeira 51 pendentes/cartoes; carga 2025 (11.583) e 79 backups sincronizados; Radar Retencao 14/12 e Biblia BMGC/ECM atualizados."
+    },
+    "compromissos_avulsos": []
 }

@@ -1,0 +1,329 @@
+{
+  "versao_schema": "1.0",
+  "projeto": {
+    "nome": "monavi_carne_sol_comercial_2026_12_14",
+    "marca": "Pizzaria Monavi",
+    "tipo": "comercial",
+    "formato": "9:16",
+    "fps": 30,
+    "duracao_alvo_s": 25,
+    "idioma": "português do Brasil, sotaque alagoano/nordestino leve e natural",
+    "gerador_imagem": "Google Flow (Nano Banana / Modo Imagem)",
+    "gerador_video": "Google Flow (Veo 3.1 Lite / Veo / Omni, 720p, Frames Início/Referências, 10 créditos/geração)",
+    "duracao_clipe_gerador_s": 8,
+    "pasta": ".",
+    "criado_em": "2026-12-14"
+  },
+  "estrategia": {
+    "objetivo": "Explodir comentários e gerar pedidos da Pizza Grande de Carne de Sol no Instagram Reels, TikTok e Status do WhatsApp da Pizzaria Monavi.",
+    "publico": "Moradores de Chã da Jaqueira e bairros vizinhos em Maceió (AL), amantes de comida nordestina artesanal que decidem o jantar entre 18h e 22h.",
+    "momento_de_consumo": "Noite de terça a domingo (publicar entre 18h e 19h, na abertura da pizzaria, para pegar o pico de pedidos das 20h às 22h).",
+    "desejo_central": "Matar a vontade com uma pizza artesanal nordestina farta de carne de sol desfiada e queijo coalho dourado, entrando na brincadeira clássica de mesa em casa.",
+    "estrutura": "gancho-prova-desejo-oferta-cta",
+    "gancho_0_3s": "Puxada de queijo em close na pizza real de Carne de Sol com anéis fartos de cebola branca, palitos de queijo coalho dourado e vapor fino, com som ASMR de borda macia e queijo esticando; letreiro na edição: 'Cebola na Carne de Sol: OBRIGATÓRIA ou TIRA?'.",
+    "loop_aberto": "A polêmica da cebola vai ser resolvida na primeira mordida — e quem vai ficar com a próxima fatia na mesa?",
+    "prova_sensorial": [
+      "vapor quente fino subindo da massa artesanal",
+      "carne de sol escura bem desfiada em fios por toda a cobertura",
+      "palitos retangulares de queijo coalho levemente dourados nas pontas",
+      "anéis finos e crocantes de cebola branca + azeitonas verdes + orégano",
+      "fios reais de muçarela esticando e som crocante na mordida"
+    ],
+    "oferta": "Pizza Grande de Carne de Sol (sem preço no letreiro para não engessar anúncios; foco em desejo, debate e pedido direto)",
+    "urgencia": "Aberta de terça a domingo, das 18h às 00h (e feriados), com entrega rápida em Chã da Jaqueira e região ou retirada na Rua São João, 4A.",
+    "cta": "Comenta COM ou SEM cebola, marca quem te deve uma hoje e pede no WhatsApp ou em pizzariamonavi.com.br",
+    "canais": [
+      "Instagram Reels",
+      "TikTok",
+      "Status do WhatsApp"
+    ],
+    "regras_da_marca": [
+      "Chamar sempre de 'pizzaria', nunca de 'loja'.",
+      "A comida mostrada é exatamente a vendida: usar as 17 fotos reais da Pizza de Carne de Sol tradicional (sem cream cheese, sem cebola roxa, sem coentro).",
+      "A 18ª foto (IMG_20231119_201222.jpg, com grade de cream cheese) ficou separada em fichas/extras_nao_usados/ para não misturar receitas.",
+      "Nunca inventar preço, sabor ou promoção; sem preço no vídeo, a menos que o Leonardo peça para colocar o valor real.",
+      "Texto na tela entra somente na edição dentro das zonas seguras 9:16 (livres 14% topo, 35% base, 6% laterais), nunca gerado pela IA."
+    ]
+  },
+  "fichas": {
+    "personagens": [
+      {
+        "id": "rafael",
+        "nome": "Rafael",
+        "aparencia_completa": "Rafael, homem brasileiro comum de 30 anos, pele morena clara com textura e poros reais (sem pele lisa de plástico), cabelo preto curto natural levemente bagunçado, barba curta aparada natural de 2 dias, olhos castanhos, rosto oval simpático; camiseta simples cinza-mescla de algodão de gola careca sem estampa nem logotipo",
+        "rosto_para_closes": "homem brasileiro de 30 anos (não mais jovem), pele real com leve brilho natural de noite quente em casa, barba rala irregular de 2 dias, pequenas linhas de expressão nos cantos dos olhos ao sorrir, expressão espontânea e verdadeira ao comer",
+        "voz": "voz masculina brasileira calorosa e bem-humorada, sotaque alagoano/nordestino leve e natural",
+        "jeito": "descontraído, olha para a câmera como se estivesse falando com amigos no churrasco ou jantar em casa",
+        "imagem_referencia": "fichas/referencia_personagem_rafael.png",
+        "proibido": [
+          "pele lisa artificial ou cara de modelo de propaganda",
+          "iluminação de estúdio comercial exagerada",
+          "envelhecer ou rejuvenescer",
+          "trocar a camiseta cinza-mescla",
+          "aparecer logotipo ou texto na roupa"
+        ]
+      }
+    ],
+    "produtos": [
+      {
+        "id": "pizza_carne_de_sol",
+        "nome": "Pizza Grande de Carne de Sol",
+        "descricao_visual": "pizza artesanal grande redonda de massa fina a média, borda rústica levemente dourada com bolhas e pontos tostados (sem borda recheada), base fina de molho de tomate e muçarela derretida, cobertura farta de carne de sol escura bem desfiada em fios por toda a pizza, palitos retangulares generosos de queijo coalho levemente grelhados e dourados nas pontas, anéis finos e fartos de cebola branca espalhados por cima, 5 azeitonas verdes inteiras e orégano seco salpicado; servida sobre tábua rústica redonda de madeira orgânica em mesa de madeira clara acinzentada",
+        "detalhes_obrigatorios": [
+          "massa artesanal de borda rústica com pontos tostados",
+          "carne de sol escura desfiada farta",
+          "palitos retangulares de queijo coalho dourado",
+          "anéis fartos de cebola branca",
+          "5 azeitonas verdes inteiras",
+          "orégano seco salpicado",
+          "tábua rústica de madeira"
+        ],
+        "imagem_referencia": "fichas/pizza_real_45_vertical.jpg",
+        "proibido": [
+          "cream cheese ou catupiry ou requeijão branco",
+          "cebola roxa",
+          "coentro ou salsinha ou manjericão",
+          "pimenta biquinho",
+          "tomate-cereja",
+          "pepperoni",
+          "azeitona preta",
+          "borda recheada ou borda vulcão",
+          "texto ou logotipo inventado"
+        ]
+      }
+    ],
+    "estilo": {
+      "visual": "comercial realista orgânico de comida filmado à mão em alta definição (estética híbrida UGC de celular topo de linha + food porn real), calor de mesa nordestina à noite, cores vivas naturais sem cara de IA",
+      "paleta": [
+        "#4A2E23 marrom escuro da carne de sol desfiada",
+        "#E8C984 dourado dos palitos de queijo coalho",
+        "#F4F2EE branco translúcido dos anéis de cebola",
+        "#7E8242 verde-oliva das azeitonas",
+        "#C89B63 madeira rústica da tábua"
+      ],
+      "luz": "luz ambiente quente de casa à noite (3200K) com contraluz lateral suave por trás da pizza para acender o vapor e o brilho da muçarela derretida; sombras macias naturais, sem filtro laranja estourado",
+      "lente_e_camera": "comida em macro próximo (equivalente 85mm–100mm) e plano 45° com leve tremor orgânico de mão; pessoa em 35mm na altura dos olhos; câmera lenta sutil apenas na puxada de queijo",
+      "textura": "nitidez real nos fios da carne de sol, textura granulada do queijo coalho tostado e poros reais de pele humana, sem aspecto plástico",
+      "sons_ambiente": {
+        "mesa_casa_noite": "som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial"
+      },
+      "texto_na_tela": "Nunca gerar texto no Google Flow. Letreiros entram somente na edição nas zonas seguras do 9:16 (livres 14% topo, 35% base, 6% laterais).",
+      "proibido": [
+        "texto gerado pela IA",
+        "letras ou números",
+        "logotipos",
+        "mãos com dedos a mais ou deformados",
+        "ingredientes inventados (cream cheese, coentro, cebola roxa, tomate, pepperoni)",
+        "pele plástica ou iluminação artificial de propaganda 3D"
+      ]
+    }
+  },
+  "cenas": [
+    {
+      "id": "c01",
+      "ordem": 1,
+      "beat": "gancho",
+      "duracao_s": 6,
+      "local": "mesa_casa_noite",
+      "objetivo_narrativo": "Parar o dedo nos primeiros 3 segundos com a pizza real da Monavi puxando queijo quente e preparando o gancho da polêmica da cebola.",
+      "valor_inicio": "− provocação / curiosidade",
+      "valor_fim": "+ água na boca imediata",
+      "tipo_ligacao": "inicio",
+      "camera": "plano fechado em ângulo de 45 graus na altura da tábua, lente equivalente 35mm–50mm, câmera na mão com leve movimento orgânico acompanhando a fatia erguida",
+      "acao": "Vapor sutil sobe da pizza real na tábua rústica; uma mão real entra pela direita, segura uma fatia já cortada e ergue devagar puxando fios reais de muçarela derretida com carne de sol, queijo coalho e anéis de cebola branca.",
+      "audio": {
+        "ambiente": "som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial",
+        "sfx": [
+          "som próximo sutil da borda crocante separando e queijo esticando (ASMR)"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Cebola na Carne de Sol: OBRIGATÓRIA ou TIRA?",
+      "referencias": [
+        "produto:pizza_carne_de_sol",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c01_partida.png",
+      "prompt_imagem_partida": "(frame real extraído da foto IMG_20231119_194941.jpg já salvo em frames/c01_partida.png em 720x1280)",
+      "prompt_video": "PONTO DE PARTIDA: O vídeo começa EXATAMENTE na imagem inicial anexada (pizza real da Pizzaria Monavi sobre tábua rústica em mesa de madeira clara).\nENQUADRAMENTO E CÂMERA: Plano fechado em ângulo de 45 graus na altura da tábua, lente equivalente 35mm–50mm, câmera segurada na mão com leve micro-movimento orgânico que acompanha suavemente a fatia sendo erguida em direção à lente.\nILUMINAÇÃO: Luz ambiente quente de casa à noite (3200K) com contraluz lateral suave por trás da pizza para acender o vapor fino e o brilho da muçarela derretida; sombras macias naturais, sem filtro laranja estourado nem brilho artificial.\nCENÁRIO E FUNDO: Mesa de madeira clara acinzentada com tábuas horizontais em ambiente doméstico brasileiro à noite, fundo levemente desfocado e editável no Flow.\nPRODUTO / FIGURINO: Pizza artesanal grande redonda de massa fina a média, borda rústica levemente dourada com bolhas e pontos tostados (sem borda recheada), base fina de molho de tomate e muçarela derretida, cobertura farta de carne de sol escura bem desfiada em fios por toda a pizza, palitos retangulares generosos de queijo coalho levemente grelhados e dourados nas pontas, anéis finos e fartos de cebola branca espalhados por cima, 5 azeitonas verdes inteiras e orégano seco salpicado sobre tábua rústica redonda de madeira. Mão real de adulto brasileiro com cinco dedos proporcionais e pele natural (sem acessórios chamativos).\nAÇÃO PRINCIPAL: Um vapor fino e natural sobe da pizza recém-saída do forno; após meio segundo, uma mão real entra pela direita, segura uma fatia já cortada e ergue devagar puxando fios reais e elásticos de muçarela derretida em leve câmera lenta natural enquanto carne de sol, palito de queijo coalho e anéis de cebola ficam bem visíveis.\nESTILO DE ÁUDIO: Som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial. Efeito ASMR próximo e realista da massa macia separando, borda crocante estalando leve e queijo derretido esticando. Sem falas, sem narração e sem música.\nCONTROLE ANTI-TRANSFORMAÇÃO: Ninguém se transforma e a pizza não muda: mantém exatamente a carne de sol desfiada escura, palitos retangulares de queijo coalho dourado, anéis fartos de cebola branca, azeitonas verdes, orégano, borda rústica fina e tábua de madeira. Proibido surgir cream cheese, catupiry, requeijão branco, cebola roxa, coentro, manjericão, tomate-cereja ou pepperoni. Mesma luz e exposição da imagem inicial, sem texto, letras, números ou logotipos gerados.\nÚLTIMO SEGUNDO E ESPECIFICAÇÃO: No último segundo, a fatia erguida e nítida em primeiro plano com fios de queijo brilhando acima da pizza inteira visível abaixo. Um só vídeo contínuo de 6 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c01.mp4",
+      "ultimo_frame": "frames/c01_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c02",
+      "ordem": 2,
+      "beat": "prova_sensorial",
+      "duracao_s": 6,
+      "local": "mesa_casa_noite",
+      "objetivo_narrativo": "Dar água na boca mostrando de perto os ingredientes nobres reais (carne de sol desfiada, palitos de queijo coalho tostados e cebola brilhando).",
+      "valor_inicio": "+ água na boca",
+      "valor_fim": "++ desejo irresistível",
+      "tipo_ligacao": "corte",
+      "camera": "macro extremo (equivalente 85mm–100mm) com pouca profundidade de campo e deslize lateral lento (dolly lateral suave sobre a cobertura)",
+      "acao": "A câmera desliza lentamente bem perto da superfície quente da pizza real destacando os palitos de queijo coalho dourado, a carne de sol escura desfiada, os anéis de cebola branca, o orégano e a azeitona verde com vapor subindo na contraluz.",
+      "audio": {
+        "ambiente": "som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial",
+        "sfx": [
+          "leve chiado sutil do queijo quente e recheio recém-saído do forno"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Carne de sol desfiada + queijo coalho dourado 🔥",
+      "referencias": [
+        "produto:pizza_carne_de_sol",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c02_partida.png",
+      "prompt_imagem_partida": "(frame real extraído da foto macro IMG_20231119_195147.jpg já salvo em frames/c02_partida.png em 720x1280)",
+      "prompt_video": "PONTO DE PARTIDA: O vídeo começa EXATAMENTE na imagem macro inicial anexada (close real da Pizza de Carne de Sol da Pizzaria Monavi).\nENQUADRAMENTO E CÂMERA: Macro extremo com lente equivalente 85mm–100mm e profundidade de campo rasa, deslize lateral bem lento e contínuo (dolly lateral suave) passando rente ao recheio da pizza.\nILUMINAÇÃO: Luz ambiente quente de casa à noite (3200K) com contraluz lateral suave por trás da pizza para iluminar fiapos finos de vapor e dar brilho natural ao queijo derretido e à borda dourada do queijo coalho, sem filtro laranja.\nCENÁRIO E FUNDO: Superfície da pizza ocupando quase todo o quadro vertical, com o topo mostrando a madeira clara acinzentada suavemente desfocada no fundo (editável no Flow).\nPRODUTO / FIGURINO: Pizza artesanal de carne de sol escura bem desfiada em fios suculentos, palitos retangulares grossos de queijo coalho levemente dourados e chamuscados nas pontas, anéis finos de cebola branca translúcida, orégano seco salpicado e azeitonas verdes inteiras sobre base de muçarela derretida.\nAÇÃO PRINCIPAL: Movimento lento e hipnótico de câmera percorrendo a superfície da pizza enquanto vapor quente fino sobe delicadamente entre o queijo coalho dourado, a carne de sol e os anéis de cebola.\nESTILO DE ÁUDIO: Som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial. Som bem próximo e sutil de queijo borbulhando baixinho no calor recém-saído do forno. Sem falas, sem narração e sem música.\nCONTROLE ANTI-TRANSFORMAÇÃO: A pizza mantém exatamente as mesmas texturas, cores e ingredientes da imagem inicial: carne de sol desfiada, queijo coalho em palitos, cebola branca em anéis, azeitona verde e orégano. Proibido surgir cream cheese, requeijão branco, cebola roxa, coentro, manjericão, tomate ou ingredientes novos. Sem texto, letras, números ou logotipos gerados.\nÚLTIMO SEGUNDO E ESPECIFICAÇÃO: No último segundo, um palito de queijo coalho dourado rodeado de carne de sol e anéis de cebola bem focado no centro da imagem. Um só vídeo contínuo de 6 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c02.mp4",
+      "ultimo_frame": "frames/c02_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c03",
+      "ordem": 3,
+      "beat": "desejo",
+      "duracao_s": 7,
+      "local": "mesa_casa_noite",
+      "objetivo_narrativo": "Dar a mordida satisfatória (payoff sensorial) e soltar a frase provocadora que ativa o debate dos comentários.",
+      "valor_inicio": "++ desejo contido",
+      "valor_fim": "+++ prazer real + provocação divertida",
+      "tipo_ligacao": "corte",
+      "camera": "plano médio-próximo na altura dos olhos (equivalente 35mm), estética de celular na mão em casa à noite, leve avanço sutil durante a fala",
+      "acao": "Rafael segura uma fatia da Pizza de Carne de Sol com queijo coalho e anéis de cebola branca, olha para a câmera com meio sorriso, dá uma mordida real crocante, saboreia fechando os olhos e fala olhando para a lente: 'Quem tira a cebola tá errado demais!'.",
+      "audio": {
+        "ambiente": "som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial",
+        "sfx": [
+          "som próximo real e crocante de mordida na pizza artesanal"
+        ],
+        "falas": [
+          {
+            "quem": "Rafael (homem brasileiro de 30 anos, camiseta cinza-mescla)",
+            "texto": "Quem tira a cebola tá errado demais!"
+          }
+        ]
+      },
+      "texto_tela": "A primeira mordida encerra a discussão 😋",
+      "referencias": [
+        "personagem:rafael",
+        "produto:pizza_carne_de_sol",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c03_partida.png",
+      "prompt_imagem_partida": "PONTO DE PARTIDA / REFERÊNCIAS: Usar fichas/referencia_personagem_rafael.png (rosto e roupa de Rafael) e frames/c01_partida.png (mesma mesa de madeira clara e mesma pizza real).\nENQUADRAMENTO E CÂMERA: Plano médio-próximo na altura dos olhos, formato vertical 9:16, estética orgânica de celular segurado à mão.\nILUMINAÇÃO: Mesma luz ambiente quente de casa à noite (3200K) da cena 1, suave no rosto com textura real de pele (sem filtro laranja nem luz de estúdio).\nCENÁRIO E FUNDO: Sala/cozinha simples de casa brasileira à noite suavemente desfocada atrás, com a mesa de madeira clara acinzentada e a tábua rústica com o restante da pizza parcialmente visível na parte inferior.\nPERSONAGEM E FIGURINO: Rafael, homem brasileiro comum de 30 anos (não mais jovem), pele morena clara com textura e poros reais, cabelo preto curto natural levemente bagunçado, barba rala aparada de 2 dias, olhos castanhos, linhas naturais leves nos cantos dos olhos; vestindo camiseta simples cinza-mescla de algodão de gola careca sem estampa nem logotipo.\nPRODUTO NA MÃO: Fatia triangular da mesma pizza artesanal de carne de sol escura desfiada, pedaços retangulares de queijo coalho dourado, anéis de cebola branca, orégano e base fina de muçarela derretida (sem cream cheese, sem tomate, sem folhas verdes).\nAÇÃO ESTÁTICA DA FOTO: Rafael segurando a fatia perto do peito/queixo, olhando com expressão simpática e água na boca prestes a morder.\nRESTRIÇÕES: Sem texto, letras, números ou logotipos. Sem dedos extras.",
+      "prompt_video": "PONTO DE PARTIDA: O vídeo começa EXATAMENTE na imagem inicial anexada (Rafael na mesa em casa segurando a fatia real da Pizza de Carne de Sol).\nENQUADRAMENTO E CÂMERA: Plano médio-próximo na altura dos olhos, lente equivalente 35mm, câmera na mão em casa com leve movimento natural e sutil aproximação enquanto ele fala.\nILUMINAÇÃO: Luz ambiente quente doméstica à noite (3200K) com sombras naturais e brilho real de pele sem aspecto plástico nem filtro laranja pesado.\nCENÁRIO E FUNDO: Sala/cozinha simples de casa brasileira à noite desfocada ao fundo, editável no Flow, mantendo a mesa de madeira clara acinzentada abaixo.\nPRODUTO / FIGURINO: Rafael, homem brasileiro comum de 30 anos (não mais jovem), pele morena clara com textura e poros reais, cabelo preto curto natural levemente bagunçado, barba curta aparada natural de 2 dias, olhos castanhos, pequenas linhas de expressão nos cantos dos olhos; camiseta simples cinza-mescla de algodão de gola careca sem estampa nem logotipo. Na mão, fatia da pizza artesanal com massa fina de borda rústica, carne de sol escura desfiada, queijo coalho dourado e anéis de cebola branca.\nAÇÃO PRINCIPAL: Rafael dá uma mordida real e generosa na fatia da pizza de carne de sol, mastiga brevemente fechando os olhos em sinal de aprovação, olha direto para a câmera com sorriso espontâneo e diz em português do Brasil com sotaque alagoano leve: \"Quem tira a cebola tá errado demais!\".\nESTILO DE ÁUDIO: Som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial. Som bem próximo e crocante da mordida na massa e recheio, seguido da fala natural de Rafael: \"Quem tira a cebola tá errado demais!\" em tom leve, divertido e caloroso. Sem música.\nCONTROLE ANTI-TRANSFORMAÇÃO: Ninguém se transforma: Rafael mantém exatamente o mesmo rosto de 30 anos, barba rala, cabelo e camiseta cinza-mescla sem logotipo; não aparecem outras pessoas. A fatia mantém carne de sol desfiada, queijo coalho e anéis de cebola branca (proibido surgir cream cheese, coentro, pepperoni ou tomate). Mesma luz e exposição da imagem inicial. Sem texto, letras, números ou logotipos gerados.\nÚLTIMO SEGUNDO E ESPECIFICAÇÃO: No último segundo, Rafael em plano médio-próximo sorrindo naturalmente com o rosto bem visível segurando a fatia mordida. Um só vídeo contínuo de 7 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c03.mp4",
+      "ultimo_frame": "frames/c03_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c04",
+      "ordem": 4,
+      "beat": "cta",
+      "duracao_s": 6,
+      "local": "mesa_casa_noite",
+      "objetivo_narrativo": "Gerar ritmo social (disputa pela próxima fatia) com área superior limpa para o letreiro de debate (COM ou SEM cebola) + marcação de amigo + pedido.",
+      "valor_inicio": "+++ vontade de opinar",
+      "valor_fim": "+++ comentar + pedir agora",
+      "tipo_ligacao": "corte",
+      "camera": "vista de cima (plongée / top-down 90 graus) sobre a pizza inteira na tábua rústica, movimento bem suave de câmera subindo de leve (micro pull-out) preservando o terço superior limpo de madeira para o letreiro",
+      "acao": "Duas mãos de pessoas diferentes entram quase ao mesmo tempo por lados opostos para pegar fatias da Pizza de Carne de Sol ainda fumegando sobre a tábua rústica, puxando queijo quente.",
+      "audio": {
+        "ambiente": "som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial",
+        "sfx": [
+          "som leve de prato e papelão/madeira na mesa e queijo esticando ao pegar as fatias"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Comenta: COM ou SEM cebola? 👇 | Marca quem te deve uma hoje! 🍕 | Pizzaria Monavi • 18h às 00h • WhatsApp ou pizzariamonavi.com.br",
+      "referencias": [
+        "produto:pizza_carne_de_sol",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c04_partida.png",
+      "prompt_imagem_partida": "(frame real extraído da foto de topo IMG_20231119_194717.jpg já salvo em frames/c04_partida.png em 720x1280)",
+      "prompt_video": "PONTO DE PARTIDA: O vídeo começa EXATAMENTE na imagem inicial anexada (vista de cima da pizza real da Pizzaria Monavi na tábua rústica sobre a mesa de madeira clara).\nENQUADRAMENTO E CÂMERA: Vista de cima (top-down 90 graus) centralizada na pizza inteira, com leve afastamento lento para cima (micro pull-out suave) mantendo sempre os 25% superiores de madeira limpa livres para o letreiro da edição e os 35% inferiores fora da zona crítica.\nILUMINAÇÃO: Luz ambiente quente de casa à noite (3200K) realçando o brilho natural da muçarela derretida, dos anéis de cebola branca e das pontas douradas do queijo coalho, sem filtro laranja.\nCENÁRIO E FUNDO: Mesa de madeira clara acinzentada limpa com tábuas horizontais servindo de fundo estável e editável no Flow.\nPRODUTO / FIGURINO: Pizza artesanal grande redonda inteira sobre tábua rústica de madeira orgânica, borda rústica com pontos tostados (sem borda recheada), cobertura farta de carne de sol escura desfiada, palitos retangulares de queijo coalho dourado, anéis fartos de cebola branca, 5 azeitonas verdes inteiras e orégano seco salpicado. Duas mãos adultas naturais (cinco dedos bem definidos cada, roupas discretas nos punhos) entrando pelos lados esquerdo e direito.\nAÇÃO PRINCIPAL: Um vapor fino sobe da pizza quente; duas mãos entram quase ao mesmo tempo por lados opostos da mesa, cada uma segura uma fatia já cortada em disputa amistosa e puxa para fora com fios naturais de queijo derretido esticando de leve.\nESTILO DE ÁUDIO: Som ambiente real e discreto de sala/cozinha de casa brasileira à noite, clima tranquilo de jantar sem música alta nem ruído artificial. Som próximo de mesa de madeira, borda macia separando e fios de queijo derretido. Sem falas, sem narração e sem música.\nCONTROLE ANTI-TRANSFORMAÇÃO: A pizza mantém exatamente a mesma aparência da imagem inicial: carne de sol desfiada escura, palitos de queijo coalho dourado, anéis de cebola branca, 5 azeitonas verdes, orégano e tábua rústica de madeira. Proibido surgir cream cheese, requeijão branco, cebola roxa, coentro, manjericão, tomate ou pepperoni. Sem texto, letras, números ou logotipos gerados.\nÚLTIMO SEGUNDO E ESPECIFICAÇÃO: No último segundo, a pizza inteira na tábua bem visível no centro-baixo com duas fatias sendo erguidas lateralmente e madeira limpa no topo. Um só vídeo contínuo de 6 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c04.mp4",
+      "ultimo_frame": "frames/c04_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    }
+  ],
+  "montagem": {
+    "transicao_padrao": "corte",
+    "duracao_fusao_s": 0.2,
+    "auto_aparar": true,
+    "enquadramento": "preencher",
+    "audio": {
+      "loudnorm_alvo_lufs": -14,
+      "pico_maximo_dbtp": -1.5,
+      "lra": 11,
+      "trilha": {
+        "arquivo": null,
+        "volume_db": -20,
+        "ducking": true,
+        "licenca": "sem trilha nesta etapa (som ASMR + voz natural); opcional adicionar batida nordestina licenciada depois"
+      },
+      "locucao": {
+        "arquivo": null,
+        "inicio_s": 0,
+        "volume_db": 0
+      }
+    },
+    "saida": "final/monavi_carne_sol_comercial_9x16.mp4",
+    "versoes_extra": [
+      {
+        "formato": "4:5",
+        "saida": "final/monavi_carne_sol_comercial_4x5.mp4"
+      }
+    ]
+  },
+  "checkpoint": {
+    "fase_atual": "2-roteiro",
+    "cena_atual": "c01",
+    "proxima_acao": "Aguardar aprovação do Leonardo para o roteiro, as fichas de consistência e a estimativa de créditos no Google Flow. Após OK, gerar a cena de teste c01 no Google Flow (Veo 3.1 Lite, 10 créditos) e rodar qa_cena.py.",
+    "bloqueio": "Aguardando aprovação do dono antes de gastar créditos no Google Flow.",
+    "atualizado_em": "2026-12-14T02:40:00-03:00",
+    "custo_estimado": "4 cenas de vídeo no Google Flow (Veo 3.1 Lite = 10 créditos/geração): 40 créditos se passar de primeira, ou até 120 créditos considerando até 3 tentativas por cena + 2 imagens no Modo Imagem (Nano Banana) para ficha e frame inicial da cena 3. Faremos 1 cena de teste (c01 = 10 créditos) antes das demais.",
+    "notas": [
+      "As 17 fotos enviadas pelo Leonardo em 14/12/2026 (IMG_20231119_194717 a 195147) são da Pizza de Carne de Sol tradicional (carne de sol desfiada, palitos de queijo coalho dourado, anéis fartos de cebola branca, 5 azeitonas verdes e orégano, sem cream cheese).",
+      "A 18ª foto (IMG_20231119_201222.jpg, com grade de cream cheese e pano xadrez) foi separada em fichas/extras_nao_usados/IMG_20231119_201222_com_cream_cheese.jpg.",
+      "Frames iniciais c01_partida.png, c02_partida.png e c04_partida.png já preparados em 720x1280 a partir das fotos reais."
+    ]
+  },
+  "historico": [
+    {
+      "quando": "2026-12-14T02:40:00-03:00",
+      "evento": "Projeto monavi_carne_sol_comercial_2026_12_14 criado com 17 fotos reais organizadas, 3 frames de partida 720x1280, fichas de consistência e roteiro viral de 4 cenas estruturado para Google Flow (Veo/Omni). Aguardando OK do Leonardo."
+    }
+  ]
+}

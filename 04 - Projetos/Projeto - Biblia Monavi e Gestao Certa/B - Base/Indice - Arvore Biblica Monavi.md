@@ -1,7 +1,7 @@
 ---
 tags: projeto, bmgc, indice, arvore-biblica
 Data de Criacao: 2026-12-03
-Ultima Atualizacao: 2026-12-07
+Ultima Atualizacao: 2026-12-14
 connects_to:
   - {doc: 'README', why: 'Pertence a base do projeto BMGC'}
   - {doc: '5 - Sequencia da Biblia Monavi e Gestao Certa', why: 'Alinha prioridades dos versiculos pendentes'}
@@ -19,20 +19,29 @@ SENAO:
 
 # Indice — Arvore Biblica Monavi e Gestao Certa
 
-Marco coberto: **importacao inicial (`v0.1` / `32711c5`) ate producao atual (`f6a2d31`) e Etapa 7 (`G07`)** em `2026-12-07`.
-Total geral: **3 Paginas · 9 Livros · 22 Capitulos · 79 Versiculos (`70 [✓]` concluidos · `9 [ ]` pendentes)**.
+Marco coberto: **importacao inicial (`v0.1` / `32711c5`) ate producao Citadel/PG 18.7 + Metodo Monavi v1.0 (`943d805` / `a151be0` / `f236e28`), GPM v1 publicado na VPS (`ff2cd5a` em `main`), carga CW 2025 concluida e auditoria ate `2026-12-14`**.
+Total geral: **3 Paginas · 9 Livros · 23 Capitulos · 99 Versiculos (`86 [✓]` concluidos · `13 [ ]` pendentes)**.
 
 | Pagina | Livros & Assunto | Capitulos | Concluidos `[✓]` | Faltam `[ ]` | Arquivo |
 |---|---|---|---|---|---|
-| **Pagina 1** | **Livro I — Genesis:** Soberania Local, VPS & Seguranca | 3 | 11 | 0 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
-| **Pagina 1** | **Livro II — Exodo:** Importacao Inicial, Acesso, Multiempresa & Inicio | 2 | 8 | 0 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
-| **Pagina 1** | **Livro III — Levitico:** Pedidos Ao Vivo, Cardapio, CMV & Clientes | 3 | 9 | 2 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
-| **Pagina 2** | **Livro IV — Numeros:** KDS, Despacho, Rotas & App do Entregador | 3 | 11 | 2 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
+| **Pagina 1** | **Livro I — Genesis:** Soberania Local, VPS, PAEGC & Seguranca | 3 | 13 | 0 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
+| **Pagina 1** | **Livro II — Exodo:** Importacao Inicial, Consumer, Acesso, Multiempresa & Inicio | 2 | 10 | 0 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
+| **Pagina 1** | **Livro III — Levitico:** Pedidos Ao Vivo, GPM v1, Cardapio, Clientes & Atendimento | 4 | 14 | 5 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
+| **Pagina 2** | **Livro IV — Numeros:** KDS, Despacho, Rotas & App do Entregador | 3 | 14 | 2 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
 | **Pagina 2** | **Livro V — Deuteronomio:** Equipe, Colaboradores, Folha & Fiados | 2 | 6 | 1 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
-| **Pagina 2** | **Livro VI — Reis:** Fechamento de Caixa, Maquininhas & Conciliador | 2 | 5 | 2 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
-| **Pagina 3** | **Livro VII — Proverbios:** Open Finance Pluggy, Extratos & DRE | 3 | 9 | 1 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
+| **Pagina 2** | **Livro VI — Reis:** Fechamento de Caixa, Maquininhas, Mobile & Conciliador | 2 | 6 | 2 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
+| **Pagina 3** | **Livro VII — Proverbios:** Open Finance Pluggy, Cartoes, Extratos, DRE & Historico | 3 | 12 | 2 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
 | **Pagina 3** | **Livro VIII — Eclesiastes:** Fruta Baixa & Engenheiro de Cardapio | 2 | 6 | 1 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
 | **Pagina 3** | **Livro IX — Apocalipse:** Mentoria, Retencao & Governanca Continua | 2 | 5 | 0 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
+
+## Resumo por Pagina
+
+| Pagina | Livros | Capitulos | Concluidos `[✓]` | Faltam `[ ]` | Total Versiculos | Arquivo |
+|---|---|---|---|---|---|---|
+| **Pagina 1** | I a III | 9 | 37 | 5 | 42 | [Pagina 1](Pagina%201%20-%20Livros%20I%20a%20III.md) |
+| **Pagina 2** | IV a VI | 7 | 26 | 5 | 31 | [Pagina 2](Pagina%202%20-%20Livros%20IV%20a%20VI.md) |
+| **Pagina 3** | VII a IX | 7 | 23 | 3 | 26 | [Pagina 3](Pagina%203%20-%20Livros%20VII%20a%20IX.md) |
+| **Total Geral** | **9 Livros** | **23** | **86** | **13** | **99** | **—** |
 
 ## Legenda
 - `[✓]` Feito, testado ou validado em producao/workspace.

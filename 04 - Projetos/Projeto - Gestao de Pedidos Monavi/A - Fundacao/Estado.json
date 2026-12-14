@@ -38,8 +38,25 @@
       "concluido_em": "2026-12-13",
       "branch_local": "gpm/etapa-4-pdv-poligonos",
       "evidencia": "Commit local 2b75693 sem publicar na VPS. 97 testes pós-edição passando (14/14 Etapa 4 em SQLite+PostgreSQL + 62/62 Etapas 1-3 e SSE + 21/21 KDS/GPS, Trava do Entregador e Mesmo Cliente), além de py_compile, node --check, CSS (4128/4128) e PRAGMA quick_check = ok."
+    },
+    {
+      "id": "T05",
+      "nome": "Caixa Operacional do Dia",
+      "concluido_em": "2026-12-13",
+      "branch_local": "gpm/etapa-5-caixa-operacional",
+      "evidencia": "Commit local c02bc7f sem publicar na VPS. 109 testes pós-edição passando (12/12 Etapa 5 em SQLite+PostgreSQL + 97/97 Etapas 1-4, SSE, KDS/GPS, Trava do Entregador e Mesmo Cliente), além de py_compile, node --check, CSS (4178/4178) e PRAGMA quick_check = ok (4655 pedidos)."
     }
   ],
+  "release_producao": {
+    "branch": "main / gpm/release-v1-unificado",
+    "commit": "ff2cd5a8268e77677cefc58d5a1cd7c28479163b",
+    "github_main_push": "45093f2..ff2cd5a (origin/main)",
+    "publicado_em": "2026-12-14T04:12:00-03:00",
+    "status": "publicado_em_producao_vps",
+    "snapshot_pre_deploy_vps": "/var/lib/gestaocerta/backups/app_code_pre_gpm_2026-12-14.tar.gz (2,3 MB)",
+    "pendencia_fisica": "Instalar e testar agente Windows Impressora_Monavi.zip (5 arquivos validados em /opt/gestaocerta/app/backend/impressao_windows/) no PC fisico do caixa com Epson TM-T20.",
+    "evidencia": "Sincronizado f236e28 (5 fixes atendimento chat) + protecao Pix/CPF pegajosa na ponte/chat/alertas do entregador + lock_timeout 30s na migracao PG. Validado: 318/318 testes (20 modulos) apos cherry-pick f236e28; 21/21 test_auditoria_domingo_fixes (SQLite), 13/13 test_paegc_t04_dual_postgres (PG 16.2), 37/37 compat/atendimento/proxy, 4/4 regressao Pix em PG 16.2 real e ensaio de contencao >3s em db.migrar() com retorno a 3s no reuso do pool. Publicado na VPS Citadel via deploy_gestaocerta_vps.ps1 -Servico citadel -SkipGitPush -> HTTP 200 OK, /api/v1/saude 8770/8771 db_ok=true, 6 servicos active, 8/8 smoke tests em emp_1 OK, backup_diario.sh pos-deploy OK (pg_2026-12-14_041648.dump + app_2026-12-14_041648.db.gz: 143 tabelas, 474.673 linhas, integridade=ok), zero HTTP 500/tracebacks desde startup (04:12:00) e fast-forward/push origin main concluido."
+  },
   "trabalhos": [
     {
       "id": "T01",
@@ -69,13 +86,15 @@
       "id": "T05",
       "nome": "Caixa Operacional do Dia",
       "gaps": ["G05"],
-      "status": "construindo"
+      "status": "fechado"
     },
     {
       "id": "T06",
       "nome": "Site Próprio + Cupons + Fidelidade",
       "gaps": ["G06"],
-      "status": "sem comecar"
+      "status": "dispensado",
+      "decidido_em": "2026-12-13",
+      "motivo": "Decisão do Leonardo em 13/12/2026: manter o CardápioWeb como vitrine pública (pizzariamonavi.com.br), campanhas/cupons e ponte com iFood e 99Food, centralizando todo o PDV e a operação dentro do ERP Gestão Certa."
     }
   ]
 }

@@ -1,0 +1,292 @@
+{
+  "versao_schema": "1.0",
+  "projeto": {
+    "nome": "monavi_carne_sol_whatsapp_15s",
+    "marca": "Pizzaria Monavi",
+    "tipo": "comercial",
+    "formato": "9:16",
+    "fps": 30,
+    "duracao_alvo_s": 15,
+    "idioma": "português do Brasil, sotaque alagoano/nordestino leve e natural",
+    "gerador_imagem": "Google Flow",
+    "gerador_video": "Google Flow (Veo 3.1 - Lite, 720p, 8s, Frames Início/Fim, 10 créditos/geração)",
+    "duracao_clipe_gerador_s": 8,
+    "pasta": ".",
+    "criado_em": "2026-12-13"
+  },
+  "estrategia": {
+    "objetivo": "Gerar pedidos de pizza pelo WhatsApp e site (pizzariamonavi.com.br) a partir da abertura às 18h no domingo à noite.",
+    "publico": "Clientes de Chã da Jaqueira e bairros vizinhos em Maceió (AL) vendo o Status do WhatsApp antes de decidir o jantar.",
+    "momento_de_consumo": "Domingo fim de tarde / noite (18h em diante, publicação imediata antes do pico das 20h–22h).",
+    "desejo_central": "Matar a vontade com uma pizza artesanal bem recheada de carne de sol com queijo coalho e cream cheese gratinado, quentinha em casa.",
+    "estrutura": "gancho-prova-desejo-oferta-cta",
+    "gancho_0_3s": "Close real de celular na pizza real de Carne de Sol c/ Cream Cheese soltando vapor leve; mão entra e levanta uma fatia puxando queijo derretido, com som próximo de borda macia e queijo esticando.",
+    "loop_aberto": "Como fica a primeira mordida dessa fatia saindo quente da mesa?",
+    "prova_sensorial": [
+      "vapor quente leve subindo da pizza real",
+      "grade xadrez de cream cheese branco levemente gratinado",
+      "fios reais de muçarela esticando ao levantar a fatia",
+      "palitos de queijo coalho dourados e carne de sol desfiada",
+      "mordida crocante e expressão genuína de prazer ao comer"
+    ],
+    "oferta": "Pizza de Carne de Sol c/ Cream Cheese (sem preço no letreiro, foco em desejo e clique no WhatsApp)",
+    "urgencia": "Aberta agora (terça a domingo, das 18h às 00h).",
+    "cta": "Peça aqui no WhatsApp ou pizzariamonavi.com.br",
+    "canais": [
+      "Status do WhatsApp"
+    ],
+    "regras_da_marca": [
+      "Não parecer IA: estética crua/realista de vídeo gravado no celular em casa à noite (UGC), sem luz de estúdio artificial nem filtro laranja.",
+      "Foto real da pizza é a referência absoluta: manter exatamente carne de sol desfiada, palitos de queijo coalho, grade xadrez de cream cheese branco gratinado, anéis de cebola branca, azeitonas verdes e tábua rústica com pano xadrez.",
+      "Urso Monavi fora deste vídeo (aprovado pelo Leonardo em 2026-12-13).",
+      "Sem preço no letreiro final (aprovado pelo Leonardo em 2026-12-13).",
+      "Texto na tela entra somente na edição (zonas seguras 9:16), nunca gerado pela IA."
+    ]
+  },
+  "fichas": {
+    "personagens": [
+      {
+        "id": "cliente_casa",
+        "nome": "Rafael",
+        "aparencia_completa": "Rafael, homem brasileiro comum de 30 anos, pele morena clara com textura e poros reais (sem pele lisa de plástico), cabelo preto curto natural levemente bagunçado, barba rala curta natural, olhos castanhos, camiseta simples cinza-mescla de algodão usada em casa",
+        "rosto_para_closes": "homem brasileiro de 30 anos (não mais jovem), pele natural com textura real e leve brilho natural de noite quente em casa, barba rala irregular de 2 dias, olheiras leves normais, expressão espontânea e genuína ao comer",
+        "voz": "voz masculina brasileira natural e descontraída, sotaque nordestino/alagoano leve",
+        "jeito": "pessoa comum filmando ou sendo filmada de perto pelo celular em casa, reação espontânea de quem estava com fome",
+        "imagem_referencia": "fichas/referencia_personagem_c02.png (a gerar somente após aprovação da Cena 1)",
+        "proibido": [
+          "pele lisa artificial ou cara de modelo de propaganda",
+          "iluminação cinematográfica exagerada de estúdio",
+          "envelhecer ou rejuvenescer",
+          "trocar a camiseta"
+        ]
+      }
+    ],
+    "produtos": [
+      {
+        "id": "carne_de_sol_cream_cheese",
+        "nome": "Pizza Grande de Carne de Sol c/ Cream Cheese",
+        "descricao_visual": "pizza artesanal grande redonda de massa fina/média com borda levemente dourada e pintas tostadas, molho de tomate, muçarela derretida, carne de sol desfiada escura bem distribuída, palitos generosos de queijo coalho levemente dourados, grade xadrez de cream cheese branco cremoso levemente gratinado por cima, anéis finos de cebola branca, 5 azeitonas verdes inteiras, orégano salpicado; apoiada sobre tábua rústica redonda de madeira com pano xadrez vermelho e branco atrás em mesa de madeira clara",
+        "detalhes_obrigatorios": [
+          "carne de sol desfiada escura",
+          "palitos de queijo coalho dourados",
+          "grade xadrez de cream cheese branco gratinado",
+          "anéis de cebola branca",
+          "5 azeitonas verdes inteiras",
+          "orégano salpicado",
+          "tábua rústica de madeira",
+          "pano xadrez vermelho e branco ao fundo"
+        ],
+        "imagem_referencia": "fichas/pizza_real_vertical_inteira.jpg",
+        "proibido": [
+          "pepperoni",
+          "manjericão",
+          "tomate-cereja",
+          "azeitona preta",
+          "borda vulcão ou borda recheada americana artificial",
+          "texto ou logotipo inventado"
+        ]
+      }
+    ],
+    "estilo": {
+      "visual": "filmagem real de smartphone na mão (UGC) à noite em casa em Maceió, aspecto natural e orgânico de vídeo real de Status do WhatsApp, sem cara de IA",
+      "paleta": [
+        "#F5EFE6 branco creme gratinado do cream cheese",
+        "#4A2E23 marrom escuro da carne de sol desfiada",
+        "#E5B96B dourado do queijo coalho e da borda",
+        "#A62C2B xadrez vermelho do pano",
+        "#7D5A3C madeira rústica da tábua"
+      ],
+      "luz": "luz quente simples de lâmpada de casa à noite (3000K–3500K), sombras suaves naturais, sem filtro laranja pesado e sem reflexo plástico de estúdio",
+      "lente_e_camera": "câmera de celular comum (equivalente 26mm–35mm) segurada na mão com leve micro-movimento orgânico real, foco próximo natural",
+      "textura": "nitidez real de foto/vídeo de celular moderno com leve ruído natural de ambiente interno noturno",
+      "sons_ambiente": {
+        "casa_noite": "som ambiente real e discreto captado pelo microfone do celular em casa à noite, leve som de cozinha/sala tranquila"
+      },
+      "texto_na_tela": "A IA nunca gera texto. Letreiros entram somente na edição em zonas seguras do 9:16 (livre 14% topo, 35% base, 6% laterais).",
+      "proibido": [
+        "texto gerado pela IA",
+        "letras ou números",
+        "logotipos",
+        "mãos com dedos a mais ou deformados",
+        "ingredientes inventados",
+        "pele plástica ou iluminação de comercial 3D"
+      ]
+    }
+  },
+  "cenas": [
+    {
+      "id": "c01",
+      "ordem": 1,
+      "beat": "gancho",
+      "duracao_s": 5,
+      "local": "casa_noite",
+      "objetivo_narrativo": "Parar o dedo nos primeiros 3 segundos mostrando a pizza real da Monavi saindo quentinha com puxada natural de queijo.",
+      "valor_inicio": "− expectativa parada (pizza inteira na tábua)",
+      "valor_fim": "+ desejo imediato (fatia erguida puxando queijo quente e recheio farto)",
+      "tipo_ligacao": "inicio",
+      "camera": "vídeo vertical 9:16 na mão com celular em ângulo de 45 graus bem próximo, leve movimento orgânico de câmera na mão acompanhando a fatia erguida",
+      "acao": "Vapor quente sutil sobe da pizza real; após 1s uma mão entra pela direita, pega uma fatia já cortada e ergue devagar puxando fios naturais de queijo derretido",
+      "audio": {
+        "ambiente": "som ambiente real e discreto captado pelo microfone do celular em casa à noite, leve som de cozinha/sala tranquila",
+        "sfx": [
+          "som próximo sutil da borda crocante separando e queijo esticando"
+        ],
+        "falas": []
+      },
+      "texto_tela": "",
+      "referencias": [
+        "produto:carne_de_sol_cream_cheese",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c01_partida.png",
+      "prompt_video": "Filmagem real gravada na mão com celular em mesa de casa à noite, enquadramento vertical 9:16 próximo em ângulo de 45 graus, começando EXATAMENTE na imagem inicial da pizza real sobre a tábua de madeira rústica com o pano xadrez vermelho e branco ao fundo. Luz natural quente e simples de ambiente doméstico, textura real e leve imperfeição de câmera de celular (sem aparência de estúdio comercial artificial, sem filtro laranja, sem brilho plástico). Um vapor quente bem sutil e natural sobe da pizza recém-saída do forno. Após 1 segundo, uma mão real de adulto brasileiro (cinco dedos claramente visíveis, pele natural com textura real) entra pela direita, segura uma fatia já cortada dessa pizza de carne de sol desfiada, palitos de queijo coalho dourados, grade de cream cheese branco gratinado, anéis de cebola branca, orégano e azeitona verde, e ergue lentamente a fatia em direção à câmera, puxando fios reais e naturais de muçarela derretida enquanto o recheio brilha no calor. A câmera acompanha de perto com leve movimento orgânico de mão segurando o celular. Som real captado pelo microfone do celular: ambiente silencioso de casa à noite, som natural e próximo da massa macia com borda crocante separando e do queijo derretido esticando; sem música, sem falas e sem narração. Ninguém se transforma e a pizza não muda: mantém exatamente a mesma massa artesanal, carne de sol desfiada escura, palitos de queijo coalho, grade de cream cheese branco gratinado, rodelas de cebola branca, azeitonas verdes e tábua de madeira; não surgem ingredientes novos como pepperoni, tomate ou manjericão. Sem texto, letras, números ou logotipos gerados. No último segundo, a fatia erguida em close apetitoso mostrando o recheio farto e o queijo puxando, nítida e natural.",
+      "status": "aprovada",
+      "tentativas": [
+        {
+          "n": 1,
+          "arquivo": "tentativas/c01_t1.mp4",
+          "ssim_primeiro_frame": 0.996426,
+          "notas_qa": {
+            "identidade": 10,
+            "produto": 9.5,
+            "luz": 10,
+            "texto_indevido": 10,
+            "fisica": 8.5,
+            "apetite": 9.5
+          },
+          "resultado": "aprovada",
+          "motivo": "720x1280, 24fps, 8.0s, SSIM 0.9964, zero partes paradas/pretas. Pizza fiel (carne de sol, coalho, grade cream cheese, cebola, azeitonas), mao e puxada de queijo naturais; aparado 1.3s do inicio parado e 1.5s do fim estatico para 5.2s uteis.",
+          "correcao_aplicada": "corte_inicio_s=1.3 e corte_fim_s=1.5",
+          "data": "2026-12-13"
+        }
+      ],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c01.mp4",
+      "ultimo_frame": "frames/c01_ultimo.png",
+      "montagem": {
+        "corte_inicio_s": 1.3,
+        "corte_fim_s": 1.5,
+        "transicao_entrada": "corte",
+        "auto_aparar": false,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c02",
+      "ordem": 2,
+      "beat": "desejo",
+      "duracao_s": 6,
+      "local": "casa_noite",
+      "objetivo_narrativo": "Despertar desejo e prova social com pessoa real mordendo a mesma fatia e reagindo com prazer genuíno.",
+      "valor_inicio": "− vontade contida olhando a fatia",
+      "valor_fim": "+ satisfação e prazer imediato ao morder",
+      "tipo_ligacao": "corte",
+      "camera": "plano médio-próximo de celular na mão na altura dos olhos em ambiente doméstico à noite",
+      "acao": "Rafael aproxima a fatia da pizza de carne de sol com cream cheese da boca, dá uma mordida real e fechando os olhos sorri espontaneamente dizendo curtinho 'Nossa… tá bom demais.'",
+      "audio": {
+        "ambiente": "som ambiente real e discreto captado pelo microfone do celular em casa à noite, leve som de cozinha/sala tranquila",
+        "sfx": [
+          "som próximo real de mordida crocante na borda e massa"
+        ],
+        "falas": [
+          {
+            "quem": "Rafael",
+            "texto": "Nossa… tá bom demais."
+          }
+        ]
+      },
+      "texto_tela": "Carne de Sol c/ Cream Cheese",
+      "referencias": [
+        "personagem:cliente_casa",
+        "produto:carne_de_sol_cream_cheese",
+        "estilo"
+      ],
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c03",
+      "ordem": 3,
+      "beat": "oferta_cta",
+      "duracao_s": 4,
+      "local": "casa_noite",
+      "objetivo_narrativo": "Fechar com a pizza real na mesa e outra mão pegando a próxima fatia enquanto entra o CTA direto para WhatsApp e site.",
+      "valor_inicio": "− fim da mordida",
+      "valor_fim": "+ ação imediata de pedir agora (18h às 00h)",
+      "tipo_ligacao": "corte",
+      "camera": "plano médio-próximo de celular inclinado 45 graus sobre a pizza na tábua",
+      "acao": "Outra mão pega uma nova fatia da pizza real na mesa à noite enquanto o queijo ainda brilha quente.",
+      "audio": {
+        "ambiente": "som ambiente real e discreto captado pelo microfone do celular em casa à noite, leve som de cozinha/sala tranquila",
+        "sfx": [
+          "som leve de prato/mesa em casa à noite"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Aberta agora (18h às 00h) | Peça aqui no WhatsApp ou pizzariamonavi.com.br",
+      "referencias": [
+        "produto:carne_de_sol_cream_cheese",
+        "estilo"
+      ],
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    }
+  ],
+  "montagem": {
+    "transicao_padrao": "corte",
+    "duracao_fusao_s": 0.2,
+    "auto_aparar": true,
+    "enquadramento": "preencher",
+    "audio": {
+      "loudnorm_alvo_lufs": -14,
+      "pico_maximo_dbtp": -1.5,
+      "trilha": {
+        "arquivo": null,
+        "volume_db": -18,
+        "ducking": true,
+        "licenca": "sem trilha (som real de celular UGC)"
+      },
+      "locucao": {
+        "arquivo": null,
+        "inicio_s": 0,
+        "volume_db": 0
+      }
+    },
+    "saida": "final/comercial_carne_sol_whatsapp_9x16.mp4"
+  },
+  "checkpoint": {
+    "fase_atual": "4-geracao",
+    "cena_atual": "c02",
+    "proxima_acao": "Gerar imagem de partida realista c02_partida.png no Modo Imagem (Nano Banana 3) usando c01_partida.png como referencia e depois gerar video c02 em Frames 9:16 (Veo 3.1 - Lite).",
+    "bloqueio": null,
+    "atualizado_em": "2026-12-13T19:53:00-03:00",
+    "custo_estimado": "10 creditos gastos em c01_t1 (Veo 3.1 - Lite). Restam c02 (imagem + video) e c03 (video).",
+    "notas": [
+      "Foto base c01_partida.png gerada em 720x1280 a partir de fichas/pizza_real_vertical_inteira.jpg (IMG_20231119_201134).",
+      "Projeto Google Flow: https://flow.google.com/project/a1509e94-10f1-4c81-869f-0a245e3d05bf (conta pizzariamonavi@gmail.com).",
+      "c01_t1 aprovada no QA (SSIM 0.9964) e salva em cenas/c01.mp4 com recorte 1.3s-6.5s (5.2s)."
+    ]
+  },
+  "historico": [
+    {
+      "quando": "2026-12-13T17:35:00-03:00",
+      "evento": "Projeto criado e storyboard_estado.json inicializado após aprovação do Leonardo ('Pode ir')."
+    },
+    {
+      "quando": "2026-12-13T19:53:00-03:00",
+      "evento": "c01_t1 gerada no Flow (Veo 3.1 - Lite, 10 creditos), aprovada no QA (SSIM 0.9964) e promovida para cenas/c01.mp4."
+    }
+  ]
+}

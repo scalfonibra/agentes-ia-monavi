@@ -5,7 +5,7 @@
   "devolver_para": "Leonardo",
   "contrato_tamanho": {
     "prazo_estrutura_inicial_dias": 1,
-    "pronto_quando": "9 Livros e 22 Capitulos organizados em 3 Paginas cobrindo v0.1 ate v2.53.5 + pendencias abertas, com validacao local e conferencia independente aprovada"
+    "pronto_quando": "9 Livros e 23 Capitulos organizados em 3 Paginas cobrindo v0.1 ate producao Citadel/PG 18.7, Metodo Monavi v1.0, GPM v1 publicado na VPS (ff2cd5a), carga CW 2025 concluida e pendencias reais ate 2026-12-14, com 100% de coerencia numerica entre Indice e Paginas"
   },
   "fundacao": {
     "destino_desejado": "rascunho",
@@ -17,8 +17,10 @@
   "paginacao": {
     "total_paginas": 3,
     "total_livros": 9,
-    "total_capitulos": 22,
-    "total_versiculos": 79,
+    "total_capitulos": 23,
+    "total_versiculos": 99,
+    "versiculos_concluidos": 86,
+    "versiculos_pendentes": 13,
     "arquivos": [
       "B - Base/Indice - Arvore Biblica Monavi.md",
       "B - Base/Pagina 1 - Livros I a III.md",
@@ -54,51 +56,107 @@
       "caminho": "B - Base/Pagina 2 - Livros IV a VI.md",
       "data": "2026-12-03",
       "status": "fechado"
+    },
+    {
+      "id": "05",
+      "nome": "Etapa 7 (G07), 1a DRE Nov/2026 auditada, Cartao Pluggy 8288 + Rateio DRE, Folha Colaboradores (DRE 6.1 + fiados_baixas) e Retencao Comercial (f6a2d31)",
+      "caminho": "B - Base/Pagina 3 - Livros VII a IX.md",
+      "data": "2026-12-07",
+      "status": "fechado"
+    },
+    {
+      "id": "06",
+      "nome": "PAEGC — Citadel 4 servicos + PostgreSQL 18.7 Schema-por-Empresa + backup pg_*.dump e espelho .db.gz (2e3e95b..6594c35; merge paegc/t01-t06 -> main concluido em ff2cd5a em 2026-12-14)",
+      "caminho": "B - Base/Pagina 1 - Livros I a III.md",
+      "data": "2026-12-12",
+      "status": "fechado"
+    },
+    {
+      "id": "07",
+      "nome": "Atendimento Monavi v1.0 — 20 regras, WhatsApp 3 camadas, Atencao/Troco, proativos escalonados e hotfix f236e28 (943d805 / f236e28)",
+      "caminho": "B - Base/Pagina 1 - Livros I a III.md",
+      "data": "2026-12-14",
+      "status": "fechado"
+    },
+    {
+      "id": "08",
+      "nome": "GPM v1 T01–T05 publicado na VPS Citadel (ff2cd5a em main via c01589c..ff2cd5a, HTTP 200 OK, 6 servicos active, 8/8 smoke tests OK em emp_1, backup pg_2026-12-14_041648.dump + app_2026-12-14_041648.db.gz OK; T06 dispensada; falta instalar/testar agente Windows Epson TM-T20 no PC fisico do caixa em III 1:6)",
+      "caminho": "B - Base/Pagina 1 - Livros I a III.md",
+      "data": "2026-12-14",
+      "status": "fechado"
+    },
+    {
+      "id": "09",
+      "nome": "App Entregador (Modelo A, ordenacao de paradas, trava pino <80m, privacidade familiar a151be0) + Saneamento Duplicados fb2b540 & 3 merges Lote A executados (426/426 avaliacoes preservadas; restam 66 grupos Lote B)",
+      "caminho": "B - Base/Pagina 2 - Livros IV a VI.md",
+      "data": "2026-12-14",
+      "status": "provado"
+    },
+    {
+      "id": "10",
+      "nome": "Importar Backup Consumer (10.956 pedidos, fechado) + Comparativo Historico 2021–Atual, Pulso Semanal 6m, Carga Dez/2024 (211 reg.) e Carga CW 2025 concluida e validada (11.583 reg. / 11.362 validos = R$ 575.978,52, total 11.794 em cw_pedidos_historico)",
+      "caminho": "B - Base/Pagina 3 - Livros VII a IX.md",
+      "data": "2026-12-14",
+      "status": "fechado"
+    },
+    {
+      "id": "11",
+      "nome": "Esteira de Caixa (auditor v2.0 + coletar_mobile_t3.py + Muse v1.2), Conta #16 Cartao iFood Pago e Auditoria Cartao Itau #12 (R$ 307,88 faltantes)",
+      "caminho": "B - Base/Pagina 3 - Livros VII a IX.md",
+      "data": "2026-12-13",
+      "status": "provado"
+    },
+    {
+      "id": "12",
+      "nome": "Auditoria geral e atualizacao pos-deploy da Biblia BMGC (9 Livros, 23 Capitulos, 99 Versiculos: 86 [✓] e 13 [ ]) ate 2026-12-14",
+      "caminho": "B - Base/Indice - Arvore Biblica Monavi.md",
+      "data": "2026-12-14",
+      "status": "fechado"
     }
   ],
   "trabalhos": [
     {
       "id": "01",
-      "nome": "Montar Arvore Biblica Paginas 1 a 3 (BMGC)",
+      "nome": "Manter Arvore Biblica Paginas 1 a 3 (BMGC)",
       "status": "fechado",
       "gaps": ["BG01"],
-      "proximo_passo": "Concluido, validado localmente e conferido por auditor independente em 2026-12-03; aguarda revisao visual do Leonardo"
+      "proximo_passo": "Atualizada e conferida em 2026-12-14 pos-deploy GPM v1 e pos-saneamento (9 Livros, 23 Capitulos, 99 Versiculos: 86 [✓] · 13 [ ]; 0 links quebrados)."
     },
     {
       "id": "02",
-      "nome": "Alinhar governanca macro & backup off-site (Livro I 2:5, 3:3)",
-      "status": "sem comecar",
+      "nome": "Governanca macro, PAEGC & backup off-site (Livro I 2:5, 2:6, 2:7, 3:3)",
+      "status": "fechado",
       "gaps": ["BG02", "BG07"],
-      "proximo_passo": "Aguardar escolha de prioridade do Leonardo"
+      "proximo_passo": "Concluido (Livro I 13 [✓] · 0 [ ]): PAEGC em producao (PG 18.7 + 6 servicos Citadel active), merge fast-forward c01589c..ff2cd5a (gpm/release-v1-unificado + paegc/t01-t06 + f236e28) -> main e git push origin main (45093f2..ff2cd5a) concluidos com refs/remotes/local_source/main atualizado em backup-vps/gestaocerta, e backup_diario.sh pos-deploy validado (pg_2026-12-14_041648.dump + app_2026-12-14_041648.db.gz, 143 tabelas, 474.673 linhas, integridade: ok)."
     },
     {
       "id": "03",
-      "nome": "Cartao Itau no Pluggy & Zerar Pendencias Caixa/Extrato (Livro VI 2:3, Livro VII 1:3, 2:4, 3:3)",
-      "status": "sem comecar",
+      "nome": "Cartoes Pluggy/Mobile (#12 e #16), Carga CW 2025 & Zerar Pendencias Caixa/Extrato (Livro VI 2:3, Livro VII 1:3, 1:4, 1:5, 2:4, 3:3, 3:5)",
+      "status": "construindo",
       "gaps": ["BG04"],
-      "proximo_passo": "Aguardar decisao Pluggy cartao vs rateio de fatura"
+      "proximo_passo": "Carga CW 2025 (VII 3:5 [✓]) concluida e validada em emp_1 (11.583 registros / 11.362 validos = R$ 575.978,52, 0 falhas em 12 meses / 304 dias operados; total 11.794 em cw_pedidos_historico c/ Dez/2024; lacuna Saipos 08/03/2024–09/12/2024 segue apenas opcional). Cartao 8288 + Rateio (f6a2d31), 1a DRE Nov/2026 (07/12), conta #16 Cartao iFood Pago (13/12) e auditoria Itau #12 (Mov#195 transferencia; #8314/#8315 = R$ 297,12 conciliados; R$ 307,88 faltantes) entregues. Em 14/12 restam exatos 51 extratos pendentes (70/108 historicos ja conciliados; 34 Out, 12 Nov, 5 Dez), importar R$ 307,88 da fatura Dez #12, fatura fechada #16 (fecha 14/12), confirmar Mov#7407 (Dock) e quitar caixas retroativos Out/Nov."
     },
     {
       "id": "04",
-      "nome": "Fase 2 — Pluggy x Folha de Colaboradores & Fiados (Livro V 2:3)",
-      "status": "sem comecar",
+      "nome": "Fase 2 — Pluggy x Folha de Colaboradores & Fiados (Livro V 2:3, 2:4)",
+      "status": "observando",
       "gaps": ["BG03"],
-      "proximo_passo": "Aguardar aprovacao para iniciar"
+      "proximo_passo": "Fase 2 Folha Colaboradores concluida em producao (07/12, f6a2d31) e saldos CW conciliados no GC em 08/12 (R$ 9.537,61 -> R$ 1.651,00 / 16 clientes). Mantida pendencia operacional continua (2:4) de baixa manual no portal CW para novos fiados status_cw='pendente'."
     },
     {
       "id": "05",
-      "nome": "Acompanhamento 7/15/30d, Portais & Retencao (Livro III 2:4, 2:5, 3:3, Livro VIII 2:3)",
+      "nome": "Acompanhamento 7/15/30d, Portais, GPM v1, Epson Fisica, Clientes & Retencao (Livro III 1:5, 1:6, 2:4, 2:5, 3:3, 3:5, 4:3, Livro VIII 2:3)",
       "status": "observando",
       "gaps": ["BG05", "BG06"],
-      "proximo_passo": "Execucao automatica da reavaliacao de 7 dias em 09/12/2026 as 10:00"
+      "proximo_passo": "GPM v1 (ff2cd5a) publicado na VPS Citadel (III 1:5 [✓]: https://app.gestaocerta.io/ HTTP 200 OK, 6 servicos active, 8/8 smoke tests OK em emp_1, backup_diario.sh pos-deploy OK, zero HTTP 500/tracebacks desde 04:12:00); falta operacional fisica III 1:6 [ ]: instalar e testar agente Windows da Epson TM-T20 (Impressora_Monavi.zip, 5 arquivos validados na VPS em /opt/gestaocerta/app/backend/impressao_windows/) no PC fisico do caixa na loja. Em III 3:5 [ ], apos 3 merges Lote A executados em emp_1 (5968<-1936, 8078<-1742, 5411<-7073; 426/426 avaliacoes preservadas, 0 orfas/inativos), restam 66 grupos Lote B (12 alta_confianca + 54 familia) para revisao humana do Leonardo. Retencao Comercial (14/12: 265 VIPs / 1.712 Mkt->CW / 18 pos-venda) e previa 5d (08/12) entregues; executar medicao acumulada em 17/12 (15d) e 01/01 (30d) e ajustes de portais/PAM T03."
     },
     {
       "id": "06",
       "nome": "Fase 3 — Mentoria Dellamarque & Rotinas Proativas (Livro IX 1:2, 1:3, 2:1)",
-      "status": "sem comecar",
+      "status": "fechado",
       "gaps": ["BG07"],
-      "proximo_passo": "Aguardar liberacao explicita do Leonardo"
+      "proximo_passo": "Concluido em 07/12 (G07): 27 aulas + 7/7 fontes no NotebookLM + motor alerta_proativo_monavi.py + skill atualizar-insumos-monavi + rotina semanal segundas 10:00 ativa."
     }
   ],
-  "atualizado_em": "2026-12-03T18:35:00-03:00"
+  "atualizado_em": "2026-12-14T04:23:00-03:00"
 }

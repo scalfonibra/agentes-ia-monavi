@@ -1,0 +1,392 @@
+{
+  "versao_schema": "1.0",
+  "projeto": {
+    "nome": "monavi_sexta_19h_30s",
+    "marca": "Pizzaria Monavi",
+    "tipo": "comercial",
+    "formato": "9:16",
+    "fps": 30,
+    "duracao_alvo_s": 30,
+    "idioma": "português do Brasil, sotaque alagoano/nordestino leve e natural",
+    "gerador_imagem": "qualquer (ex.: Nano Banana, Grok Imagine, Flux, Midjourney)",
+    "gerador_video": "qualquer com imagem-para-vídeo (ex.: Veo 3.1, Kling, Grok Imagine, Sora, Runway, Seedance, Wan, Hailuo)",
+    "duracao_clipe_gerador_s": 8,
+    "pasta": ".",
+    "criado_em": "2026-12-13"
+  },
+  "estrategia": {
+    "objetivo": "Gerar pedidos pelo canal próprio (site/WhatsApp) na sexta-feira à noite, puxando o combo Frango + Calabresa com Guaraná.",
+    "publico": "Famílias e trabalhadores de Chã da Jaqueira e arredores (Maceió), sensíveis a preço, que querem uma recompensa gostosa no fim da semana.",
+    "momento_de_consumo": "Sexta-feira entre 18h e 21h (o pico de pedidos de pizza no Brasil é 20h–22h; publicar antes, às 18h–19h, para pegar a decisão do jantar).",
+    "desejo_central": "A recompensa merecida depois de uma semana pesada: chegar em casa cansado e, em minutos, transformar a noite num momento feliz com a família.",
+    "estrutura": "gancho-prova-desejo-oferta-cta",
+    "gancho_0_3s": "Close extremo: a porta da geladeira abre e lá dentro só tem uma garrafa d'água e meio limão; som de geladeira zumbindo e um suspiro. Letreiro (na edição): 'Sexta, 19h… e a geladeira assim?'",
+    "loop_aberto": "O que o Marcos vai fazer para salvar a noite da filha? (só se resolve quando a caixa abre)",
+    "prova_sensorial": [
+      "borda dourada saindo do forno com vapor",
+      "puxada de queijo (cheese pull) em câmera lenta",
+      "som de crocância da borda",
+      "garrafa de guaraná suando"
+    ],
+    "oferta": "Combo Frango + Calabresa com Guaraná 1L — [PREÇO DO COMBO: preencher com o valor real do Cardápio Web; nunca inventar]",
+    "urgencia": "Só hoje à noite, das 18h à meia-noite (a pizzaria abre de terça a domingo).",
+    "cta": "Peça agora no site pizzariamonavi.com.br ou no WhatsApp",
+    "canais": [
+      "Reels",
+      "Status do WhatsApp",
+      "TikTok",
+      "Stories"
+    ],
+    "regras_da_marca": [
+      "Chamar sempre de 'pizzaria', nunca de 'loja'.",
+      "Nunca inventar preço, sabor ou promoção: usar só o que está no Cardápio Web.",
+      "Mostrar a pizza como ela é de verdade (mesmas coberturas e borda da foto real).",
+      "Tom caloroso, nordestino, de família; nada de humor que ofenda ou menospreze o cliente."
+    ]
+  },
+  "fichas": {
+    "personagens": [
+      {
+        "id": "marcos",
+        "nome": "Marcos",
+        "aparencia_completa": "Marcos, homem brasileiro de 35 anos, pele morena, cabelo preto curto, barba curta bem aparada, sobrancelhas grossas, olhos castanhos, rosto oval, corpo médio; camiseta polo azul-marinho de trabalho com um pequeno bolso no peito (sem logotipo), calça jeans escura, relógio preto de borracha no pulso esquerdo",
+        "rosto_para_closes": "homem de 35 anos (não mais jovem), rugas leves de expressão nos cantos dos olhos, barba curta preta com 3 dias, pele morena, nariz largo, sobrancelhas grossas",
+        "voz": "voz masculina grave e calorosa, sotaque alagoano leve",
+        "jeito": "cansado mas carinhoso; quando decide, decide rápido",
+        "imagem_referencia": "fichas/referencia_personagens.png",
+        "proibido": [
+          "envelhecer ou rejuvenescer",
+          "trocar a camiseta",
+          "aparecer logotipo na roupa"
+        ]
+      },
+      {
+        "id": "lara",
+        "nome": "Lara",
+        "aparencia_completa": "Lara, menina brasileira de 8 anos, pele morena clara, cabelo cacheado castanho preso em rabo de cavalo alto com elástico amarelo, olhos castanhos grandes, sardinhas leves no nariz; camiseta lilás lisa e short jeans",
+        "rosto_para_closes": "menina de 8 anos, cachos castanhos presos com elástico amarelo, sardinhas leves no nariz, dentes da frente um pouco grandes",
+        "voz": "voz infantil animada, sotaque alagoano",
+        "jeito": "esperta, comemora tudo com o corpo inteiro",
+        "imagem_referencia": "fichas/referencia_personagens.png",
+        "proibido": [
+          "mudar a cor do elástico",
+          "parecer mais velha"
+        ]
+      }
+    ],
+    "produtos": [
+      {
+        "id": "combo_frango_calabresa",
+        "nome": "Combo Frango + Calabresa com Guaraná 1L",
+        "descricao_visual": "pizza grande redonda, metade Frango com Requeijão (frango desfiado dourado coberto de requeijão cremoso branco formando ondas, orégano verde salpicado) e metade Calabresa (rodelas de calabresa avermelhadas levemente tostadas nas bordas, cebola em meia-lua translúcida, azeitona preta), borda alta dourada com pontos tostados, muçarela derretida brilhante, cortada em 8 fatias, numa caixa de papelão kraft aberta; ao lado, uma garrafa de Guaraná 1L gelada suando",
+        "detalhes_obrigatorios": [
+          "metade frango com requeijão branco cremoso",
+          "metade calabresa com cebola e azeitona preta",
+          "borda dourada com pontos tostados",
+          "8 fatias",
+          "caixa kraft",
+          "guaraná 1L gelado ao lado"
+        ],
+        "imagem_referencia": "fichas/pizza_real.jpg (FOTO REAL tirada na pizzaria, luz de janela; substitui qualquer imagem inventada)",
+        "proibido": [
+          "pepperoni",
+          "manjericão",
+          "tomate-cereja",
+          "pizza fina estilo italiano",
+          "texto ou logotipo inventado na caixa",
+          "marca Catupiry"
+        ]
+      }
+    ],
+    "estilo": {
+      "visual": "comercial cinematográfico fotorrealista de comida, calor de casa nordestina, cores quentes e saturadas sem exagero",
+      "paleta": [
+        "#C8102E vermelho calabresa",
+        "#F2B544 dourado borda",
+        "#FFF6E5 creme requeijão",
+        "#2E7D32 verde orégano",
+        "#1B2A41 azul-noite"
+      ],
+      "luz": "luz quente de cozinha (3200K) com contraluz suave por trás da comida para realçar vapor e brilho do queijo; fundo levemente escuro",
+      "lente_e_camera": "planos de comida em macro 100mm com pouca profundidade de campo; pessoas em 35mm na altura dos olhos; câmera lenta (efeito 120 fps) só na puxada de queijo",
+      "textura": "granulação de cinema leve, nitidez alta na comida",
+      "sons_ambiente": {
+        "cozinha_casa": "som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante",
+        "pizzaria_forno": "ronco do forno de esteira, crepitar e burburinho de cozinha de pizzaria"
+      },
+      "texto_na_tela": "O gerador nunca escreve texto. Letreiros, preço e logo entram só na edição, longe das zonas de botões (deixar livres 14% do topo, 35% da base e 6% das laterais no 9:16).",
+      "proibido": [
+        "texto gerado pela IA",
+        "mãos com dedos a mais",
+        "comida de plástico/brilho artificial",
+        "fumaça cinza exagerada",
+        "tons alaranjados estourados"
+      ]
+    }
+  },
+  "cenas": [
+    {
+      "id": "c01",
+      "ordem": 1,
+      "beat": "gancho",
+      "duracao_s": 3,
+      "local": "cozinha_casa",
+      "objetivo_narrativo": "Parar o dedo: problema reconhecível em 1 segundo (geladeira vazia na sexta).",
+      "valor_inicio": "neutro",
+      "valor_fim": "− frustração",
+      "tipo_ligacao": "inicio",
+      "camera": "close extremo frontal dentro da geladeira, a porta abre e a luz da geladeira acende no rosto de Marcos",
+      "acao": "Marcos abre a geladeira e vê só uma garrafa d'água e meio limão; ele solta um suspiro.",
+      "audio": {
+        "ambiente": "som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante",
+        "sfx": [
+          "clique da porta da geladeira",
+          "zumbido do motor",
+          "suspiro"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Sexta, 19h… e a geladeira assim?",
+      "referencias": [
+        "personagem:marcos",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c01_partida.png",
+      "prompt_imagem_partida": "Vista de dentro de uma geladeira quase vazia (só uma garrafa d'água e meio limão na prateleira), porta se abrindo, Marcos, homem brasileiro de 35 anos, pele morena, cabelo preto curto, barba curta bem aparada, sobrancelhas grossas, olhos castanhos, rosto oval, corpo médio; camiseta polo azul-marinho de trabalho com um pequeno bolso no peito (sem logotipo), calça jeans escura, relógio preto de borracha no pulso esquerdo, olhando para dentro com cara de cansado, luz fria da geladeira no rosto e cozinha quente e escura atrás, fotorrealista, 9:16, sem texto.",
+      "prompt_video": "O vídeo começa EXATAMENTE nesta imagem. Close extremo de dentro da geladeira: Marcos, homem brasileiro de 35 anos, pele morena, cabelo preto curto, barba curta bem aparada, sobrancelhas grossas, olhos castanhos, rosto oval, corpo médio; camiseta polo azul-marinho de trabalho com um pequeno bolso no peito (sem logotipo), calça jeans escura, relógio preto de borracha no pulso esquerdo abre a porta, olha a prateleira vazia e solta um suspiro longo, ombros caindo. Câmera parada, leve tremor de câmera na mão. Som: clique da porta, zumbido da geladeira, suspiro; ambiente: som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante. Ninguém fala. Ninguém se transforma: cada personagem mantém o mesmo rosto, idade, corpo e roupa; não aparecem personagens novas. A pizza mantém exatamente as mesmas metades, coberturas, cores e 8 fatias; não surgem ingredientes novos. Mesma luz quente e mesma exposição da imagem inicial, sem filtro laranja exagerado. Sem texto, letras, números ou logotipos gerados na imagem. No último segundo, Marcos em plano médio com o rosto bem visível, a meio do gesto de fechar a porta. Um só vídeo de 4 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c01.mp4",
+      "ultimo_frame": "frames/c01_ultimo.png",
+      "montagem": {
+        "corte_inicio_s": 0,
+        "corte_fim_s": 0,
+        "auto_aparar": false,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c02",
+      "ordem": 2,
+      "beat": "virada",
+      "duracao_s": 6,
+      "local": "cozinha_casa",
+      "objetivo_narrativo": "A filha entra com fome; Marcos tem a ideia e pede pelo celular (a decisão).",
+      "valor_inicio": "− frustração",
+      "valor_fim": "+ esperança",
+      "tipo_ligacao": "corte",
+      "camera": "plano médio a 35mm na altura dos olhos, depois close rápido do celular na mão (sem mostrar tela legível)",
+      "acao": "Lara puxa a camisa do pai e diz que está com fome; Marcos sorri, pega o celular e toca na tela com decisão.",
+      "audio": {
+        "ambiente": "som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante",
+        "sfx": [
+          "toque no celular"
+        ],
+        "falas": [
+          {
+            "quem": "Lara (menina de camiseta lilás e elástico amarelo)",
+            "texto": "Pai, tô com fome!"
+          },
+          {
+            "quem": "Marcos (homem de polo azul-marinho)",
+            "texto": "Deixa comigo. Hoje é Monavi!"
+          }
+        ]
+      },
+      "texto_tela": "",
+      "referencias": [
+        "personagem:marcos",
+        "personagem:lara",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c02_partida.png",
+      "prompt_imagem_partida": "Mesma cozinha, mesma luz quente noturna, outro enquadramento: plano médio na altura dos olhos. Marcos, homem brasileiro de 35 anos, pele morena, cabelo preto curto, barba curta bem aparada, sobrancelhas grossas, olhos castanhos, rosto oval, corpo médio; camiseta polo azul-marinho de trabalho com um pequeno bolso no peito (sem logotipo), calça jeans escura, relógio preto de borracha no pulso esquerdo, ao lado da geladeira fechada; Lara, menina brasileira de 8 anos, pele morena clara, cabelo cacheado castanho preso em rabo de cavalo alto com elástico amarelo, olhos castanhos grandes, sardinhas leves no nariz; camiseta lilás lisa e short jeans, puxando a barra da camiseta dele e olhando para cima. Fotorrealista, 9:16, sem texto.",
+      "prompt_video": "O vídeo começa EXATAMENTE nesta imagem. A menina de camiseta lilás e elástico amarelo puxa a camiseta do pai e diz: \"Pai, tô com fome!\". O homem de polo azul-marinho sorri de canto, tira o celular do bolso e diz com confiança: \"Deixa comigo. Hoje é Monavi!\", e toca na tela. Câmera faz um leve avanço (dolly-in). Ambiente: som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante. Falas curtas em português do Brasil com sotaque alagoano leve, cada personagem com sua voz. A tela do celular não mostra texto legível. Ninguém se transforma: cada personagem mantém o mesmo rosto, idade, corpo e roupa; não aparecem personagens novas. A pizza mantém exatamente as mesmas metades, coberturas, cores e 8 fatias; não surgem ingredientes novos. Mesma luz quente e mesma exposição da imagem inicial, sem filtro laranja exagerado. Sem texto, letras, números ou logotipos gerados na imagem. No último segundo, os dois em plano médio, rostos visíveis, a meio de um sorriso. Um só vídeo de 6 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c02.mp4",
+      "ultimo_frame": "frames/c02_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c03",
+      "ordem": 3,
+      "beat": "prova_sensorial",
+      "duracao_s": 8,
+      "local": "pizzaria_forno",
+      "objetivo_narrativo": "Mostrar o cuidado e o calor: a pizza saindo do forno, borda dourada, vapor (antecipação).",
+      "valor_inicio": "+ esperança",
+      "valor_fim": "++ desejo",
+      "tipo_ligacao": "corte",
+      "camera": "macro 100mm em câmera lenta, a pizza sai do forno de esteira em direção à câmera; contraluz realça o vapor",
+      "acao": "A pizza sai do forno borbulhando, uma pá corta as fatias com um estalo crocante da borda.",
+      "audio": {
+        "ambiente": "ronco do forno de esteira, crepitar e burburinho de cozinha de pizzaria",
+        "sfx": [
+          "borbulhar do queijo",
+          "crec crocante da borda sendo cortada"
+        ],
+        "falas": []
+      },
+      "texto_tela": "Saindo agora do forno",
+      "referencias": [
+        "produto:combo_frango_calabresa",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c03_partida.png",
+      "prompt_imagem_partida": "Macro de comercial de comida: pizza grande redonda, metade Frango com Requeijão (frango desfiado dourado coberto de requeijão cremoso branco formando ondas, orégano verde salpicado) e metade Calabresa (rodelas de calabresa avermelhadas levemente tostadas nas bordas, cebola em meia-lua translúcida, azeitona preta), borda alta dourada com pontos tostados, muçarela derretida brilhante, cortada em 8 fatias, numa caixa de papelão kraft aberta; ao lado, uma garrafa de Guaraná 1L gelada suando, saindo de um forno de esteira de pizzaria, queijo borbulhando, vapor subindo iluminado por contraluz quente, fundo escuro desfocado de cozinha profissional, fotorrealista, 9:16, sem texto nem logotipo.",
+      "prompt_video": "O vídeo começa EXATAMENTE nesta imagem; a pizza é exatamente a da imagem de referência. Câmera lenta macro: a pizza sai do forno de esteira, o queijo borbulha, o vapor sobe na contraluz; um cortador de pizza passa e a borda faz um \"crec\" crocante. Leve movimento de câmera acompanhando (dolly lateral lento). Som: ronco do forno, borbulhar do queijo, crec da borda. Ninguém fala. Ninguém se transforma: cada personagem mantém o mesmo rosto, idade, corpo e roupa; não aparecem personagens novas. A pizza mantém exatamente as mesmas metades, coberturas, cores e 8 fatias; não surgem ingredientes novos. Mesma luz quente e mesma exposição da imagem inicial, sem filtro laranja exagerado. Sem texto, letras, números ou logotipos gerados na imagem. No último segundo, a pizza inteira bem visível vista de cima em 3/4. Um só vídeo de 8 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c03.mp4",
+      "ultimo_frame": "frames/c03_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c04",
+      "ordem": 4,
+      "beat": "desejo",
+      "duracao_s": 8,
+      "local": "cozinha_casa",
+      "objetivo_narrativo": "Recompensa (payoff do gancho): a caixa abre na mesa da família e vem a puxada de queijo.",
+      "valor_inicio": "++ desejo",
+      "valor_fim": "+++ alegria",
+      "tipo_ligacao": "corte",
+      "camera": "começa em plano médio da família na mesa e corta para macro da fatia sendo puxada em câmera lenta",
+      "acao": "Marcos abre a caixa na mesa, Lara puxa uma fatia de frango com requeijão e o queijo estica longamente; ela comemora.",
+      "audio": {
+        "ambiente": "som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante",
+        "sfx": [
+          "papelão da caixa abrindo",
+          "queijo esticando (ASMR)",
+          "risada de criança"
+        ],
+        "falas": [
+          {
+            "quem": "Lara (menina de camiseta lilás e elástico amarelo)",
+            "texto": "Que coisa arretada!"
+          }
+        ]
+      },
+      "texto_tela": "",
+      "referencias": [
+        "personagem:marcos",
+        "personagem:lara",
+        "produto:combo_frango_calabresa",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c04_partida.png",
+      "prompt_imagem_partida": "Mesma cozinha da cena 1, mesma luz quente noturna. Mesa de madeira simples; Marcos, homem brasileiro de 35 anos, pele morena, cabelo preto curto, barba curta bem aparada, sobrancelhas grossas, olhos castanhos, rosto oval, corpo médio; camiseta polo azul-marinho de trabalho com um pequeno bolso no peito (sem logotipo), calça jeans escura, relógio preto de borracha no pulso esquerdo abrindo a caixa; Lara, menina brasileira de 8 anos, pele morena clara, cabelo cacheado castanho preso em rabo de cavalo alto com elástico amarelo, olhos castanhos grandes, sardinhas leves no nariz; camiseta lilás lisa e short jeans, ajoelhada na cadeira, olhos arregalados. Dentro da caixa: pizza grande redonda, metade Frango com Requeijão (frango desfiado dourado coberto de requeijão cremoso branco formando ondas, orégano verde salpicado) e metade Calabresa (rodelas de calabresa avermelhadas levemente tostadas nas bordas, cebola em meia-lua translúcida, azeitona preta), borda alta dourada com pontos tostados, muçarela derretida brilhante, cortada em 8 fatias, numa caixa de papelão kraft aberta; ao lado, uma garrafa de Guaraná 1L gelada suando. Plano médio em 3/4, fotorrealista, 9:16, sem texto.",
+      "prompt_video": "O vídeo começa EXATAMENTE nesta imagem. O pai abre a caixa; o vapor sobe. A menina puxa uma fatia da metade de frango com requeijão e o queijo estica longamente em câmera lenta (puxada de queijo), brilhante e quente. Ela ri e diz: \"Que coisa arretada!\". Som: papelão abrindo, queijo esticando bem perto do microfone, risada; ambiente: som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante. Fala curta em português do Brasil com sotaque alagoano. Ninguém se transforma: cada personagem mantém o mesmo rosto, idade, corpo e roupa; não aparecem personagens novas. A pizza mantém exatamente as mesmas metades, coberturas, cores e 8 fatias; não surgem ingredientes novos. Mesma luz quente e mesma exposição da imagem inicial, sem filtro laranja exagerado. Sem texto, letras, números ou logotipos gerados na imagem. No último segundo, pai e filha em plano médio sorrindo, a fatia na mão dela. Um só vídeo de 8 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c04.mp4",
+      "ultimo_frame": "frames/c04_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "corte",
+        "auto_aparar": true,
+        "usar_audio_da_cena": true
+      }
+    },
+    {
+      "id": "c05",
+      "ordem": 5,
+      "beat": "cta",
+      "duracao_s": 5,
+      "local": "cozinha_casa",
+      "objetivo_narrativo": "Oferta + chamada clara; final que pode emendar no início (loop).",
+      "valor_inicio": "+++ alegria",
+      "valor_fim": "+++ alegria + ação",
+      "tipo_ligacao": "cadeia",
+      "camera": "câmera sobe devagar (crane) até ver a mesa de cima, com espaço livre no topo para o letreiro",
+      "acao": "Vista de cima da mesa: a pizza, o guaraná suando e as mãos da família pegando fatias.",
+      "audio": {
+        "ambiente": "som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante",
+        "sfx": [
+          "gelo e gás do guaraná sendo servido"
+        ],
+        "falas": [],
+        "locucao": "Combo Frango e Calabresa com Guaraná. Peça agora no site da Pizzaria Monavi!",
+        "musica": "batida leve de forró eletrônico/pisadinha instrumental com licença de uso"
+      },
+      "texto_tela": "Combo Frango + Calabresa + Guaraná 1L • [PREÇO] • Peça: pizzariamonavi.com.br",
+      "referencias": [
+        "produto:combo_frango_calabresa",
+        "estilo"
+      ],
+      "imagem_partida": "frames/c04_ultimo.png",
+      "prompt_imagem_partida": "(cadeia: usar o último frame da c04 como partida)",
+      "prompt_video": "O vídeo começa EXATAMENTE nesta imagem. A câmera sobe devagar até a vista de cima da mesa: pizza grande redonda, metade Frango com Requeijão (frango desfiado dourado coberto de requeijão cremoso branco formando ondas, orégano verde salpicado) e metade Calabresa (rodelas de calabresa avermelhadas levemente tostadas nas bordas, cebola em meia-lua translúcida, azeitona preta), borda alta dourada com pontos tostados, muçarela derretida brilhante, cortada em 8 fatias, numa caixa de papelão kraft aberta; ao lado, uma garrafa de Guaraná 1L gelada suando; guaraná sendo servido no copo com gelo; mãos de pai e filha pegando fatias. Deixe o terço de cima do quadro com fundo de mesa limpo (espaço para letreiro na edição). Som: gelo e gás do refrigerante; ambiente: som ambiente de cozinha de casa à noite, ventilador de teto girando baixinho e TV distante. Ninguém fala. Ninguém se transforma: cada personagem mantém o mesmo rosto, idade, corpo e roupa; não aparecem personagens novas. A pizza mantém exatamente as mesmas metades, coberturas, cores e 8 fatias; não surgem ingredientes novos. Mesma luz quente e mesma exposição da imagem inicial, sem filtro laranja exagerado. Sem texto, letras, números ou logotipos gerados na imagem. Um só vídeo de 6 segundos, vertical 9:16.",
+      "status": "pendente",
+      "tentativas": [],
+      "max_tentativas": 3,
+      "arquivo_video": "cenas/c05.mp4",
+      "ultimo_frame": "frames/c05_ultimo.png",
+      "montagem": {
+        "transicao_entrada": "fusao",
+        "auto_aparar": false,
+        "corte_fim_s": 0.5,
+        "usar_audio_da_cena": true,
+        "volume_db": -3
+      }
+    }
+  ],
+  "montagem": {
+    "transicao_padrao": "corte",
+    "duracao_fusao_s": 0.2,
+    "auto_aparar": true,
+    "enquadramento": "preencher",
+    "audio": {
+      "loudnorm_alvo_lufs": -14,
+      "pico_maximo_dbtp": -1.5,
+      "lra": 11,
+      "trilha": {
+        "arquivo": null,
+        "volume_db": -20,
+        "ducking": true,
+        "licenca": "usar só música com licença (ex.: Biblioteca de Áudio do YouTube ou trilha comprada)"
+      },
+      "locucao": {
+        "arquivo": null,
+        "inicio_s": 25.2,
+        "volume_db": 0
+      }
+    },
+    "saida": "final/monavi_sexta_19h_30s_9x16.mp4",
+    "versoes_extra": [
+      {
+        "formato": "1:1",
+        "saida": "final/monavi_sexta_19h_30s_1x1.mp4"
+      }
+    ]
+  },
+  "checkpoint": {
+    "fase_atual": "3-fichas",
+    "cena_atual": null,
+    "proxima_acao": "Colocar a foto real da pizza em fichas/pizza_real.jpg, gerar fichas/referencia_personagens.png (Marcos e Lara em fundo cinza liso, corpo inteiro, de frente) e mostrar ao dono para aprovar antes da c01.",
+    "bloqueio": null,
+    "atualizado_em": "2026-12-13T14:00:00-03:00",
+    "custo_estimado": "5 clipes + até 2 refações cada = 5 a 15 gerações de vídeo e ~8 imagens",
+    "notas": [
+      "Preço e nome do combo precisam ser conferidos no Cardápio Web antes de entrar no letreiro."
+    ]
+  },
+  "historico": [
+    {
+      "quando": "2026-12-13T14:00:00-03:00",
+      "evento": "Roteiro e fichas escritos pelo agente; aguardando foto real da pizza."
+    }
+  ]
+}
