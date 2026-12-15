@@ -1,0 +1,15 @@
+{
+  "video": "E:\\Agentes IA Monavi\\Recursos\\Comerciais\\monavi_carne_sol_comercial_2026-12-14\\tentativas\\c04_t2.mp4",
+  "largura": 1080,
+  "altura": 1920,
+  "fps": 24.0,
+  "duracao": 8.0,
+  "problemas": [],
+  "ssim_primeiro_frame": 0.982053,
+  "partes_paradas_s": [],
+  "trechos_pretos_s": [],
+  "folha_para_olhar": "E:\\Agentes IA Monavi\\Recursos\\Comerciais\\monavi_carne_sol_comercial_2026-12-14\\qa\\c04_t2_folha.jpg",
+  "ultimo_frame": "E:\\Agentes IA Monavi\\Recursos\\Comerciais\\monavi_carne_sol_comercial_2026-12-14\\qa\\c04_t2_ultimo.png",
+  "aprovado_automatico": true,
+  "proximo_passo": "Olhe a folha e dê nota 0–10 em identidade, produto, luz/cor, texto indevido, gente nova, física e apetite. Qualquer nota < 7 = reprovar."
+}

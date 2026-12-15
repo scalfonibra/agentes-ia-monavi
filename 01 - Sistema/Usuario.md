@@ -1,7 +1,7 @@
 ---
 tags: usuario, sistema
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-12-12
+Ultima Atualizacao: 2026-12-14
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
   - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
@@ -36,6 +36,7 @@ SENAO:
 - Usar a VPS exclusivamente para manter a aplicacao web rodando, sem agentes operando na aplicacao web. `[usuario]`
 - Priorizar montagem, organizacao e seguranca antes de criar rotinas automatizadas. `[usuario]`
 - Nao criar rotinas automaticas nesta fase inicial. `[usuario]`
+- Regra obrigatoria para todos os agentes e provedores (Claude, Gemini, Antigravity, Codex, Grok, GPT): usar subagentes sempre para pesquisa/auditoria extensa, implementacao de codigo, edicoes em lote, scripts/comandos pesados, bateria de testes e revisao independente ("quem faz nao confere"), preservando contexto e cota do orquestrador principal (respeitando ate 2 subagentes Google/Antigravity simultaneos, multiplos Codex simultaneos via `delegate_task`, e que subagente nunca cria subagente; excecao apenas para acoes triviais de 1 leitura/resposta direta ou ferramentas restritas a thread principal como `preview_*` e `device_*`). `[usuario, 2026-12-14]`
 
 ## Nao negociaveis pessoais
 

@@ -163,6 +163,8 @@ SENAO:
 
 Skill e processo. Agente e veiculo.
 
+Regra permanente e obrigatoria (2026-12-14) para TODOS os agentes e provedores (Claude, Gemini, Antigravity, Codex, Grok, GPT): SEMPRE delegar a subagentes toda pesquisa ou auditoria extensa, implementacao de codigo, edicoes em lote, scripts operacionais e comandos pesados, bateria de testes e revisao independente ("quem faz nao confere"), mantendo a thread principal enxuta como orquestradora para proteger o contexto e a cota da conta principal (teto de ate 2 subagentes Google/Antigravity simultaneos; multiplos Codex simultaneos permitidos via `delegate_task`; subagente nunca cria subagente; excecao apenas para acoes triviais de 1 leitura/resposta direta ou ferramentas exclusivas da thread principal como `preview_*` e `device_*`).
+
 SE houver subagentes disponiveis e o trabalho for executavel, pesado ou paralelizavel:
   delegar com briefing completo (ate 2 subagentes Google/Antigravity por vez; varios Codex simultaneos permitidos quando a tarefa for bem especificada):
     - objetivo

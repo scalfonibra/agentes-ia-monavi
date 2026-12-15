@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-14T04:22:00-03:00",
+    "atualizado_em": "2026-12-15T10:42:00-03:00",
     "estrutura": {
         "versao": "4",
         "pastas": {
@@ -16,8 +16,8 @@
         "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
     },
     "sessao_corrente": {
-        "ultima_acao": "2026-12-14 (04:22): Concluidas etapas 1 a 6 em sessao orquestrada: (1) Sincronizado f236e28 (5 fixes atendimento chat) + blindagem Pix/CPF pegajosa na ponte/chat/alertas do entregador e lock_timeout 30s na migracao PG (318/318 testes + 21/21 auditoria + 13/13 PG dual + 37/37 compat/despacho + 4/4 Pix PG real OK); (2) GPM v1 (T01-T05, T06 dispensada) publicado na VPS Citadel em ff2cd5a (HTTP 200 OK, 6 servicos active, 8/8 smoke tests emp_1 OK, backup_diario.sh pos-deploy 143 tabelas/474.673 linhas integridade=ok, zero HTTP 500/tracebacks desde 04:12:00) + fast-forward e push origin/main em monavi-app-web.git; (3) Auditoria de 69 duplicados + 3 merges Lote A executados em emp_1 (5968<-1936, 8078<-1742, 5411<-7073), restando 66 grupos Lote B com 426/426 avaliacoes preservadas; (4) Auditoria forense financeiro/cartoes/#91/#11/Mov#7407/Mov#7893/Pluxee e 108->51 extratos pendentes (sem escrita no banco); (5) Carga CW 2025 validada (11.583 registros / R$ 575.978,52), VPS 26% disco, cron 06:15 OK e 79 backups sincronizados via sincronizar_backups.ps1 (829/829 gzip + 24/24 dumps OK); (6) Biblia BMGC atualizada (99 versiculos: 86 concluidos / 13 pendentes), Engenheiro de Cardapio atualizado (janela 7d atrasada, 15d em 17/12) e Radar Retencao 2026-12-14 gerado (?mode=ro: 265 VIPs, 1.712 Mkt->CW, 18 pos-venda).",
-        "proximo_passo": "Acoes humanas pendentes: (1) Instalar e testar agente Windows Impressora_Monavi.zip no PC fisico do caixa com Epson TM-T20; (2) Revisar os 66 grupos Lote B em Clientes -> Duplicados (Auditoria_Clientes_Duplicados_2026-12-14.md); (3) Na proxima conferencia financeira (Auditoria_Financeiro_Cartoes_2026-12-14.md): baixar faturas fechadas #16 iFood Pago (fecha 14/12) e #12 Itau 8288 (delta R$307,88), conferir comprovantes Mov#7407 (Dock) e Mov#7893 (Eder Felipe), puxar #91 da 99Food (12/12), confirmar #11 com Pedro Bueno, demonstrativo Pluxee #22/#53 e tratar os 51 extratos pendentes; (4) Rodar regua 7d/15d do Engenheiro de Cardapio em 17/12 e enviar manualmente o Radar Retencao 2026-12-14.",
+        "ultima_acao": "2026-12-15 (fechamento consolidado 14/12 tarde/noite -> 15/12): Conferencia de caixa 12/12-13/12 (iFood, Rede, Pluxee, Tuna, Ton Lourdes/Galego, entregadores.cw_cliente_id corrigido e fiados_baixas#22 cancelado); Prova dos 9 financeira na VPS (backup pre_prova9_2026-12-14_171123.dump, 34 duplicidades Pluggy #9 ignoradas, L#804 cancelado, 3 categorias sincronizadas, 9 Dinheiro Guardado #6 como transferencia, M#7416/M#138 conciliada, 11 entregadores Out/2026 corrigidos na DRE, 15 movimentos Dez revertidos para pendente, 6 regras desativadas e 3 apertadas); regra universal de subagentes gravada nos 8 arquivos de instrucao; Gestor/PDV publicado na VPS Citadel (commits locais 7c869aa e 71dfa00, backup pg_2026-12-14_230202.dump, 114/114 testes + geometria Chromium 4 viewports, numeracao #1/#2/#3..., selos R1/R2/SR, modal Caixa, Editar Pedido completo e modal flutuante centralizada sem estouro horizontal em ?v=20261214i).",
+        "proximo_passo": "(1) Testar no navegador (Ctrl + F5 em app.gestaocerta.io/#cardapioweb) a janela de Editar Pedido #2 e validar a instalacao da Epson TM-T20 no caixa; (2) Conferencia diaria de caixa + baixar relatorio 99Food (#91 de 12/12 + 13/12), faturas fechadas dos cartoes #16 iFood Pago e #12 Itau 8288, e decidir os 22 pendentes de Dezembro no extrato (Arcos Dourados, Vieira & Omena, Josias, etc.); (3) Quando desejar, fazer push dos 2 commits locais de E:\\Banco de Dados Monavi\\app (7c869aa, 71dfa00) para origin/main.",
         "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
         "decisoes_da_sessao": [
             "Priorizar Fase 1 (Arrumar a casa: G02, G04, G03, G01) antes de ajustes do ERP (Fase 2) e mentoria/automacoes (Fase 3)",
@@ -37,7 +37,9 @@
             "2026-12-13: Projeto - Gestao de Pedidos Monavi (GPM) aprovado em 6 etapas, com impressora termica Epson TM-T20 confirmada no caixa.",
             "2026-12-13: Metodo Monavi de Atendimento v1.0 fechado (20 regras, matematica 1/2 do cardapio emp_1 e previsao dinamica real com preparo 5-10 min), implementado em paegc/t01-t06 (c24afaf, 943d805) com reconciliacao da aba Atencao/Troco da VPS + correcao do backup SQLite + liberacao do corte de 6000 para 24000 chars em whatsapp_prompt_regras, publicado nos 4 servicos Citadel.",
             "2026-12-13 (tarde): Etapa 6 do GPM (Site Proprio) dispensada pelo Leonardo — CardapioWeb continua como vitrine/cupons e ponte para iFood/99Food, enquanto todo o PDV e a operacao central migram para o ERP Gestao Certa. Merge local (Etapas 1-5 + producao a151be0) consolidado em gpm/release-v1-unificado (a425923) para publicacao segura na VPS na segunda-feira, com previa local isolada em 127.0.0.1:8770.",
-            "2026-12-14 (madrugada): Publicado GPM v1 (T01-T05) + f236e28 + protecao Pix/CPF pegajosa + lock_timeout 30s PG na VPS Citadel (ff2cd5a) e unificada/enviada a branch main no GitHub; executados 3 merges Lote A (5968<-1936, 8078<-1742, 5411<-7073) mantendo 66 Lote B e todas as pendencias financeiras (51 extratos atuais, cartoes #12/#16, #91, #11, Mov#7407, Mov#7893) sob revisao humana."
+            "2026-12-14 (madrugada): Publicado GPM v1 (T01-T05) + f236e28 + protecao Pix/CPF pegajosa + lock_timeout 30s PG na VPS Citadel (ff2cd5a) e unificada/enviada a branch main no GitHub; executados 3 merges Lote A (5968<-1936, 8078<-1742, 5411<-7073) mantendo 66 Lote B e todas as pendencias financeiras (51 extratos atuais, cartoes #12/#16, #91, #11, Mov#7407, Mov#7893) sob revisao humana.",
+            "2026-12-14 (tarde): Consolidada regra permanente 'use subagentes sempre' e publicado mapa de rotas agrupadas no Gestor + limpeza geral do site (407bdd9); mantido backlog pos-turno para unificacao das ocorrencias legadas de EMPRESA=1 em despacho_service.py para db.empresa_id_atual().",
+            "2026-12-14 (noite) -> 2026-12-15: Regra universal obrigatoria de subagentes gravada nos 8 arquivos de instrucao (AGENTS.md, GEMINI.md, CLAUDE.md, regras-monavi.md, ambiente-t3.md, operador-sistema.md, Usuario.md, MEMORY.md); executada Prova dos 9 financeira na VPS e ajustado Gestor/PDV com numeracao unica sequencial (#1, #2, #3...), selos de rota R1/R2/SR agrupados, janela modal do Caixa, Editar Pedido completo e modal flutuante centralizada sem estouro horizontal (?v=20261214i, commits locais 7c869aa e 71dfa00 em E:\\Banco de Dados Monavi\\app)."
         ],
         "fontes_carregadas_em": "2026-12-06T02:14:00-03:00"
     },
@@ -120,7 +122,7 @@
             {
                 "nome": "Projeto - Gestao de Pedidos Monavi",
                 "pasta": "04 - Projetos/Projeto - Gestao de Pedidos Monavi",
-                "status": "publicado_em_producao_vps_ff2cd5a_aguardando_epson_caixa",
+                "status": "publicado_em_producao_vps_407bdd9_mapa_agrupado_e_limpeza_ux",
                 "dono": "Operador Principal T3",
                 "devolver_para": "Leonardo",
                 "atualizado_em": "2026-12-14"
@@ -152,11 +154,11 @@
         ]
     },
     "ultima_entrega": {
-        "nome": "Deploy GPM v1 (T01-T05) + Merge main + Lote A Clientes + Auditorias 2026-12-14",
+        "nome": "Mapa de Rotas Agrupadas no Gestor + Compactacao + Limpeza Geral do Site (407bdd9)",
         "pasta": "01 - Sistema/Diario/Diario - 2026-12-14.md",
         "status": "publicado_e_auditado",
         "atualizado_em": "2026-12-14",
-        "resumo": "GPM v1 + f236e28 + protecao Pix/CPF e lock_timeout 30s PG publicados na VPS Citadel e sincronizados na main (ff2cd5a); 3 merges Lote A clientes (69->66, 426/426 avaliacoes); auditoria financeira 51 pendentes/cartoes; carga 2025 (11.583) e 79 backups sincronizados; Radar Retencao 14/12 e Biblia BMGC/ECM atualizados."
+        "resumo": "Publicada na VPS Citadel (407bdd9, ?v=20261214f, HTTP 200 OK) a exibicao da rota/grupo do pedido no mapa central do Gestor de Pedidos, compactacao do painel (sem Tipo/Canal grandes e sem foody_delivery), limpeza geral de botoes Atualizar/CTAs duplicados/subtitulos/jargoes no site e registro da regra permanente 'use subagentes sempre'; 222/222 testes aprovados em SQLite e PostgreSQL + revisao independente sem bloqueios."
     },
     "compromissos_avulsos": []
 }

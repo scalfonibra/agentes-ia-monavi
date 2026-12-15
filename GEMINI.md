@@ -2,6 +2,7 @@
 
 O contrato operacional completo está em `CLAUDE.md` (raiz deste projeto). Leia-o antes de qualquer tarefa e siga-o.
 
+- **Regra obrigatória para todos os agentes (2026-12-14):** SEMPRE delegar para subagentes toda pesquisa/auditoria extensa, implementação, edições em lote, scripts/testes pesados e conferência independente ("quem faz não confere"), mantendo a thread principal enxuta como orquestradora (teto de 2 subagentes Google/Antigravity simultâneos; múltiplos Codex simultâneos permitidos via `delegate_task`; subagente nunca cria subagente; exceção apenas para respostas diretas/triviais ou ferramentas exclusivas da thread principal como `preview_*` e `device_*`).
 - Regras: `.claude/rules/*.md`
 - Skills (processos): `.claude/skills/<nome>/SKILL.md` - quando o usuário pedir algo como 'iniciar sessão', 'fechar sessão', 'abrir trabalho', leia o SKILL.md correspondente e execute.
 - Estilo de resposta: `.claude/output-styles/operador-sistema.md`.

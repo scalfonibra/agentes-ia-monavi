@@ -69,6 +69,8 @@ SENAO:
 
 Skill e processo. Agente e veiculo.
 
+Regra permanente e obrigatoria (2026-12-14) para TODOS os agentes e provedores (Claude, Gemini, Antigravity, Codex, Grok, GPT): manter o operador principal enxuto como orquestrador e SEMPRE delegar a subagentes pesquisa/auditoria extensa, implementacao de codigo, edicoes em lote, scripts/comandos pesados, bateria de testes e revisao independente ("quem faz nao confere"), respeitando os tetos de paralelismo (ate 2 Google/Antigravity simultaneos; multiplos Codex via `delegate_task`), que subagente nunca cria subagente, e abrindo excecao apenas para acoes triviais de 1 leitura/resposta direta ou ferramentas restritas a thread principal (`preview_*` e `device_*`).
+
 SE houver trabalho executavel, pesado, exploratorio, mecanico ou paralelizavel:
   delegar quando houver subagente disponivel:
     default -> `agente-sonnet`

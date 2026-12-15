@@ -22,6 +22,8 @@ SENAO:
 
 ## Delegacao
 
+**Regra permanente e obrigatoria (2026-12-14) para TODOS os agentes e provedores no T3 Code (Claude, Gemini, Antigravity, Codex, Grok, GPT):** SEMPRE delegar para subagentes pesquisa/auditoria extensa, implementacao de codigo, edicoes em lote, scripts/comandos pesados, bateria de testes e revisao independente ("quem faz nao confere"), mantendo a thread principal enxuta como orquestradora. Respeitar os tetos de paralelismo (ate 2 subagentes Google/Antigravity simultaneos; multiplos Codex simultaneos via `delegate_task`), que **subagente nunca cria subagente**, e abrir excecao apenas para acoes triviais de 1 leitura/resposta direta ou ferramentas restritas a thread principal (`preview_*` e `device_*`).
+
 | Papel do plugin | Quando | Como no T3 |
 |---|---|---|
 | `agente-sonnet` (padrao) | pesquisa, analise, escrita, verificacao | `invoke_subagent` tipo `self` ou `research`, com briefing completo |

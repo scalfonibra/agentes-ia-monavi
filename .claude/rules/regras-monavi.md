@@ -37,4 +37,11 @@ SE alterando codigo ou estrutura multiempresa do ERP Gestao Certa:
   em testes locais com banco, nunca tocar no `monavi_novo.db` oficial (usar copia temporaria isolada e apagar ao final)
 SENAO:
   seguir normalmente
+
+SE qualquer agente ou provedor (Claude, Gemini, Antigravity, Codex, Grok, GPT) executar tarefa com pesquisa/auditoria extensa, implementacao de codigo, edicoes em lote, scripts/comandos pesados, bateria de testes ou revisao independente ("quem faz nao confere"):
+  delegar obrigatoriamente a subagentes, mantendo a thread principal enxuta como orquestradora
+  respeitar o teto de ate 2 subagentes Google/Antigravity simultaneos, multiplos Codex simultaneos permitidos via `delegate_task`, e a proibicao de subagente criar subagente
+  abrir excecao apenas para acoes triviais de 1 leitura/resposta direta ou ferramentas restritas a thread principal (`preview_*` e `device_*`)
+SENAO:
+  seguir normalmente
 ```
