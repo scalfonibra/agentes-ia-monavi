@@ -3,7 +3,7 @@
   "sigla": "ECM",
   "dono": "Operador Principal T3 / Codex (conduz); Leonardo decide direcao e confere",
   "devolver_para": "Leonardo",
-  "atualizado_em": "2026-12-14T02:25:00-03:00",
+  "atualizado_em": "2026-12-17T16:56:25-03:00",
   "fundacao": {
     "destino_desejado": "ativo",
     "situacao_atual": "ativo",
@@ -71,11 +71,12 @@
       "id": "06",
       "nome": "Ciclo Semanal & Regua de Medicao 7/15/30d (Etapa 6)",
       "caminho": "D - Pronto/Relatorio - Fruta Baixa Semanal 2026-12-08.md",
-      "status": "em andamento (janela 7d de 09/12 pendente/atrasada; proximas janelas: 15d em 17/12/2026 e 30d em 01/01/2027)",
-      "proximo_passo": "Atualizar coleta iFood/99Food (coleta_resumo.json ainda de 28/11), revisar e marcar ✓ Fiz nas acoes aprovadas (acoes_atual.json 11/11 null / decisoes.json {}) e rodar avaliacao acumulada (7d atrasada + 15d) em 17/12/2026."
+      "status": "em andamento (7d recuperada e 15d concluída em 17/12/2026, 30d agendada para 01/01/2027)",
+      "proximo_passo": "Conciliar 52 pedidos de apps e conferir caixa direto, renovar coletas e cotações, confirmar execução dos testes #13–#18 e corrigir seleção de espelho antes da janela de 30d em 01/01/2027. Sem mudanças de preço enquanto provisório.",
+      "relatorio_15d": "05 - Trabalho/Inteligencia Proativa Monavi/C - Pronto/Relatorio - Reavaliacao 15d 2026-12-17.md"
     }
   ],
-  "etapa_atual": "Etapa 6 de 6: Rodar e aperfeicoar semanalmente — Modulo C2 + Fruta Baixa ja instalado e em producao no Gestao Certa (v2.53.5+, fix e747f18 em 12/12; Etapa 5 concluida). Previa de 5 dias entregue em 08/12 (Diag #7–#9, Testes #13–#18); janela de 7 dias (09/12) sem execucao/relatorio registrado ate 14/12, com proximas janelas em 17/12/2026 (15d) e 01/01/2027 (30d).",
+  "etapa_atual": "Etapa 6 de 6: Rodar e aperfeicoar semanalmente — Modulo C2 + Fruta Baixa ja instalado e em producao no Gestao Certa (v2.53.5+, fix e747f18 em 12/12; Etapa 5 concluida). Previa de 5 dias entregue em 08/12 (Diag #7–#9, Testes #13–#18); 7d recuperada e 15d concluída em 17/12. Próxima janela em 01/01/2027 (30d).",
   "regua_7_15_30d": {
     "marco_inicial": "2026-12-02",
     "previa_5d": {
@@ -86,13 +87,16 @@
     },
     "janela_7d": {
       "data": "2026-12-09",
-      "status": "pendente_atrasada",
-      "observacao": "Nenhum relatorio ou diario registrou a reavaliacao de 7 dias entre 09/12 e 13/12; arquivos locais em fruta_baixa/ seguem com coleta de 28/11, decisoes.json={} e historico_mudancas_cardapio.json parado em 02/12."
+      "status": "concluida",
+      "observacao": "Recuperada retrospectivamente na seção 4.2. Sem publicação no ERP em 09/12.",
+      "executada_em": "2026-12-17",
+      "relatorio": "05 - Trabalho/Inteligencia Proativa Monavi/C - Pronto/Relatorio - Reavaliacao 15d 2026-12-17.md"
     },
     "janela_15d": {
       "data": "2026-12-17",
-      "status": "agendada",
-      "observacao": "Proxima janela oficial da regua (consolida saldo atrasado de 7d + medicao de 15d)."
+      "status": "concluida",
+      "observacao": "Seção 4. Espelho de 17/12 06h15 e PG até 16/12. 928 válidos, 876 liquidados. Semáforos provisórios. Saída original do motor limitada a 10/12.",
+      "relatorio": "05 - Trabalho/Inteligencia Proativa Monavi/C - Pronto/Relatorio - Reavaliacao 15d 2026-12-17.md"
     },
     "janela_30d": {
       "data": "2027-01-01",
@@ -104,10 +108,16 @@
       "acoes_atual_qtd": 11,
       "acoes_atual_decisao_null": 11,
       "decisoes_json": "vazio ({}, 02/12/2026)",
-      "historico_mudancas_cardapio_json": "Marco Inicial 02/12/2026 (24 itens no snapshot local; 27 na VPS)"
+      "historico_mudancas_cardapio_json": "Marco Inicial 02/12/2026 (24 itens no snapshot local; 27 na VPS)",
+      "vps_data_fruta_baixa": {
+        "coleta_resumo_em": "2026-11-30T18:20-03:00",
+        "mercado_99food_em": "2026-12-02T02:56-03:00",
+        "decisoes": 12,
+        "ultimo_ajuste": "2026-12-09"
+      }
     }
   },
-  "proximo_passo": "Atualizar coleta do portal iFood/99Food, registrar decisoes (✓ Fiz / obs.) nas acoes propostas em Fruta Baixa -> O que Fazer, e executar a proxima janela da regua em 17/12/2026 (15d, acumulando a pendencia de 7d de 09/12) seguida da janela de 30d em 01/01/2027.",
+  "proximo_passo": "Conciliar 52 pedidos de apps e conferir caixa direto, renovar coletas e cotações, confirmar execução dos testes #13–#18 e corrigir seleção de espelho antes da janela de 30d em 01/01/2027. Sem mudanças de preço enquanto provisório.",
   "decisoes": [
     {
       "id": "D01",

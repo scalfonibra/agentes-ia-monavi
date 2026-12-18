@@ -132,13 +132,17 @@ done
 '@
     if ($Servico -in 'citadel','todos') {
         $remoteCmd += "`n" + @'
+caddy_mudou=0
 if [ -f /opt/gestaocerta/app/deploy/Caddyfile.citadel ] && ! cmp -s /opt/gestaocerta/app/deploy/Caddyfile.citadel /etc/caddy/Caddyfile; then
     caddy validate --config /opt/gestaocerta/app/deploy/Caddyfile.citadel --adapter caddyfile
     cp -n /etc/caddy/Caddyfile /etc/caddy/Caddyfile.bak.pre_citadel 2>/dev/null || true
     cp -f /opt/gestaocerta/app/deploy/Caddyfile.citadel /etc/caddy/Caddyfile
+    caddy_mudou=1
 fi
-if systemctl is-active --quiet caddy.service; then
-    systemctl reload caddy.service
+if [ "$caddy_mudou" = 1 ]; then
+    systemctl restart caddy.service
+elif ! systemctl is-active --quiet caddy.service; then
+    systemctl start caddy.service
 fi
 '@
     }
