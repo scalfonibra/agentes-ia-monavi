@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-18T14:30:00-03:00",
+    "atualizado_em": "2026-12-18T15:56:00-03:00",
     "estrutura": {
         "versao": "4",
         "pastas": {
@@ -16,8 +16,8 @@
         "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
     },
     "sessao_corrente": {
-        "ultima_acao": "2026-12-18 (~14:23-14:30): Publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app o commit efa0efd ('fix(gps,ranking,despacho): corrigir GPS congelado/ping-pong, fechamento externo, revisao de pino e trava Cheguei'), com 5 correcoes de GPS/ranking do Tales + 19 melhorias locais de despacho/atendimento (incluindo trava Cheguei 100m e revisao de pino). Validado com backup pg_2026-12-18_142307.dump + app_2026-12-18_142307.db.gz, 4 servicos active, /api/v1/saude db_ok=true, HTTP 200 e testes aprovados (9/9 JS + 180/180 + 2/2 + 135/135 Python). Concluidos tambem o fechamento/arquivamento seguro das conversas antigas no T3 Code (mantendo apenas Professor Della aberta) e a auditoria somente leitura sobre DellOS, Conferencia de Caixa e Robo de Atendimento (sem alterar regras, skills, scripts ou codigo).",
-        "proximo_passo": "1) Hoje as 18h: (a) instalar APK no celular do Tales (e demais Androids) e fechar abas do Chrome; (b) aprovar as 2 revisoes de pino pendentes do Tales (#24 Plaza Petropolis e #51 Av. Jorge Montenegro 3336). 2) Pendencias preservadas: Etapa 2 da IA (limpeza das 25 contradicoes de regras do robo e alertas), conferencia de caixa 16-18/12 (abrir thread limpa no modelo adequado) e revisao da tarefa agendada de 01/01/2027 (30 dias do cardapio). 3) Itens tecnicos/negocio anteriores mantidos para janela oportuna e OK do Leonardo: correcao backend 99Food 'MESMO CLIENTE'; pacote IA das 8 falhas do check-up 16/12 (entrega_areas, Pitanguinha, sinal amarelo, regra soberana e 8 correcoes em whatsapp_connector.py); 3 pontos da auditoria ~19:40 (polling 8s apos 'resolvida', OSRM em transacao_leve, borda V04); decisoes Cardapinho/janelinha (numeracao local L/M/P vs 501+, pino verde '+' 1 clique vs confirmacao); recalculo das 54 entregas de 13/12 (+R$ 54,00); destino de cardapio_produtos.id = 3 + link do cardapio no prompt; e avaliacao da alteracao local em 02 - Recursos\\scripts\\deploy_gestaocerta_vps.ps1.",
+        "ultima_acao": "2026-12-18 (~15:56): Frente 0 concluida e commit fb50c34 publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app. Inclui aprovacao das 2 revisoes de pino do Tales (#6 e #7, 0 pendentes), reconstrucao do Robo de Atendimento (prompts reduzidos de 27.754 para 7.095 chars sem contradicoes, GPS real em whatsapp_connector.py, entrega_areas no Raio-X, travas para 8 casos de 16/12, gemini-3.5-flash-lite mantido) e correcoes do Gestao Certa (bug 99Food MESMO CLIENTE, OSRM fora de transacao_leve, pausa polling 8s em resolvida; V04 sem evidencia). Validado com revisao independente APROVADO, testes 100% PASS (Worker B 93/93 + 21/21, Robo 21/21 Python + node --check), backups pg_2026-12-18_155028.dump e app_2026-12-18_155028.db.gz, 5 servicos active e /api/v1/saude HTTP 200 (db_ok=true, 2.66 ms).",
+        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (abrir conversa limpa no modelo adequado). 2) Decisoes manuais do Leonardo: Cardapinho (L/M/P vs 501+ e pino verde '+'), recalculo +R$ 54,00 de 13/12, produto oculto id=3 e Tales V10/geofence. 3) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
         "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
         "decisoes_da_sessao": [
             "Operar agentes, contexto e desenvolvimento localmente no PC via T3 Code (sem OpenBot), mantendo a VPS exclusiva para o ERP Gestao Certa e protegendo a abertura diaria as 18h.",
@@ -141,11 +141,11 @@
         ]
     },
     "ultima_entrega": {
-        "nome": "Correcoes de GPS/ranking + fechamento externo, revisao de pino e trava Cheguei (efa0efd)",
+        "nome": "Frente 0 concluida: Reconstrucao do Robo de Atendimento e correcoes Gestao Certa (fb50c34)",
         "pasta": "01 - Sistema/Diario/Diario - 2026-12-18.md",
-        "status": "publicado_producao_efa0efd_origin_main_sincronizado",
+        "status": "publicado_producao_fb50c34_origin_main_sincronizado",
         "atualizado_em": "2026-12-18",
-        "resumo": "Publicado na VPS Citadel (~14:23, commit efa0efd em E:\\Banco de Dados Monavi\\app, origin/main sincronizado): 5 correcoes de GPS congelado/ping-pong e ranking do Tales + 19 melhorias locais de despacho e atendimento (incluindo fechamento externo, revisao de pino e trava Cheguei 100m). Validado com backup pg_2026-12-18_142307.dump + app_2026-12-18_142307.db.gz, 4 servicos active, /api/v1/saude db_ok=true, HTTP 200 e testes aprovados (9/9 JS + 180/180 + 2/2 + 135/135 Python)."
+        "resumo": "Publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app (commit fb50c34): aprovacao das 2 revisoes de pino do Tales (#6 e #7), reconstrucao do Robo (prompts 27.754->7.095 chars, GPS real, entrega_areas no Raio-X, travas 16/12, gemini-3.5-flash-lite) e correcoes no Gestao Certa (99Food MESMO CLIENTE, OSRM fora de transacao_leve, pausa polling 8s em resolvida). Validado com revisao APROVADO, testes 100% PASS, backups pg/app 155028, 5 servicos active e /api/v1/saude HTTP 200 (2.66 ms)."
     },
     "compromissos_avulsos": []
 }
