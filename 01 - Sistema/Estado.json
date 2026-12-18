@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-18T15:56:00-03:00",
+    "atualizado_em": "2026-12-18T16:20:00-03:00",
     "estrutura": {
         "versao": "4",
         "pastas": {
@@ -17,7 +17,7 @@
     },
     "sessao_corrente": {
         "ultima_acao": "2026-12-18 (~15:56): Frente 0 concluida e commit fb50c34 publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app. Inclui aprovacao das 2 revisoes de pino do Tales (#6 e #7, 0 pendentes), reconstrucao do Robo de Atendimento (prompts reduzidos de 27.754 para 7.095 chars sem contradicoes, GPS real em whatsapp_connector.py, entrega_areas no Raio-X, travas para 8 casos de 16/12, gemini-3.5-flash-lite mantido) e correcoes do Gestao Certa (bug 99Food MESMO CLIENTE, OSRM fora de transacao_leve, pausa polling 8s em resolvida; V04 sem evidencia). Validado com revisao independente APROVADO, testes 100% PASS (Worker B 93/93 + 21/21, Robo 21/21 Python + node --check), backups pg_2026-12-18_155028.dump e app_2026-12-18_155028.db.gz, 5 servicos active e /api/v1/saude HTTP 200 (db_ok=true, 2.66 ms).",
-        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (abrir conversa limpa no modelo adequado). 2) Decisoes manuais do Leonardo: Cardapinho (L/M/P vs 501+ e pino verde '+'), recalculo +R$ 54,00 de 13/12, produto oculto id=3 e Tales V10/geofence. 3) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
+        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (conversa limpa com Orchestrator (Argon)). 2) Geofence (implementar fora do expediente): Opcao B (aproximacao pela rua + aviso de saida para todos + aviso 'proximo' dinamico + trava 'Cheguei' com confirmacao de correcao de endereco sem disparo para cliente errado). 3) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
         "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
         "decisoes_da_sessao": [
             "Operar agentes, contexto e desenvolvimento localmente no PC via T3 Code (sem OpenBot), mantendo a VPS exclusiva para o ERP Gestao Certa e protegendo a abertura diaria as 18h.",
