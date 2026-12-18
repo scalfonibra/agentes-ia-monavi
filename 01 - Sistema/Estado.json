@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-18T16:20:00-03:00",
+    "atualizado_em": "2026-12-18T17:07:00-03:00",
     "estrutura": {
         "versao": "4",
         "pastas": {
@@ -16,8 +16,8 @@
         "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
     },
     "sessao_corrente": {
-        "ultima_acao": "2026-12-18 (~15:56): Frente 0 concluida e commit fb50c34 publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app. Inclui aprovacao das 2 revisoes de pino do Tales (#6 e #7, 0 pendentes), reconstrucao do Robo de Atendimento (prompts reduzidos de 27.754 para 7.095 chars sem contradicoes, GPS real em whatsapp_connector.py, entrega_areas no Raio-X, travas para 8 casos de 16/12, gemini-3.5-flash-lite mantido) e correcoes do Gestao Certa (bug 99Food MESMO CLIENTE, OSRM fora de transacao_leve, pausa polling 8s em resolvida; V04 sem evidencia). Validado com revisao independente APROVADO, testes 100% PASS (Worker B 93/93 + 21/21, Robo 21/21 Python + node --check), backups pg_2026-12-18_155028.dump e app_2026-12-18_155028.db.gz, 5 servicos active e /api/v1/saude HTTP 200 (db_ok=true, 2.66 ms).",
-        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (conversa limpa com Orchestrator (Argon)). 2) Geofence (implementar fora do expediente): Opcao B (aproximacao pela rua + aviso de saida para todos + aviso 'proximo' dinamico + trava 'Cheguei' com confirmacao de correcao de endereco sem disparo para cliente errado). 3) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
+        "ultima_acao": "2026-12-18 (~17:07): Commit 45dd71e publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app (fluxo 'basico bem feito': saida avisando todos os clientes da viagem, fim do aviso intermediario e do geofence automatico de 80m, Cheguei 100% manual com confirmacao anti-clique acidental e correcao de pino fora de 100m). Validado com revisao independente APROVADO, 145/145 testes OK, backups pg_2026-12-18_170343.dump e app_2026-12-18_170343.db.gz, 5 servicos active, /api/v1/saude HTTP 200 (db_ok=true, 2.31 ms) e /entregador.js?v=20261218b HTTP 200.",
+        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (conversa limpa com Orchestrator (Argon)). 2) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
         "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
         "decisoes_da_sessao": [
             "Operar agentes, contexto e desenvolvimento localmente no PC via T3 Code (sem OpenBot), mantendo a VPS exclusiva para o ERP Gestao Certa e protegendo a abertura diaria as 18h.",
@@ -141,11 +141,11 @@
         ]
     },
     "ultima_entrega": {
-        "nome": "Frente 0 concluida: Reconstrucao do Robo de Atendimento e correcoes Gestao Certa (fb50c34)",
+        "nome": "Cheguei 100% manual e saida avisando todos (45dd71e)",
         "pasta": "01 - Sistema/Diario/Diario - 2026-12-18.md",
-        "status": "publicado_producao_fb50c34_origin_main_sincronizado",
+        "status": "publicado_producao_45dd71e_origin_main_sincronizado",
         "atualizado_em": "2026-12-18",
-        "resumo": "Publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app (commit fb50c34): aprovacao das 2 revisoes de pino do Tales (#6 e #7), reconstrucao do Robo (prompts 27.754->7.095 chars, GPS real, entrega_areas no Raio-X, travas 16/12, gemini-3.5-flash-lite) e correcoes no Gestao Certa (99Food MESMO CLIENTE, OSRM fora de transacao_leve, pausa polling 8s em resolvida). Validado com revisao APROVADO, testes 100% PASS, backups pg/app 155028, 5 servicos active e /api/v1/saude HTTP 200 (2.66 ms)."
+        "resumo": "Publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app (commit 45dd71e): saida da viagem avisando todos os clientes, fim do aviso intermediario e do geofence automatico de 80m, Cheguei 100% manual com confirmacao anti-clique acidental e correcao de pino fora de 100m. Validado com revisao APROVADO, 145/145 testes OK, backups pg_2026-12-18_170343.dump e app_2026-12-18_170343.db.gz, 5 servicos active, /api/v1/saude HTTP 200 (2.31 ms) e /entregador.js?v=20261218b HTTP 200."
     },
     "compromissos_avulsos": []
 }
