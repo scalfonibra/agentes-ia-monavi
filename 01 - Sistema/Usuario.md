@@ -1,7 +1,7 @@
 ---
 tags: usuario, sistema
 Data de Criacao: 2026-11-27
-Ultima Atualizacao: 2026-12-14
+Ultima Atualizacao: 2026-12-18
 connects_to:
   - {doc: '1 - Destino Desejado', why: 'alinha as preferencias pessoais do humano com o destino do negocio'}
   - {doc: 'backup-vps/openbot/AGENTS.md', why: 'regras de seguranca herdadas do OpenBot para futura migracao'}
@@ -19,11 +19,11 @@ SENAO:
 ## Identidade
 
 - Nome: Leonardo, 42 anos, dono da Pizzaria Monavi. `[usuario]`
-- Fase atual com IA: iniciou recentemente na jornada de agentes de IA (passou por ferramentas anteriores e pelo OpenBot na VPS; migrando agora para o T3 Code local no PC de casa, ja acessado pelo celular). Faz mentoria de IA com o Dellamarque; opera nesta fase com 2 contas Google dedicadas no T3 (`grupoalagoas` e `pizzariamonavi`), mantendo seu e-mail principal desconectado por seguranca. Grok esta sem tokens no momento; GPT esta sem tokens e reservado para um projeto separado do curso do Dellamarque (nao misturar agora). `[usuario]`
+- Fase atual com IA: iniciou recentemente na jornada de agentes de IA (passou por ferramentas anteriores e pelo OpenBot na VPS; migrando agora para o T3 Code local no PC de casa, ja acessado pelo celular). Faz mentoria de IA com o Dellamarque; opera nesta fase com 2 contas Google dedicadas no T3 (`grupoalagoas` e `pizzariamonavi`), mantendo seu e-mail principal desconectado por seguranca. Grok esta sem tokens no momento; Codex/GPT via `delegate_task` esta liberado para subagentes neste workspace, mantendo apenas projetos do curso do Dellamarque em workspaces separados (sem misturar). `[usuario]`
 
 ## Como prefere conversar
 
-- **Mapa visual obrigatorio ao concluir tarefas:** sempre que concluir uma tarefa ou etapa, exibir o quadro resumido "Visao do Projeto Inteiro (Etapas 1 a 7)" com o estado de cada etapa e, quando houver revisao em curso, detalhar as sub-etapas aninhadas diretamente abaixo da etapa correspondente (nunca em bloco separado no rodape). `[usuario]`
+- **Quadro "Visao do Projeto Inteiro (Etapas 1 a 7)" sob demanda:** exibir apenas quando o Leonardo pedir (nao incluir em toda resposta). Quando solicitado e houver revisao em curso, detalhar as sub-etapas aninhadas diretamente abaixo da etapa correspondente (nunca em bloco separado no rodape). `[usuario, 2026-12-09]`
 - **Respostas curtas, objetivas e sem jargão técnico:** evitar textos longos, rodeios e detalhes internos (hashes, nomes de tabelas, rotas ou comandos) quando não forem pedidos; explicar de forma simples e direta o que mudou na prática e qual o próximo passo. `[usuario, 2026-12-12]`
 
 ## Como prefere decidir
@@ -48,8 +48,8 @@ SENAO SE usando subagentes Codex (`delegate_task`):
 SENAO:
   seguir normalmente
 
-SE propondo usar GPT ou misturar projetos do curso do Dellamarque neste workspace:
-  manter separado e nao misturar sem autorizacao explicita do Leonardo (GPT atualmente sem token e reservado para projeto proprio do curso)
+SE propondo misturar projetos do curso do Dellamarque neste workspace:
+  manter separado em outro workspace e nao misturar sem autorizacao explicita do Leonardo (Codex/GPT via `delegate_task` esta liberado para subagentes neste workspace)
 SENAO:
   seguir normalmente
 

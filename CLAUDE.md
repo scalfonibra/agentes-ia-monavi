@@ -33,8 +33,8 @@ SENAO SE delegando para subagentes Codex (`delegate_task`):
 SENAO:
   seguir normalmente
 
-SE surgindo proposta para usar GPT, misturar projetos do curso do Dellamarque ou exigir Grok sem tokens:
-  manter o projeto separado e nao misturar GPT/curso neste workspace sem autorizacao explicita do Leonardo
+SE surgindo proposta para misturar projetos do curso do Dellamarque ou exigir Grok sem tokens:
+  manter os projetos do curso separados (sem misturar workspaces) e nao exigir Grok sem tokens sem autorizacao explicita do Leonardo; Codex/GPT via `delegate_task` esta liberado para subagentes neste workspace
 SENAO:
   seguir normalmente
 

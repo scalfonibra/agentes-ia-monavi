@@ -12,7 +12,8 @@ SENAO:
 | No plugin (Claude Code) | No T3 Code / Antigravity |
 |---|---|
 | `CLAUDE.md` | Continua sendo o contrato. `AGENTS.md` e `GEMINI.md` na raiz apontam para ele e sao carregados automaticamente. |
-| `.claude/skills/<nome>/SKILL.md` | Nao sao carregadas sozinhas. Quando o humano pedir (ex.: "iniciar sessao"), ler o `SKILL.md` e executar. |
+| `.claude/skills/<nome>/SKILL.md` | Conectadas nativamente ao Antigravity/T3 Code via `.agents/skills.json` (excluindo as 3 skills obsoletas: `fechamento-diario-monavi`, `conciliacao-pedidos-monavi` e `atendimento-ifood-99`). Em provedores sem descoberta `.agents/`, ler o `SKILL.md` sob demanda quando o humano pedir. |
+| `.claude/rules/*.md` | Conectadas nativamente ao Antigravity/T3 Code via `.agents/rules.json`. |
 | Output style `Operador de Sistema` | Nao existe. Ler `.claude/output-styles/operador-sistema.md` no inicio da sessao e seguir o tom. |
 | `.claude/settings.json` | Sem efeito aqui. Ignorar. |
 | Veiculos `agente-sonnet`, `agente-haiku`, `agente-opus` | Papeis, nao arquivos executaveis. Ver tabela de delegacao abaixo. |
