@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "2026-12-18T17:07:00-03:00",
+    "atualizado_em": "2026-12-18T17:16:00-03:00",
     "estrutura": {
         "versao": "4",
         "pastas": {
@@ -16,8 +16,8 @@
         "proximo_passo": "CLAUDE.md personalizado e fundacao vigente."
     },
     "sessao_corrente": {
-        "ultima_acao": "2026-12-18 (~17:07): Commit 45dd71e publicado na VPS Citadel e sincronizado com origin/main em E:\\Banco de Dados Monavi\\app (fluxo 'basico bem feito': saida avisando todos os clientes da viagem, fim do aviso intermediario e do geofence automatico de 80m, Cheguei 100% manual com confirmacao anti-clique acidental e correcao de pino fora de 100m). Validado com revisao independente APROVADO, 145/145 testes OK, backups pg_2026-12-18_170343.dump e app_2026-12-18_170343.db.gz, 5 servicos active, /api/v1/saude HTTP 200 (db_ok=true, 2.31 ms) e /entregador.js?v=20261218b HTTP 200.",
-        "proximo_passo": "1) Conferencia de Caixa 16-18/12 (conversa limpa com Orchestrator (Argon)). 2) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
+        "ultima_acao": "2026-12-18 (~17:16): Fechamento de caixa 16 a 18/12 concluido e validado por auditoria independente (APROVADO com ressalva do 99Food). Celular (iFood Pago 4 movs 16/12 + Ton Lourdes/Galego sem novas pos-13/12, erro R$ 0,00) encerrado com seguranca; 4 portais web importados (Rede, iFood, Tuna, Pluxee; 0 erros) + Pluggy 16:46; 3 vinculos 1:1 aplicados com backup pre_vinculos_2026-12-18_165640.dump (0 cartao sem maquininha, 0 vendas soltas). Unica pendencia de portal: 99Food 7001_3747136519936042_82 preso em Aguardando. (Entrega anterior de ~17:07: deploy 45dd71e Cheguei 100% manual + saida avisando todos, 145/145 testes OK).",
+        "proximo_passo": "1) Baixar/importar 99Food 7001_3747136519936042_82 (16-17/12) quando sair de Aguardando + classificar 13 lancamentos bancarios pendentes se Leonardo quiser. 2) Revisao da rotina 01/01/2027 (30 dias do cardapio).",
         "plano_arquitetura": "06 - Arquivados/Projetos Concluidos/Projeto - Arquitetura e Escala Gestao Certa/B - Base/Plano - Implementacao PAEGC Revisado.md",
         "decisoes_da_sessao": [
             "Operar agentes, contexto e desenvolvimento localmente no PC via T3 Code (sem OpenBot), mantendo a VPS exclusiva para o ERP Gestao Certa e protegendo a abertura diaria as 18h.",
